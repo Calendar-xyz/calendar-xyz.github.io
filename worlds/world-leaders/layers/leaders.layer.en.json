@@ -23,6 +23,8 @@
   "panel": {
     "infoFields": [
       { "field": "properties.portrait", "label": "Portrait" },
+      { "field": "properties.portraitCredit", "label": "Credit" },
+      { "field": "properties.portraitLicenseUrl", "label": "License" },
       { "field": "properties.leader", "label": "Leader" },
       { "field": "properties.country", "label": "Country" },
       { "field": "properties.role", "label": "Title" },

@@ -1,18 +1,13 @@
-// One-off helper: download each world-leaders portrait from Wikimedia into
-// worlds/world-leaders/assets/portraits/ and rewrite the feature's
-// `portrait` property to the local relative path.
+// Downloads each world-leaders portrait from Wikimedia and records the credit
+// and licence that Commons requires. The image is resolved from the feature's
+// `wikiTitle` (or its display name) through the Wikipedia pageimages API, then
+// its file is looked up on Commons for the thumbnail, author and licence.
 //
-// Why: the original hand-written `.../thumb/<a>/<ab>/<File>/480px-<File>`
-// URLs now return HTTP 400 (Wikimedia rejects arbitrary hotlinked thumbnail
-// widths — see https://www.mediawiki.org/wiki/Common_thumbnail_sizes), and
-// several filenames turned out not to exist on Commons at all. Rather than
-// depend on an external host's evolving rules and fragile hand-typed paths,
-// this resolves each leader's current lead image via the Wikipedia API, then
-// downloads it once and commits it as a static asset — matching the engine's
-// no-backend, static-files philosophy.
+// - Features that already have `portrait` keep their file; the credit fields
+//   are (re)filled for every feature.
+// - Features with no image keep the role icon (no `portrait`).
 //
 // Run: node scripts/fetch-leader-portraits.mjs
-
 import { mkdir, readFile, writeFile } from 'node:fs/promises';
 import { resolve, dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -22,80 +17,153 @@ const geojsonPath = resolve(rootDir, 'worlds/world-leaders/data/leaders.geojson'
 const outDir = resolve(rootDir, 'worlds/world-leaders/assets/portraits');
 
 const WIDTH = 400;
-const USER_AGENT = 'universal-map-app-portrait-fetch/1.0 (https://github.com/; contact: repo maintainer)';
+const UA = 'universal-map-app-portrait-fetch/1.0 (https://github.com/; contact: repo maintainer)';
+const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 
-function sleep(ms) {
-  return new Promise((resolvePromise) => setTimeout(resolvePromise, ms));
-}
-
-async function resolveThumbnailUrl(leaderName) {
-  for (const lang of ['es', 'en']) {
-    const api =
-      `https://${lang}.wikipedia.org/w/api.php?action=query&format=json&redirects=1` +
-      `&prop=pageimages&piprop=thumbnail&pithumbsize=${WIDTH}` +
-      `&titles=${encodeURIComponent(leaderName)}`;
-    for (let attempt = 0; attempt < 3; attempt++) {
-      const response = await fetch(api, { headers: { 'User-Agent': USER_AGENT } });
-      if (response.status === 429) {
-        await sleep(1500 * (attempt + 1));
-        continue;
-      }
-      if (!response.ok) break;
-      const data = await response.json();
-      const pages = Object.values(data?.query?.pages ?? {});
-      const thumb = pages.find((page) => page?.thumbnail?.source)?.thumbnail?.source;
-      if (thumb) return thumb;
-      break;
+async function fetchJson(url) {
+  for (let attempt = 0; attempt < 5; attempt++) {
+    const response = await fetch(url, { headers: { 'User-Agent': UA } });
+    if (response.status === 429) {
+      await sleep(1500 * (attempt + 1));
+      continue;
     }
+    if (!response.ok) throw new Error(`${response.status} ${url}`);
+    return response.json();
   }
-  return null;
+  throw new Error(`429 persisted: ${url}`);
 }
+
+const stripHtml = (value) =>
+  value
+    .replace(/<style[\s\S]*?<\/style>/g, ' ')
+    .replace(/<[^>]+>/g, ' ')
+    .replace(/&[a-z]+;/gi, ' ')
+    .replace(/\s+/g, ' ')
+    .trim();
 
 function localName(featureId, url) {
-  const match = url.match(/\.([a-z0-9]+)(?:\?|$)/i);
+  const match = /\.([a-z0-9]+)(?:\?|$)/i.exec(new globalThis.URL(url).pathname);
   const ext = (match ? match[1] : 'jpg').toLowerCase();
   return `${featureId.replace(/^leader-/, '')}.${ext === 'jpeg' ? 'jpg' : ext}`;
+}
+
+async function pageimages(titles, lang = 'es') {
+  const map = new Map();
+  for (let i = 0; i < titles.length; i += 50) {
+    const batch = titles.slice(i, i + 50);
+    const data = await fetchJson(
+      `https://${lang}.wikipedia.org/w/api.php?action=query&format=json&formatversion=2&redirects=1` +
+        `&prop=pageimages&piprop=name|thumbnail&pithumbsize=${WIDTH}` +
+        `&titles=${batch.map(encodeURIComponent).join('|')}`,
+    );
+    const normalized = new Map((data.query?.normalized ?? []).map((entry) => [entry.from, entry.to]));
+    const redirects = new Map((data.query?.redirects ?? []).map((entry) => [entry.from, entry.to]));
+    const imageByPage = new Map(
+      (data.query?.pages ?? []).filter((page) => page.pageimage).map((page) => [page.title, page.pageimage]),
+    );
+    for (const requested of batch) {
+      let title = requested;
+      for (let hop = 0; hop < 3; hop++) {
+        title = normalized.get(title) ?? title;
+        title = redirects.get(title) ?? title;
+      }
+      const image = imageByPage.get(title);
+      if (image) map.set(requested, image);
+    }
+    await sleep(500);
+  }
+  return map;
+}
+
+async function imageinfo(files) {
+  const map = new Map();
+  for (let i = 0; i < files.length; i += 50) {
+    const batch = files.slice(i, i + 50);
+    const data = await fetchJson(
+      `https://commons.wikimedia.org/w/api.php?action=query&format=json&formatversion=2` +
+        `&prop=imageinfo&iiprop=url|extmetadata&iiurlwidth=${WIDTH}` +
+        `&titles=${batch.map((file) => encodeURIComponent(`File:${file}`)).join('|')}`,
+    );
+    for (const page of data.query?.pages ?? []) {
+      const info = page.imageinfo?.[0];
+      if (!info) continue;
+      const meta = info.extmetadata ?? {};
+      map.set(page.title.replace(/^File:/, '').replace(/_/g, ' '), {
+        thumb: info.thumburl,
+        source: info.descriptionurl,
+        credit: stripHtml(meta.Artist?.value ?? meta.Credit?.value ?? ''),
+        license: stripHtml(meta.LicenseShortName?.value ?? ''),
+        licenseUrl: meta.LicenseUrl?.value ?? info.descriptionurl,
+      });
+    }
+    await sleep(500);
+  }
+  return map;
 }
 
 async function main() {
   const geojson = JSON.parse(await readFile(geojsonPath, 'utf8'));
   await mkdir(outDir, { recursive: true });
 
-  const failures = [];
-
+  const byTitle = new Map();
   for (const feature of geojson.features) {
-    // `wikiTitle` lets a feature name the exact Wikipedia article when the
-    // display name is ambiguous or a redirect (e.g. "Carlos III" ->
-    // "Carlos III del Reino Unido").
-    const leader = feature.properties.wikiTitle ?? feature.properties.leader ?? feature.properties.name;
-    const thumbUrl = await resolveThumbnailUrl(leader);
-    if (!thumbUrl) {
-      failures.push(`${feature.id} (${leader}): no thumbnail found`);
+    const title = String(feature.properties.wikiTitle ?? feature.properties.leader ?? feature.properties.name ?? '');
+    if (!title) continue;
+    const list = byTitle.get(title) ?? [];
+    list.push(feature);
+    byTitle.set(title, list);
+  }
+
+  const images = await pageimages([...byTitle.keys()], 'es');
+  const missingTitles = [...byTitle.keys()].filter((title) => !images.has(title));
+  if (missingTitles.length) {
+    const english = await pageimages(missingTitles, 'en');
+    for (const [title, image] of english) images.set(title, image);
+  }
+  console.log(`pageimages: ${images.size} of ${byTitle.size} titles`);
+
+  const files = [...new Set([...images.values()])];
+  const info = await imageinfo(files);
+  console.log(`imageinfo: ${info.size} of ${files.length} files`);
+
+  const failures = [];
+  let downloaded = 0;
+  let credited = 0;
+
+  for (const [title, features] of byTitle) {
+    const file = images.get(title);
+    const meta = file ? info.get(file.replace(/_/g, ' ')) : undefined;
+    if (!meta?.thumb) {
+      for (const feature of features) failures.push(`${feature.id} (${title}): no image`);
       continue;
     }
-
-    const localFile = localName(feature.id, thumbUrl);
-    console.log(`GET  ${feature.id} (${leader}) -> ${localFile}`);
-
-    const response = await fetch(thumbUrl, { headers: { 'User-Agent': USER_AGENT } });
-    if (!response.ok) {
-      failures.push(`${feature.id}: ${response.status} ${thumbUrl}`);
-      continue;
+    for (const feature of features) {
+      const properties = feature.properties;
+      if (!properties.portrait) {
+        const name = localName(String(feature.id), meta.thumb);
+        const response = await fetch(meta.thumb, { headers: { 'User-Agent': UA } });
+        if (!response.ok) {
+          failures.push(`${feature.id}: ${response.status} ${meta.thumb}`);
+          continue;
+        }
+        await writeFile(resolve(outDir, name), Buffer.from(await response.arrayBuffer()));
+        properties.portrait = `worlds/world-leaders/assets/portraits/${name}`;
+        downloaded++;
+        await sleep(350);
+      }
+      properties.portraitCredit = [meta.credit, meta.license].filter(Boolean).join(' · ');
+      properties.portraitLicense = meta.license;
+      properties.portraitLicenseUrl = meta.licenseUrl;
+      properties.portraitSource = meta.source;
+      credited++;
     }
-
-    await writeFile(resolve(outDir, localFile), Buffer.from(await response.arrayBuffer()));
-    feature.properties.portrait = `worlds/world-leaders/assets/portraits/${localFile}`;
-    await sleep(400);
   }
 
   await writeFile(geojsonPath, `${JSON.stringify(geojson, null, 2)}\n`);
   console.log(`Wrote ${geojsonPath}`);
-
-  if (failures.length) {
-    console.warn('\nFailures:');
-    for (const failure of failures) console.warn(`  - ${failure}`);
-    process.exitCode = 1;
-  }
+  console.log(`portraits downloaded: ${downloaded} | credited: ${credited} | failures: ${failures.length}`);
+  for (const failure of failures.slice(0, 30)) console.warn(`  - ${failure}`);
+  if (failures.length) process.exitCode = 1;
 }
 
 main().catch((error) => {

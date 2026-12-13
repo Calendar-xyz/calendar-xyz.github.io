@@ -114,6 +114,8 @@
     "showInInfo": true,
     "infoFields": [
       { "field": "properties.portrait", "label": "Retrato", "type": "image" },
+      { "field": "properties.portraitCredit", "label": "Crédito" },
+      { "field": "properties.portraitLicenseUrl", "label": "Licencia", "type": "link" },
       { "field": "properties.leader", "label": "Líder" },
       { "field": "properties.country", "label": "País" },
       { "field": "properties.role", "label": "Cargo" },

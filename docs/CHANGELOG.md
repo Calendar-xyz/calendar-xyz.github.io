@@ -2,6 +2,12 @@
 
 Record of shipped changes. Open work lives in `ROADMAP.md`.
 
+## Portraits with credit and licence
+
+- **439 of 443 features have a portrait**, downloaded locally to `worlds/world-leaders/assets/portraits/` (~39 MB). `scripts/fetch-leader-portraits.mjs` resolves the lead image through the Wikipedia pageimages API (Spanish first, English as fallback, redirects followed), then asks Commons for the thumbnail and its metadata. Features without an image keep the role icon.
+- **Attribution travels with the image:** every portrait carries `portraitCredit` (author · licence), `portraitLicense`, `portraitLicenseUrl` and `portraitSource` (the Commons file page). The detail panel shows **Crédito** and a **Licencia** link, so the attribution is visible wherever the photo is.
+- Credits are whatever Commons declares, and are not re-checked: e.g. Commons attributes the current Steinmeier portrait to “The President's Office, Maldives”, and that is what the panel shows (upstream metadata, not inferred here).
+
 ## World Leaders covers every country
 
 - **Generated from the API, not hand-written.** `scripts/fetch-world-leaders.mjs` (also `pnpm fetch:leaders`) reads the current-leaders roster through the Wikipedia API, resolves every country and person to a Wikidata QID (pageprops, following redirects) and takes the office start date, capital coordinates, ISO code, continent and English labels from Wikidata. People whose Wikidata statement has no date fall back to their article intro. One row per office: head of state and head of government when they are different people.
