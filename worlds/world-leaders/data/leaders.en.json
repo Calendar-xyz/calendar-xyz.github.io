@@ -656,5 +656,173 @@
     "country": "Papua New Guinea",
     "continent": "Oceania",
     "bio": "Papua New Guinean politician, Prime Minister of the Independent State of Papua New Guinea since May 2019."
+  },
+  "leader-es-suarez": {
+    "role": "Prime Minister",
+    "roleGroup": "Head of Government",
+    "country": "Spain",
+    "continent": "Europe",
+    "bio": "UCD politician and central figure of the Spanish Transition, Prime Minister from 1976 to 1981."
+  },
+  "leader-es-calvo-sotelo": {
+    "role": "Prime Minister",
+    "roleGroup": "Head of Government",
+    "country": "Spain",
+    "continent": "Europe",
+    "bio": "UCD engineer and politician, Prime Minister from 1981 to 1982."
+  },
+  "leader-es-gonzalez": {
+    "role": "Prime Minister",
+    "roleGroup": "Head of Government",
+    "country": "Spain",
+    "continent": "Europe",
+    "bio": "PSOE lawyer and politician, Prime Minister from 1982 to 1996."
+  },
+  "leader-es-aznar": {
+    "role": "Prime Minister",
+    "roleGroup": "Head of Government",
+    "country": "Spain",
+    "continent": "Europe",
+    "bio": "PP politician, Prime Minister from 1996 to 2004."
+  },
+  "leader-es-zapatero": {
+    "role": "Prime Minister",
+    "roleGroup": "Head of Government",
+    "country": "Spain",
+    "continent": "Europe",
+    "bio": "PSOE politician, Prime Minister from 2004 to 2011."
+  },
+  "leader-es-rajoy": {
+    "role": "Prime Minister",
+    "roleGroup": "Head of Government",
+    "country": "Spain",
+    "continent": "Europe",
+    "bio": "PP politician and land registrar, Prime Minister from 2011 to 2018."
+  },
+  "leader-fr-de-gaulle": {
+    "role": "President",
+    "roleGroup": "Presidency",
+    "country": "France",
+    "continent": "Europe",
+    "bio": "Soldier and statesman, founder of the Fifth Republic and President of France from 1959 to 1969."
+  },
+  "leader-fr-poher-1969": {
+    "role": "Acting President",
+    "roleGroup": "Presidency",
+    "country": "France",
+    "continent": "Europe",
+    "bio": "Centrist politician and Senate president, acting President of the Republic in 1969."
+  },
+  "leader-fr-pompidou": {
+    "role": "President",
+    "roleGroup": "Presidency",
+    "country": "France",
+    "continent": "Europe",
+    "bio": "Gaullist politician, President of France from 1969 to 1974."
+  },
+  "leader-fr-poher-1974": {
+    "role": "Acting President",
+    "roleGroup": "Presidency",
+    "country": "France",
+    "continent": "Europe",
+    "bio": "Centrist politician and Senate president, acting President of the Republic in 1974."
+  },
+  "leader-fr-giscard": {
+    "role": "President",
+    "roleGroup": "Presidency",
+    "country": "France",
+    "continent": "Europe",
+    "bio": "Liberal politician, President of France from 1974 to 1981."
+  },
+  "leader-fr-mitterrand": {
+    "role": "President",
+    "roleGroup": "Presidency",
+    "country": "France",
+    "continent": "Europe",
+    "bio": "Socialist politician, President of France from 1981 to 1995."
+  },
+  "leader-fr-chirac": {
+    "role": "President",
+    "roleGroup": "Presidency",
+    "country": "France",
+    "continent": "Europe",
+    "bio": "Gaullist politician, President of France from 1995 to 2007."
+  },
+  "leader-fr-sarkozy": {
+    "role": "President",
+    "roleGroup": "Presidency",
+    "country": "France",
+    "continent": "Europe",
+    "bio": "UMP politician, President of France from 2007 to 2012."
+  },
+  "leader-fr-hollande": {
+    "role": "President",
+    "roleGroup": "Presidency",
+    "country": "France",
+    "continent": "Europe",
+    "bio": "Socialist politician, President of France from 2012 to 2017."
+  },
+  "leader-de-adenauer": {
+    "role": "Chancellor",
+    "roleGroup": "Head of Government",
+    "country": "Germany",
+    "continent": "Europe",
+    "bio": "CDU politician, first federal chancellor of West Germany, from 1949 to 1963."
+  },
+  "leader-de-erhard": {
+    "role": "Chancellor",
+    "roleGroup": "Head of Government",
+    "country": "Germany",
+    "continent": "Europe",
+    "bio": "CDU economist and politician, federal chancellor from 1963 to 1966."
+  },
+  "leader-de-kiesinger": {
+    "role": "Chancellor",
+    "roleGroup": "Head of Government",
+    "country": "Germany",
+    "continent": "Europe",
+    "bio": "CDU politician, federal chancellor from 1966 to 1969."
+  },
+  "leader-de-brandt": {
+    "role": "Chancellor",
+    "roleGroup": "Head of Government",
+    "country": "Germany",
+    "continent": "Europe",
+    "bio": "SPD politician, federal chancellor from 1969 to 1974 and Nobel Peace laureate."
+  },
+  "leader-de-schmidt": {
+    "role": "Chancellor",
+    "roleGroup": "Head of Government",
+    "country": "Germany",
+    "continent": "Europe",
+    "bio": "SPD politician, federal chancellor from 1974 to 1982."
+  },
+  "leader-de-kohl": {
+    "role": "Chancellor",
+    "roleGroup": "Head of Government",
+    "country": "Germany",
+    "continent": "Europe",
+    "bio": "CDU politician, federal chancellor from 1982 to 1998 and architect of German reunification."
+  },
+  "leader-de-schroder": {
+    "role": "Chancellor",
+    "roleGroup": "Head of Government",
+    "country": "Germany",
+    "continent": "Europe",
+    "bio": "SPD politician, federal chancellor from 1998 to 2005."
+  },
+  "leader-de-merkel": {
+    "role": "Chancellor",
+    "roleGroup": "Head of Government",
+    "country": "Germany",
+    "continent": "Europe",
+    "bio": "CDU physicist and politician, federal chancellor from 2005 to 2021."
+  },
+  "leader-de-merz": {
+    "role": "Chancellor",
+    "roleGroup": "Head of Government",
+    "country": "Germany",
+    "continent": "Europe",
+    "bio": "CDU politician, federal chancellor since May 2025."
   }
 }

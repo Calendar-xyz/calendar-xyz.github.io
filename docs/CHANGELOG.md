@@ -8,7 +8,15 @@ Record of shipped changes. Open work lives in `ROADMAP.md`.
 - **No more silent clamping.** Years, months and decades outside the declared range are disabled, paging stops at the edges, and the selection never changes while browsing (a `Selected: …` line with `↩` appears instead). Jump accepts `1995`, `1995-03`, `1995-03-14` or `today` in the displayed calendar system, previews the resolved date (both calendars in Islamic/Hebrew/Julian) and rejects out-of-range input with a message.
 - **Keyboard:** arrows, `Home`/`End`, `PageUp`/`PageDown`, `-`/`+` to zoom, `j` for the field, `t` for today, `Enter` to pick or zoom in, `Esc` to close. The day grid and pick grids use a roving tabindex.
 - Opening the popover always starts at the days view of the selection (the old level used to persist and reopen on a stale page), and the chip formats dates in the active language instead of always English.
-- Engine logic lives in `src/engine/time/temporal-range.ts` with 18 tests; design and decisions in [temporal-navigator.md](temporal-navigator.md). The `world-leaders` history that motivates it (mandates with sources) is still pending.
+- Engine logic lives in `src/engine/time/temporal-range.ts` with 18 tests; design and decisions in [temporal-navigator.md](temporal-navigator.md).
+
+## World Leaders becomes historical (pilot: Spain, France, Germany)
+
+- **One feature per mandate.** Spain (presidents since the 1978 Constitution), France (presidents of the Fifth Republic, acting presidents included) and Germany (federal chancellors since the 1949 Basic Law) now carry `properties.temporal.range { from, to }` plus a `source` link to the list they were taken from. 24 mandates added; `inOfficeSince` stays as the start date. Ranges are inclusive, so `to` is the day before the successor's first day.
+- **Every other country gets an open range from its `inOfficeSince`.** The past now shows "no leader" there instead of today's leader; 1949–2030 is a real 81-year span for the navigator (decades → years → months → days).
+- **Germany's current chancellor updated** from Olaf Scholz (2021-12-08 – 2025-05-05) to Friedrich Merz (since 2025-05-06).
+- `calendar.min` is now 1949-01-01 and `systems.time` is on for this world. Portraits for the historical figures are still missing (the marker falls back to the role icon).
+- Verified: 20 Sep 1949 shows only Adenauer; 1960, de Gaulle and Adenauer; 1995-06-15, González, Chirac and Kohl; today, 81 leaders including Merz.
 
 ## Home at the root, `welcome` manifest field removed
 

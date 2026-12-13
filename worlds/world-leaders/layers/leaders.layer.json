@@ -120,7 +120,8 @@
       { "field": "properties.party", "label": "Partido" },
       { "field": "properties.inOfficeSince", "label": "En el cargo desde" },
       { "field": "properties.bio", "label": "Biografía" },
-      { "field": "properties.wikiUrl", "label": "Wikipedia", "type": "link" }
+      { "field": "properties.wikiUrl", "label": "Wikipedia", "type": "link" },
+      { "field": "properties.source", "label": "Fuente", "type": "link" }
     ]
   }
 }

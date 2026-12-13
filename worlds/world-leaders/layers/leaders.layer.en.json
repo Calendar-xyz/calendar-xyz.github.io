@@ -29,7 +29,8 @@
       { "field": "properties.party", "label": "Party" },
       { "field": "properties.inOfficeSince", "label": "In office since" },
       { "field": "properties.bio", "label": "Biography" },
-      { "field": "properties.wikiUrl", "label": "Wikipedia" }
+      { "field": "properties.wikiUrl", "label": "Wikipedia" },
+      { "field": "properties.source", "label": "Source" }
     ]
   }
 }

@@ -16,7 +16,13 @@
         "inOfficeSince": "2018-06-02",
         "portrait": "worlds/world-leaders/assets/portraits/es.jpg",
         "bio": "Economista y político español, presidente del Gobierno de España desde junio de 2018 y secretario general del PSOE.",
-        "wikiUrl": "https://es.wikipedia.org/wiki/Pedro_S%C3%A1nchez"
+        "wikiUrl": "https://es.wikipedia.org/wiki/Pedro_S%C3%A1nchez",
+        "temporal": {
+          "range": {
+            "from": "2018-06-02"
+          }
+        },
+        "source": "https://es.wikipedia.org/wiki/Anexo:Presidentes_del_Gobierno_de_Espa%C3%B1a"
       },
       "geometry": {
         "type": "Point",
@@ -41,7 +47,13 @@
         "inOfficeSince": "2017-05-14",
         "portrait": "worlds/world-leaders/assets/portraits/fr.jpg",
         "bio": "Político francés, presidente de la República Francesa y copríncipe de Andorra desde mayo de 2017.",
-        "wikiUrl": "https://es.wikipedia.org/wiki/Emmanuel_Macron"
+        "wikiUrl": "https://es.wikipedia.org/wiki/Emmanuel_Macron",
+        "temporal": {
+          "range": {
+            "from": "2017-05-14"
+          }
+        },
+        "source": "https://es.wikipedia.org/wiki/Presidente_de_Francia"
       },
       "geometry": {
         "type": "Point",
@@ -66,7 +78,14 @@
         "inOfficeSince": "2021-12-08",
         "portrait": "worlds/world-leaders/assets/portraits/de.jpg",
         "bio": "Político alemán, canciller federal de Alemania desde diciembre de 2021.",
-        "wikiUrl": "https://es.wikipedia.org/wiki/Olaf_Scholz"
+        "wikiUrl": "https://es.wikipedia.org/wiki/Olaf_Scholz",
+        "temporal": {
+          "range": {
+            "from": "2021-12-08",
+            "to": "2025-05-05"
+          }
+        },
+        "source": "https://es.wikipedia.org/wiki/Canciller_de_Alemania"
       },
       "geometry": {
         "type": "Point",
@@ -91,7 +110,12 @@
         "inOfficeSince": "2024-07-05",
         "portrait": "worlds/world-leaders/assets/portraits/uk.jpg",
         "bio": "Abogado y político británico, primer ministro del Reino Unido desde julio de 2024 tras la victoria laborista.",
-        "wikiUrl": "https://es.wikipedia.org/wiki/Keir_Starmer"
+        "wikiUrl": "https://es.wikipedia.org/wiki/Keir_Starmer",
+        "temporal": {
+          "range": {
+            "from": "2024-07-05"
+          }
+        }
       },
       "geometry": {
         "type": "Point",
@@ -116,7 +140,12 @@
         "inOfficeSince": "2021-01-20",
         "portrait": "worlds/world-leaders/assets/portraits/us.jpg",
         "bio": "46.º presidente de los Estados Unidos. Anteriormente ejerció como 47.º vicepresidente de 2009 a 2017.",
-        "wikiUrl": "https://es.wikipedia.org/wiki/Joe_Biden"
+        "wikiUrl": "https://es.wikipedia.org/wiki/Joe_Biden",
+        "temporal": {
+          "range": {
+            "from": "2021-01-20"
+          }
+        }
       },
       "geometry": {
         "type": "Point",
@@ -141,7 +170,12 @@
         "inOfficeSince": "2015-11-04",
         "portrait": "worlds/world-leaders/assets/portraits/ca.jpg",
         "bio": "Político canadiense, 23.º primer ministro de Canadá desde noviembre de 2015.",
-        "wikiUrl": "https://es.wikipedia.org/wiki/Justin_Trudeau"
+        "wikiUrl": "https://es.wikipedia.org/wiki/Justin_Trudeau",
+        "temporal": {
+          "range": {
+            "from": "2015-11-04"
+          }
+        }
       },
       "geometry": {
         "type": "Point",
@@ -166,7 +200,12 @@
         "inOfficeSince": "2022-10-22",
         "portrait": "worlds/world-leaders/assets/portraits/it.jpg",
         "bio": "Política y periodista italiana, presidenta del Consejo de Ministros de Italia desde octubre de 2022.",
-        "wikiUrl": "https://es.wikipedia.org/wiki/Giorgia_Meloni"
+        "wikiUrl": "https://es.wikipedia.org/wiki/Giorgia_Meloni",
+        "temporal": {
+          "range": {
+            "from": "2022-10-22"
+          }
+        }
       },
       "geometry": {
         "type": "Point",
@@ -191,7 +230,12 @@
         "inOfficeSince": "2024-10-01",
         "portrait": "worlds/world-leaders/assets/portraits/jp.jpg",
         "bio": "Político japonés, primer ministro de Japón desde octubre de 2024 y presidente del PLD.",
-        "wikiUrl": "https://es.wikipedia.org/wiki/Shigeru_Ishiba"
+        "wikiUrl": "https://es.wikipedia.org/wiki/Shigeru_Ishiba",
+        "temporal": {
+          "range": {
+            "from": "2024-10-01"
+          }
+        }
       },
       "geometry": {
         "type": "Point",
@@ -216,7 +260,12 @@
         "inOfficeSince": "2014-05-26",
         "portrait": "worlds/world-leaders/assets/portraits/in.jpg",
         "bio": "Político indio, primer ministro de la India desde mayo de 2014.",
-        "wikiUrl": "https://es.wikipedia.org/wiki/Narendra_Modi"
+        "wikiUrl": "https://es.wikipedia.org/wiki/Narendra_Modi",
+        "temporal": {
+          "range": {
+            "from": "2014-05-26"
+          }
+        }
       },
       "geometry": {
         "type": "Point",
@@ -241,7 +290,12 @@
         "inOfficeSince": "2023-01-01",
         "portrait": "worlds/world-leaders/assets/portraits/br.jpg",
         "bio": "Sindicalista y político brasileño, 39.º presidente de la República Federativa del Brasil desde enero de 2023.",
-        "wikiUrl": "https://es.wikipedia.org/wiki/Luiz_In%C3%A1cio_Lula_da_Silva"
+        "wikiUrl": "https://es.wikipedia.org/wiki/Luiz_In%C3%A1cio_Lula_da_Silva",
+        "temporal": {
+          "range": {
+            "from": "2023-01-01"
+          }
+        }
       },
       "geometry": {
         "type": "Point",
@@ -266,7 +320,12 @@
         "inOfficeSince": "2024-10-01",
         "portrait": "worlds/world-leaders/assets/portraits/mx.jpg",
         "bio": "Científica y política mexicana, primera mujer presidenta de los Estados Unidos Mexicanos desde octubre de 2024.",
-        "wikiUrl": "https://es.wikipedia.org/wiki/Claudia_Sheinbaum"
+        "wikiUrl": "https://es.wikipedia.org/wiki/Claudia_Sheinbaum",
+        "temporal": {
+          "range": {
+            "from": "2024-10-01"
+          }
+        }
       },
       "geometry": {
         "type": "Point",
@@ -291,7 +350,12 @@
         "inOfficeSince": "2022-05-23",
         "portrait": "worlds/world-leaders/assets/portraits/au.jpg",
         "bio": "Político australiano, 31.º primer ministro de Australia y líder del Partido Laborista desde 2019.",
-        "wikiUrl": "https://es.wikipedia.org/wiki/Anthony_Albanese"
+        "wikiUrl": "https://es.wikipedia.org/wiki/Anthony_Albanese",
+        "temporal": {
+          "range": {
+            "from": "2022-05-23"
+          }
+        }
       },
       "geometry": {
         "type": "Point",
@@ -316,7 +380,12 @@
         "inOfficeSince": "2018-02-15",
         "portrait": "worlds/world-leaders/assets/portraits/za.jpg",
         "bio": "Empresario y político sudafricano, presidente de la República de Sudáfrica desde febrero de 2018.",
-        "wikiUrl": "https://es.wikipedia.org/wiki/Cyril_Ramaphosa"
+        "wikiUrl": "https://es.wikipedia.org/wiki/Cyril_Ramaphosa",
+        "temporal": {
+          "range": {
+            "from": "2018-02-15"
+          }
+        }
       },
       "geometry": {
         "type": "Point",
@@ -341,7 +410,12 @@
         "inOfficeSince": "2023-12-10",
         "portrait": "worlds/world-leaders/assets/portraits/ar.png",
         "bio": "Economista y político argentino, presidente de la Nación Argentina desde diciembre de 2023.",
-        "wikiUrl": "https://es.wikipedia.org/wiki/Javier_Milei"
+        "wikiUrl": "https://es.wikipedia.org/wiki/Javier_Milei",
+        "temporal": {
+          "range": {
+            "from": "2023-12-10"
+          }
+        }
       },
       "geometry": {
         "type": "Point",
@@ -366,7 +440,12 @@
         "inOfficeSince": "2024-04-02",
         "portrait": "worlds/world-leaders/assets/portraits/pt.jpg",
         "bio": "Abogado y político portugués, primer ministro de Portugal desde abril de 2024.",
-        "wikiUrl": "https://es.wikipedia.org/wiki/Lu%C3%ADs_Montenegro"
+        "wikiUrl": "https://es.wikipedia.org/wiki/Lu%C3%ADs_Montenegro",
+        "temporal": {
+          "range": {
+            "from": "2024-04-02"
+          }
+        }
       },
       "geometry": {
         "type": "Point",
@@ -391,7 +470,12 @@
         "inOfficeSince": "2022-03-11",
         "portrait": "worlds/world-leaders/assets/portraits/cl.jpg",
         "bio": "Político chileno, presidente de la República de Chile desde marzo de 2022.",
-        "wikiUrl": "https://es.wikipedia.org/wiki/Gabriel_Boric"
+        "wikiUrl": "https://es.wikipedia.org/wiki/Gabriel_Boric",
+        "temporal": {
+          "range": {
+            "from": "2022-03-11"
+          }
+        }
       },
       "geometry": {
         "type": "Point",
@@ -416,7 +500,12 @@
         "inOfficeSince": "2023-12-13",
         "portrait": "worlds/world-leaders/assets/portraits/pl.jpg",
         "bio": "Historiador y político polaco, primer ministro de Polonia desde diciembre de 2023. Ex presidente del Consejo Europeo.",
-        "wikiUrl": "https://es.wikipedia.org/wiki/Donald_Tusk"
+        "wikiUrl": "https://es.wikipedia.org/wiki/Donald_Tusk",
+        "temporal": {
+          "range": {
+            "from": "2023-12-13"
+          }
+        }
       },
       "geometry": {
         "type": "Point",
@@ -441,7 +530,12 @@
         "inOfficeSince": "2022-05-10",
         "portrait": "worlds/world-leaders/assets/portraits/kr.jpg",
         "bio": "Jurista y político surcoreano, 13.º presidente de la República de Corea desde mayo de 2022.",
-        "wikiUrl": "https://es.wikipedia.org/wiki/Yoon_Suk-yeol"
+        "wikiUrl": "https://es.wikipedia.org/wiki/Yoon_Suk-yeol",
+        "temporal": {
+          "range": {
+            "from": "2022-05-10"
+          }
+        }
       },
       "geometry": {
         "type": "Point",
@@ -466,7 +560,12 @@
         "inOfficeSince": "2022-10-18",
         "portrait": "worlds/world-leaders/assets/portraits/se.jpg",
         "bio": "Economista y político sueco, primer ministro del Reino de Suecia desde octubre de 2022.",
-        "wikiUrl": "https://es.wikipedia.org/wiki/Ulf_Kristersson"
+        "wikiUrl": "https://es.wikipedia.org/wiki/Ulf_Kristersson",
+        "temporal": {
+          "range": {
+            "from": "2022-10-18"
+          }
+        }
       },
       "geometry": {
         "type": "Point",
@@ -491,7 +590,12 @@
         "inOfficeSince": "2021-10-14",
         "portrait": "worlds/world-leaders/assets/portraits/no.jpg",
         "bio": "Político noruego, primer ministro del Reino de Noruega desde octubre de 2021.",
-        "wikiUrl": "https://es.wikipedia.org/wiki/Jonas_Gahr_St%C3%B8re"
+        "wikiUrl": "https://es.wikipedia.org/wiki/Jonas_Gahr_St%C3%B8re",
+        "temporal": {
+          "range": {
+            "from": "2021-10-14"
+          }
+        }
       },
       "geometry": {
         "type": "Point",
@@ -516,7 +620,12 @@
         "inOfficeSince": "2012-05-07",
         "portrait": "worlds/world-leaders/assets/portraits/ru.jpg",
         "bio": "Político y exagente de inteligencia ruso, presidente de la Federación de Rusia desde 2012 (y anteriormente entre 2000 y 2008).",
-        "wikiUrl": "https://es.wikipedia.org/wiki/Vlad%C3%ADmir_Putin"
+        "wikiUrl": "https://es.wikipedia.org/wiki/Vlad%C3%ADmir_Putin",
+        "temporal": {
+          "range": {
+            "from": "2012-05-07"
+          }
+        }
       },
       "geometry": {
         "type": "Point",
@@ -541,7 +650,12 @@
         "inOfficeSince": "2019-06-01",
         "portrait": "worlds/world-leaders/assets/portraits/sv.jpg",
         "bio": "Empresario y político salvadoreño, presidente de la República de El Salvador desde junio de 2019.",
-        "wikiUrl": "https://es.wikipedia.org/wiki/Nayib_Bukele"
+        "wikiUrl": "https://es.wikipedia.org/wiki/Nayib_Bukele",
+        "temporal": {
+          "range": {
+            "from": "2019-06-01"
+          }
+        }
       },
       "geometry": {
         "type": "Point",
@@ -566,7 +680,12 @@
         "inOfficeSince": "2021-10-07",
         "portrait": "worlds/world-leaders/assets/portraits/ma.jpg",
         "bio": "Empresario y político marroquí, jefe del Gobierno del Reino de Marruecos desde octubre de 2021.",
-        "wikiUrl": "https://es.wikipedia.org/wiki/Aziz_Akhannouch"
+        "wikiUrl": "https://es.wikipedia.org/wiki/Aziz_Akhannouch",
+        "temporal": {
+          "range": {
+            "from": "2021-10-07"
+          }
+        }
       },
       "geometry": {
         "type": "Point",
@@ -591,7 +710,12 @@
         "inOfficeSince": "2022-12-29",
         "portrait": "worlds/world-leaders/assets/portraits/il.jpg",
         "bio": "Político israelí, primer ministro del Estado de Israel desde diciembre de 2022, cargo que ya ocupó entre 1996-1999 y 2009-2021.",
-        "wikiUrl": "https://es.wikipedia.org/wiki/Benjam%C3%ADn_Netanyahu"
+        "wikiUrl": "https://es.wikipedia.org/wiki/Benjam%C3%ADn_Netanyahu",
+        "temporal": {
+          "range": {
+            "from": "2022-12-29"
+          }
+        }
       },
       "geometry": {
         "type": "Point",
@@ -616,7 +740,12 @@
         "inOfficeSince": "2022-09-27",
         "portrait": "worlds/world-leaders/assets/portraits/sa.jpg",
         "bio": "Príncipe heredero y primer ministro del Reino de Arabia Saudí desde septiembre de 2022, impulsor del plan de reformas Visión 2030.",
-        "wikiUrl": "https://es.wikipedia.org/wiki/Mohamed_bin_Salm%C3%A1n"
+        "wikiUrl": "https://es.wikipedia.org/wiki/Mohamed_bin_Salm%C3%A1n",
+        "temporal": {
+          "range": {
+            "from": "2022-09-27"
+          }
+        }
       },
       "geometry": {
         "type": "Point",
@@ -641,7 +770,12 @@
         "inOfficeSince": "2026-01-01",
         "portrait": "worlds/world-leaders/assets/portraits/ch.jpg",
         "bio": "Político suizo y miembro del Consejo Federal, presidente de la Confederación Suiza para el año 2026 (cargo anual y rotatorio).",
-        "wikiUrl": "https://es.wikipedia.org/wiki/Guy_Parmelin"
+        "wikiUrl": "https://es.wikipedia.org/wiki/Guy_Parmelin",
+        "temporal": {
+          "range": {
+            "from": "2026-01-01"
+          }
+        }
       },
       "geometry": {
         "type": "Point",
@@ -666,7 +800,12 @@
         "inOfficeSince": "2019-07-08",
         "portrait": "worlds/world-leaders/assets/portraits/gr.jpg",
         "bio": "Político griego, primer ministro de la República Helénica desde julio de 2019.",
-        "wikiUrl": "https://es.wikipedia.org/wiki/Kyriakos_Mitsotakis"
+        "wikiUrl": "https://es.wikipedia.org/wiki/Kyriakos_Mitsotakis",
+        "temporal": {
+          "range": {
+            "from": "2019-07-08"
+          }
+        }
       },
       "geometry": {
         "type": "Point",
@@ -691,7 +830,12 @@
         "inOfficeSince": "2019-05-20",
         "portrait": "worlds/world-leaders/assets/portraits/ua.jpg",
         "bio": "Actor, guionista y político ucraniano, presidente de Ucrania desde mayo de 2019.",
-        "wikiUrl": "https://es.wikipedia.org/wiki/Volod%C3%ADmir_Zelenski"
+        "wikiUrl": "https://es.wikipedia.org/wiki/Volod%C3%ADmir_Zelenski",
+        "temporal": {
+          "range": {
+            "from": "2019-05-20"
+          }
+        }
       },
       "geometry": {
         "type": "Point",
@@ -716,7 +860,12 @@
         "inOfficeSince": "2022-08-07",
         "portrait": "worlds/world-leaders/assets/portraits/co.jpg",
         "bio": "Economista y político colombiano, presidente de la República de Colombia desde agosto de 2022.",
-        "wikiUrl": "https://es.wikipedia.org/wiki/Gustavo_Petro"
+        "wikiUrl": "https://es.wikipedia.org/wiki/Gustavo_Petro",
+        "temporal": {
+          "range": {
+            "from": "2022-08-07"
+          }
+        }
       },
       "geometry": {
         "type": "Point",
@@ -741,7 +890,12 @@
         "inOfficeSince": "2023-11-27",
         "portrait": "worlds/world-leaders/assets/portraits/nz.png",
         "bio": "Empresario y político neozelandés, primer ministro de Nueva Zelanda desde noviembre de 2023.",
-        "wikiUrl": "https://es.wikipedia.org/wiki/Christopher_Luxon"
+        "wikiUrl": "https://es.wikipedia.org/wiki/Christopher_Luxon",
+        "temporal": {
+          "range": {
+            "from": "2023-11-27"
+          }
+        }
       },
       "geometry": {
         "type": "Point",
@@ -766,7 +920,12 @@
         "inOfficeSince": "2013-03-14",
         "portrait": "worlds/world-leaders/assets/portraits/cn.jpg",
         "bio": "Político chino, presidente de la República Popular China y secretario general del Partido Comunista de China desde 2012-2013.",
-        "wikiUrl": "https://es.wikipedia.org/wiki/Xi_Jinping"
+        "wikiUrl": "https://es.wikipedia.org/wiki/Xi_Jinping",
+        "temporal": {
+          "range": {
+            "from": "2013-03-14"
+          }
+        }
       },
       "geometry": {
         "type": "Point",
@@ -792,7 +951,12 @@
         "inOfficeSince": "2022-09-08",
         "portrait": "worlds/world-leaders/assets/portraits/gb.jpg",
         "bio": "Rey del Reino Unido y de otros catorce reinos de la Mancomunidad de Naciones desde septiembre de 2022.",
-        "wikiUrl": "https://es.wikipedia.org/wiki/Carlos_III_del_Reino_Unido"
+        "wikiUrl": "https://es.wikipedia.org/wiki/Carlos_III_del_Reino_Unido",
+        "temporal": {
+          "range": {
+            "from": "2022-09-08"
+          }
+        }
       },
       "geometry": {
         "type": "Point",
@@ -817,7 +981,12 @@
         "inOfficeSince": "2019-05-01",
         "portrait": "worlds/world-leaders/assets/portraits/jp-emperor.jpg",
         "bio": "126.º emperador de Japón desde mayo de 2019, tras la abdicación de su padre Akihito.",
-        "wikiUrl": "https://es.wikipedia.org/wiki/Naruhito"
+        "wikiUrl": "https://es.wikipedia.org/wiki/Naruhito",
+        "temporal": {
+          "range": {
+            "from": "2019-05-01"
+          }
+        }
       },
       "geometry": {
         "type": "Point",
@@ -842,7 +1011,12 @@
         "inOfficeSince": "2014-06-19",
         "portrait": "worlds/world-leaders/assets/portraits/es-king.jpg",
         "bio": "Rey de España desde junio de 2014, tras la abdicación de su padre Juan Carlos I.",
-        "wikiUrl": "https://es.wikipedia.org/wiki/Felipe_VI_de_Espa%C3%B1a"
+        "wikiUrl": "https://es.wikipedia.org/wiki/Felipe_VI_de_Espa%C3%B1a",
+        "temporal": {
+          "range": {
+            "from": "2014-06-19"
+          }
+        }
       },
       "geometry": {
         "type": "Point",
@@ -867,7 +1041,12 @@
         "inOfficeSince": "1973-09-15",
         "portrait": "worlds/world-leaders/assets/portraits/se-king.jpg",
         "bio": "Rey de Suecia desde septiembre de 1973, el monarca con más años en el trono de la historia sueca.",
-        "wikiUrl": "https://es.wikipedia.org/wiki/Carlos_XVI_Gustavo_de_Suecia"
+        "wikiUrl": "https://es.wikipedia.org/wiki/Carlos_XVI_Gustavo_de_Suecia",
+        "temporal": {
+          "range": {
+            "from": "1973-09-15"
+          }
+        }
       },
       "geometry": {
         "type": "Point",
@@ -892,7 +1071,12 @@
         "inOfficeSince": "1991-01-17",
         "portrait": "worlds/world-leaders/assets/portraits/no-king.jpg",
         "bio": "Rey de Noruega desde enero de 1991.",
-        "wikiUrl": "https://es.wikipedia.org/wiki/Harald_V_de_Noruega"
+        "wikiUrl": "https://es.wikipedia.org/wiki/Harald_V_de_Noruega",
+        "temporal": {
+          "range": {
+            "from": "1991-01-17"
+          }
+        }
       },
       "geometry": {
         "type": "Point",
@@ -917,7 +1101,12 @@
         "inOfficeSince": "1999-07-23",
         "portrait": "worlds/world-leaders/assets/portraits/ma-king.jpg",
         "bio": "Rey de Marruecos desde julio de 1999, tras el fallecimiento de su padre Hasán II.",
-        "wikiUrl": "https://es.wikipedia.org/wiki/Mohamed_VI_de_Marruecos"
+        "wikiUrl": "https://es.wikipedia.org/wiki/Mohamed_VI_de_Marruecos",
+        "temporal": {
+          "range": {
+            "from": "1999-07-23"
+          }
+        }
       },
       "geometry": {
         "type": "Point",
@@ -942,7 +1131,12 @@
         "inOfficeSince": "2015-01-23",
         "portrait": "worlds/world-leaders/assets/portraits/sa-king.jpg",
         "bio": "Rey de Arabia Saudí y Custodio de las Dos Sagradas Mezquitas desde enero de 2015.",
-        "wikiUrl": "https://es.wikipedia.org/wiki/Salm%C3%A1n_bin_Abdulaziz"
+        "wikiUrl": "https://es.wikipedia.org/wiki/Salm%C3%A1n_bin_Abdulaziz",
+        "temporal": {
+          "range": {
+            "from": "2015-01-23"
+          }
+        }
       },
       "geometry": {
         "type": "Point",
@@ -967,7 +1161,12 @@
         "inOfficeSince": "2013-04-30",
         "portrait": "worlds/world-leaders/assets/portraits/nl.jpg",
         "bio": "Rey de los Países Bajos desde abril de 2013, tras la abdicación de su madre Beatriz.",
-        "wikiUrl": "https://es.wikipedia.org/wiki/Guillermo_Alejandro_de_los_Pa%C3%ADses_Bajos"
+        "wikiUrl": "https://es.wikipedia.org/wiki/Guillermo_Alejandro_de_los_Pa%C3%ADses_Bajos",
+        "temporal": {
+          "range": {
+            "from": "2013-04-30"
+          }
+        }
       },
       "geometry": {
         "type": "Point",
@@ -992,7 +1191,12 @@
         "inOfficeSince": "2013-07-21",
         "portrait": "worlds/world-leaders/assets/portraits/be.jpg",
         "bio": "Rey de los belgas desde julio de 2013, tras la abdicación de su padre Alberto II.",
-        "wikiUrl": "https://es.wikipedia.org/wiki/Felipe_de_B%C3%A9lgica"
+        "wikiUrl": "https://es.wikipedia.org/wiki/Felipe_de_B%C3%A9lgica",
+        "temporal": {
+          "range": {
+            "from": "2013-07-21"
+          }
+        }
       },
       "geometry": {
         "type": "Point",
@@ -1017,7 +1221,12 @@
         "inOfficeSince": "2024-01-14",
         "portrait": "worlds/world-leaders/assets/portraits/dk.jpg",
         "bio": "Rey de Dinamarca desde enero de 2024, tras la abdicación de su madre Margarita II.",
-        "wikiUrl": "https://es.wikipedia.org/wiki/Federico_X_de_Dinamarca"
+        "wikiUrl": "https://es.wikipedia.org/wiki/Federico_X_de_Dinamarca",
+        "temporal": {
+          "range": {
+            "from": "2024-01-14"
+          }
+        }
       },
       "geometry": {
         "type": "Point",
@@ -1042,7 +1251,12 @@
         "inOfficeSince": "2016-10-13",
         "portrait": "worlds/world-leaders/assets/portraits/th.png",
         "bio": "Rey de Tailandia (Rama X) desde octubre de 2016, tras el fallecimiento de su padre Bhumibol Adulyadej.",
-        "wikiUrl": "https://es.wikipedia.org/wiki/Maha_Vajiralongkorn"
+        "wikiUrl": "https://es.wikipedia.org/wiki/Maha_Vajiralongkorn",
+        "temporal": {
+          "range": {
+            "from": "2016-10-13"
+          }
+        }
       },
       "geometry": {
         "type": "Point",
@@ -1067,7 +1281,12 @@
         "inOfficeSince": "1999-02-07",
         "portrait": "worlds/world-leaders/assets/portraits/jo.jpg",
         "bio": "Rey de Jordania desde febrero de 1999, tras el fallecimiento de su padre Hussein I.",
-        "wikiUrl": "https://es.wikipedia.org/wiki/Abdullah_II_de_Jordania"
+        "wikiUrl": "https://es.wikipedia.org/wiki/Abdullah_II_de_Jordania",
+        "temporal": {
+          "range": {
+            "from": "1999-02-07"
+          }
+        }
       },
       "geometry": {
         "type": "Point",
@@ -1092,7 +1311,12 @@
         "inOfficeSince": "2024-10-20",
         "portrait": "worlds/world-leaders/assets/portraits/id.jpg",
         "bio": "Militar y político indonesio, presidente de la República de Indonesia desde octubre de 2024.",
-        "wikiUrl": "https://es.wikipedia.org/wiki/Prabowo_Subianto"
+        "wikiUrl": "https://es.wikipedia.org/wiki/Prabowo_Subianto",
+        "temporal": {
+          "range": {
+            "from": "2024-10-20"
+          }
+        }
       },
       "geometry": {
         "type": "Point",
@@ -1117,7 +1341,12 @@
         "inOfficeSince": "2024-03-04",
         "portrait": "worlds/world-leaders/assets/portraits/pk.jpg",
         "bio": "Político pakistaní, primer ministro de la República Islámica de Pakistán desde marzo de 2024.",
-        "wikiUrl": "https://es.wikipedia.org/wiki/Shehbaz_Sharif"
+        "wikiUrl": "https://es.wikipedia.org/wiki/Shehbaz_Sharif",
+        "temporal": {
+          "range": {
+            "from": "2024-03-04"
+          }
+        }
       },
       "geometry": {
         "type": "Point",
@@ -1142,7 +1371,12 @@
         "inOfficeSince": "2014-08-28",
         "portrait": "worlds/world-leaders/assets/portraits/tr.jpg",
         "bio": "Político turco, presidente de la República de Turquía desde agosto de 2014, tras ejercer como primer ministro entre 2003 y 2014.",
-        "wikiUrl": "https://es.wikipedia.org/wiki/Recep_Tayyip_Erdo%C4%9Fan"
+        "wikiUrl": "https://es.wikipedia.org/wiki/Recep_Tayyip_Erdo%C4%9Fan",
+        "temporal": {
+          "range": {
+            "from": "2014-08-28"
+          }
+        }
       },
       "geometry": {
         "type": "Point",
@@ -1167,7 +1401,12 @@
         "inOfficeSince": "2024-07-28",
         "portrait": "worlds/world-leaders/assets/portraits/ir.jpg",
         "bio": "Médico y político iraní, presidente de la República Islámica de Irán desde julio de 2024.",
-        "wikiUrl": "https://es.wikipedia.org/wiki/Masoud_Pezeshkian"
+        "wikiUrl": "https://es.wikipedia.org/wiki/Masoud_Pezeshkian",
+        "temporal": {
+          "range": {
+            "from": "2024-07-28"
+          }
+        }
       },
       "geometry": {
         "type": "Point",
@@ -1192,7 +1431,12 @@
         "inOfficeSince": "2024-08-03",
         "portrait": "worlds/world-leaders/assets/portraits/vn.jpg",
         "bio": "Político y exministro de Seguridad Pública vietnamita, secretario general del Partido Comunista de Vietnam desde agosto de 2024.",
-        "wikiUrl": "https://es.wikipedia.org/wiki/T%C3%B4_L%C3%A2m"
+        "wikiUrl": "https://es.wikipedia.org/wiki/T%C3%B4_L%C3%A2m",
+        "temporal": {
+          "range": {
+            "from": "2024-08-03"
+          }
+        }
       },
       "geometry": {
         "type": "Point",
@@ -1217,7 +1461,12 @@
         "inOfficeSince": "2022-06-30",
         "portrait": "worlds/world-leaders/assets/portraits/ph.jpg",
         "bio": "Político filipino, 17.º presidente de la República de Filipinas desde junio de 2022.",
-        "wikiUrl": "https://es.wikipedia.org/wiki/Bongbong_Marcos"
+        "wikiUrl": "https://es.wikipedia.org/wiki/Bongbong_Marcos",
+        "temporal": {
+          "range": {
+            "from": "2022-06-30"
+          }
+        }
       },
       "geometry": {
         "type": "Point",
@@ -1242,7 +1491,12 @@
         "inOfficeSince": "2022-11-24",
         "portrait": "worlds/world-leaders/assets/portraits/my.jpg",
         "bio": "Político malasio, primer ministro de Malasia desde noviembre de 2022.",
-        "wikiUrl": "https://es.wikipedia.org/wiki/Anwar_Ibrahim"
+        "wikiUrl": "https://es.wikipedia.org/wiki/Anwar_Ibrahim",
+        "temporal": {
+          "range": {
+            "from": "2022-11-24"
+          }
+        }
       },
       "geometry": {
         "type": "Point",
@@ -1267,7 +1521,12 @@
         "inOfficeSince": "2024-05-15",
         "portrait": "worlds/world-leaders/assets/portraits/sg.jpg",
         "bio": "Economista y político singapurense, primer ministro de Singapur desde mayo de 2024.",
-        "wikiUrl": "https://es.wikipedia.org/wiki/Lawrence_Wong"
+        "wikiUrl": "https://es.wikipedia.org/wiki/Lawrence_Wong",
+        "temporal": {
+          "range": {
+            "from": "2024-05-15"
+          }
+        }
       },
       "geometry": {
         "type": "Point",
@@ -1292,7 +1551,12 @@
         "inOfficeSince": "2013-06-25",
         "portrait": "worlds/world-leaders/assets/portraits/qa.jpg",
         "bio": "Emir de Catar desde junio de 2013, tras la abdicación de su padre Hamad bin Jalifa.",
-        "wikiUrl": "https://es.wikipedia.org/wiki/Tamim_bin_Hamad_Al_Thani"
+        "wikiUrl": "https://es.wikipedia.org/wiki/Tamim_bin_Hamad_Al_Thani",
+        "temporal": {
+          "range": {
+            "from": "2013-06-25"
+          }
+        }
       },
       "geometry": {
         "type": "Point",
@@ -1317,7 +1581,12 @@
         "inOfficeSince": "2022-05-14",
         "portrait": "worlds/world-leaders/assets/portraits/ae.jpg",
         "bio": "Presidente de los Emiratos Árabes Unidos y emir de Abu Dabi desde mayo de 2022.",
-        "wikiUrl": "https://es.wikipedia.org/wiki/Mohamed_bin_Zayed_Al_Nahyan"
+        "wikiUrl": "https://es.wikipedia.org/wiki/Mohamed_bin_Zayed_Al_Nahyan",
+        "temporal": {
+          "range": {
+            "from": "2022-05-14"
+          }
+        }
       },
       "geometry": {
         "type": "Point",
@@ -1342,7 +1611,12 @@
         "inOfficeSince": "2011-12-17",
         "portrait": "worlds/world-leaders/assets/portraits/kp.jpg",
         "bio": "Líder supremo de la República Popular Democrática de Corea desde diciembre de 2011, secretario general del Partido del Trabajo de Corea.",
-        "wikiUrl": "https://es.wikipedia.org/wiki/Kim_Jong-un"
+        "wikiUrl": "https://es.wikipedia.org/wiki/Kim_Jong-un",
+        "temporal": {
+          "range": {
+            "from": "2011-12-17"
+          }
+        }
       },
       "geometry": {
         "type": "Point",
@@ -1367,7 +1641,12 @@
         "inOfficeSince": "2011-11-11",
         "portrait": "worlds/world-leaders/assets/portraits/ie.jpg",
         "bio": "Poeta, sociólogo y político irlandés, presidente de Irlanda desde noviembre de 2011.",
-        "wikiUrl": "https://es.wikipedia.org/wiki/Michael_D._Higgins"
+        "wikiUrl": "https://es.wikipedia.org/wiki/Michael_D._Higgins",
+        "temporal": {
+          "range": {
+            "from": "2011-11-11"
+          }
+        }
       },
       "geometry": {
         "type": "Point",
@@ -1392,7 +1671,12 @@
         "inOfficeSince": "2017-01-26",
         "portrait": "worlds/world-leaders/assets/portraits/at.jpg",
         "bio": "Economista y político austriaco, presidente federal de Austria desde enero de 2017.",
-        "wikiUrl": "https://es.wikipedia.org/wiki/Alexander_Van_der_Bellen"
+        "wikiUrl": "https://es.wikipedia.org/wiki/Alexander_Van_der_Bellen",
+        "temporal": {
+          "range": {
+            "from": "2017-01-26"
+          }
+        }
       },
       "geometry": {
         "type": "Point",
@@ -1417,7 +1701,12 @@
         "inOfficeSince": "2024-03-01",
         "portrait": "worlds/world-leaders/assets/portraits/fi.jpg",
         "bio": "Político finlandés, presidente de la República de Finlandia desde marzo de 2024.",
-        "wikiUrl": "https://es.wikipedia.org/wiki/Alexander_Stubb"
+        "wikiUrl": "https://es.wikipedia.org/wiki/Alexander_Stubb",
+        "temporal": {
+          "range": {
+            "from": "2024-03-01"
+          }
+        }
       },
       "geometry": {
         "type": "Point",
@@ -1442,7 +1731,12 @@
         "inOfficeSince": "2023-03-09",
         "portrait": "worlds/world-leaders/assets/portraits/cz.jpg",
         "bio": "Militar retirado y político checo, presidente de la República Checa desde marzo de 2023.",
-        "wikiUrl": "https://es.wikipedia.org/wiki/Petr_Pavel"
+        "wikiUrl": "https://es.wikipedia.org/wiki/Petr_Pavel",
+        "temporal": {
+          "range": {
+            "from": "2023-03-09"
+          }
+        }
       },
       "geometry": {
         "type": "Point",
@@ -1467,7 +1761,12 @@
         "inOfficeSince": "2010-05-29",
         "portrait": "worlds/world-leaders/assets/portraits/hu.jpg",
         "bio": "Político húngaro, primer ministro de Hungría desde mayo de 2010, cargo que ya ocupó entre 1998 y 2002.",
-        "wikiUrl": "https://es.wikipedia.org/wiki/Viktor_Orb%C3%A1n"
+        "wikiUrl": "https://es.wikipedia.org/wiki/Viktor_Orb%C3%A1n",
+        "temporal": {
+          "range": {
+            "from": "2010-05-29"
+          }
+        }
       },
       "geometry": {
         "type": "Point",
@@ -1492,7 +1791,12 @@
         "inOfficeSince": "2017-05-31",
         "portrait": "worlds/world-leaders/assets/portraits/rs.jpg",
         "bio": "Político serbio, presidente de Serbia desde mayo de 2017, tras ejercer como primer ministro entre 2014 y 2017.",
-        "wikiUrl": "https://es.wikipedia.org/wiki/Aleksandar_Vu%C4%8Di%C4%87"
+        "wikiUrl": "https://es.wikipedia.org/wiki/Aleksandar_Vu%C4%8Di%C4%87",
+        "temporal": {
+          "range": {
+            "from": "2017-05-31"
+          }
+        }
       },
       "geometry": {
         "type": "Point",
@@ -1517,7 +1821,12 @@
         "inOfficeSince": "2025-05-26",
         "portrait": "worlds/world-leaders/assets/portraits/ro.jpg",
         "bio": "Matemático y político rumano, presidente de Rumanía desde mayo de 2025.",
-        "wikiUrl": "https://es.wikipedia.org/wiki/Nicu%C8%99or_Dan"
+        "wikiUrl": "https://es.wikipedia.org/wiki/Nicu%C8%99or_Dan",
+        "temporal": {
+          "range": {
+            "from": "2025-05-26"
+          }
+        }
       },
       "geometry": {
         "type": "Point",
@@ -1542,7 +1851,12 @@
         "inOfficeSince": "2017-01-22",
         "portrait": "worlds/world-leaders/assets/portraits/bg.jpg",
         "bio": "General y político búlgaro, presidente de Bulgaria desde enero de 2017.",
-        "wikiUrl": "https://es.wikipedia.org/wiki/Rumen_Radev"
+        "wikiUrl": "https://es.wikipedia.org/wiki/Rumen_Radev",
+        "temporal": {
+          "range": {
+            "from": "2017-01-22"
+          }
+        }
       },
       "geometry": {
         "type": "Point",
@@ -1567,7 +1881,12 @@
         "inOfficeSince": "2020-02-19",
         "portrait": "worlds/world-leaders/assets/portraits/hr.jpg",
         "bio": "Político croata, presidente de Croacia desde febrero de 2020.",
-        "wikiUrl": "https://es.wikipedia.org/wiki/Zoran_Milanovi%C4%87"
+        "wikiUrl": "https://es.wikipedia.org/wiki/Zoran_Milanovi%C4%87",
+        "temporal": {
+          "range": {
+            "from": "2020-02-19"
+          }
+        }
       },
       "geometry": {
         "type": "Point",
@@ -1592,7 +1911,12 @@
         "inOfficeSince": "2024-08-01",
         "portrait": "worlds/world-leaders/assets/portraits/is.jpg",
         "bio": "Empresaria y política islandesa, presidenta de Islandia desde agosto de 2024.",
-        "wikiUrl": "https://es.wikipedia.org/wiki/Halla_T%C3%B3masd%C3%B3ttir"
+        "wikiUrl": "https://es.wikipedia.org/wiki/Halla_T%C3%B3masd%C3%B3ttir",
+        "temporal": {
+          "range": {
+            "from": "2024-08-01"
+          }
+        }
       },
       "geometry": {
         "type": "Point",
@@ -1617,7 +1941,12 @@
         "inOfficeSince": "1994-07-20",
         "portrait": "worlds/world-leaders/assets/portraits/by.jpg",
         "bio": "Político bielorruso, presidente de Bielorrusia desde julio de 1994.",
-        "wikiUrl": "https://es.wikipedia.org/wiki/Aleksandr_Lukashenko"
+        "wikiUrl": "https://es.wikipedia.org/wiki/Aleksandr_Lukashenko",
+        "temporal": {
+          "range": {
+            "from": "1994-07-20"
+          }
+        }
       },
       "geometry": {
         "type": "Point",
@@ -1642,7 +1971,12 @@
         "inOfficeSince": "2022-12-07",
         "portrait": "worlds/world-leaders/assets/portraits/pe.jpg",
         "bio": "Abogada y política peruana, presidenta de la República del Perú desde diciembre de 2022.",
-        "wikiUrl": "https://es.wikipedia.org/wiki/Dina_Boluarte"
+        "wikiUrl": "https://es.wikipedia.org/wiki/Dina_Boluarte",
+        "temporal": {
+          "range": {
+            "from": "2022-12-07"
+          }
+        }
       },
       "geometry": {
         "type": "Point",
@@ -1667,7 +2001,12 @@
         "inOfficeSince": "2013-04-19",
         "portrait": "worlds/world-leaders/assets/portraits/ve.jpg",
         "bio": "Político venezolano, presidente de la República Bolivariana de Venezuela desde abril de 2013.",
-        "wikiUrl": "https://es.wikipedia.org/wiki/Nicol%C3%A1s_Maduro"
+        "wikiUrl": "https://es.wikipedia.org/wiki/Nicol%C3%A1s_Maduro",
+        "temporal": {
+          "range": {
+            "from": "2013-04-19"
+          }
+        }
       },
       "geometry": {
         "type": "Point",
@@ -1692,7 +2031,12 @@
         "inOfficeSince": "2023-11-23",
         "portrait": "worlds/world-leaders/assets/portraits/ec.jpg",
         "bio": "Empresario y político ecuatoriano, presidente de la República del Ecuador desde noviembre de 2023.",
-        "wikiUrl": "https://es.wikipedia.org/wiki/Daniel_Noboa"
+        "wikiUrl": "https://es.wikipedia.org/wiki/Daniel_Noboa",
+        "temporal": {
+          "range": {
+            "from": "2023-11-23"
+          }
+        }
       },
       "geometry": {
         "type": "Point",
@@ -1717,7 +2061,12 @@
         "inOfficeSince": "2020-11-08",
         "portrait": "worlds/world-leaders/assets/portraits/bo.png",
         "bio": "Economista y político boliviano, presidente del Estado Plurinacional de Bolivia desde noviembre de 2020.",
-        "wikiUrl": "https://es.wikipedia.org/wiki/Luis_Arce"
+        "wikiUrl": "https://es.wikipedia.org/wiki/Luis_Arce",
+        "temporal": {
+          "range": {
+            "from": "2020-11-08"
+          }
+        }
       },
       "geometry": {
         "type": "Point",
@@ -1742,7 +2091,12 @@
         "inOfficeSince": "2023-08-15",
         "portrait": "worlds/world-leaders/assets/portraits/py.jpg",
         "bio": "Economista y político paraguayo, presidente de la República del Paraguay desde agosto de 2023.",
-        "wikiUrl": "https://es.wikipedia.org/wiki/Santiago_Pe%C3%B1a"
+        "wikiUrl": "https://es.wikipedia.org/wiki/Santiago_Pe%C3%B1a",
+        "temporal": {
+          "range": {
+            "from": "2023-08-15"
+          }
+        }
       },
       "geometry": {
         "type": "Point",
@@ -1767,7 +2121,12 @@
         "inOfficeSince": "2025-03-01",
         "portrait": "worlds/world-leaders/assets/portraits/uy.jpg",
         "bio": "Profesor y político uruguayo, presidente de la República Oriental del Uruguay desde marzo de 2025.",
-        "wikiUrl": "https://es.wikipedia.org/wiki/Yamand%C3%BA_Orsi"
+        "wikiUrl": "https://es.wikipedia.org/wiki/Yamand%C3%BA_Orsi",
+        "temporal": {
+          "range": {
+            "from": "2025-03-01"
+          }
+        }
       },
       "geometry": {
         "type": "Point",
@@ -1792,7 +2151,12 @@
         "inOfficeSince": "2019-10-10",
         "portrait": "worlds/world-leaders/assets/portraits/cu.jpg",
         "bio": "Ingeniero y político cubano, presidente de la República de Cuba desde octubre de 2019 y primer secretario del Partido Comunista desde 2021.",
-        "wikiUrl": "https://es.wikipedia.org/wiki/Miguel_D%C3%ADaz-Canel"
+        "wikiUrl": "https://es.wikipedia.org/wiki/Miguel_D%C3%ADaz-Canel",
+        "temporal": {
+          "range": {
+            "from": "2019-10-10"
+          }
+        }
       },
       "geometry": {
         "type": "Point",
@@ -1817,7 +2181,12 @@
         "inOfficeSince": "2024-01-15",
         "portrait": "worlds/world-leaders/assets/portraits/gt.jpg",
         "bio": "Diplomático, sociólogo y político guatemalteco, presidente de Guatemala desde enero de 2024.",
-        "wikiUrl": "https://es.wikipedia.org/wiki/Bernardo_Ar%C3%A9valo"
+        "wikiUrl": "https://es.wikipedia.org/wiki/Bernardo_Ar%C3%A9valo",
+        "temporal": {
+          "range": {
+            "from": "2024-01-15"
+          }
+        }
       },
       "geometry": {
         "type": "Point",
@@ -1842,7 +2211,12 @@
         "inOfficeSince": "2023-05-29",
         "portrait": "worlds/world-leaders/assets/portraits/ng.jpg",
         "bio": "Político nigeriano, presidente de la República Federal de Nigeria desde mayo de 2023.",
-        "wikiUrl": "https://es.wikipedia.org/wiki/Bola_Tinubu"
+        "wikiUrl": "https://es.wikipedia.org/wiki/Bola_Tinubu",
+        "temporal": {
+          "range": {
+            "from": "2023-05-29"
+          }
+        }
       },
       "geometry": {
         "type": "Point",
@@ -1868,7 +2242,12 @@
         "inOfficeSince": "2014-06-08",
         "portrait": "worlds/world-leaders/assets/portraits/eg.jpg",
         "bio": "Militar y político egipcio, presidente de la República Árabe de Egipto desde junio de 2014.",
-        "wikiUrl": "https://es.wikipedia.org/wiki/Abdelfatah_Al-Sisi"
+        "wikiUrl": "https://es.wikipedia.org/wiki/Abdelfatah_Al-Sisi",
+        "temporal": {
+          "range": {
+            "from": "2014-06-08"
+          }
+        }
       },
       "geometry": {
         "type": "Point",
@@ -1893,7 +2272,12 @@
         "inOfficeSince": "2022-09-13",
         "portrait": "worlds/world-leaders/assets/portraits/ke.jpg",
         "bio": "Político keniano, presidente de la República de Kenia desde septiembre de 2022.",
-        "wikiUrl": "https://es.wikipedia.org/wiki/William_Ruto"
+        "wikiUrl": "https://es.wikipedia.org/wiki/William_Ruto",
+        "temporal": {
+          "range": {
+            "from": "2022-09-13"
+          }
+        }
       },
       "geometry": {
         "type": "Point",
@@ -1918,7 +2302,12 @@
         "inOfficeSince": "2018-04-02",
         "portrait": "worlds/world-leaders/assets/portraits/et.jpg",
         "bio": "Político etíope, primer ministro de la República Democrática Federal de Etiopía desde abril de 2018 y premio Nobel de la Paz 2019.",
-        "wikiUrl": "https://es.wikipedia.org/wiki/Abiy_Ahmed"
+        "wikiUrl": "https://es.wikipedia.org/wiki/Abiy_Ahmed",
+        "temporal": {
+          "range": {
+            "from": "2018-04-02"
+          }
+        }
       },
       "geometry": {
         "type": "Point",
@@ -1943,7 +2332,12 @@
         "inOfficeSince": "2019-12-19",
         "portrait": "worlds/world-leaders/assets/portraits/dz.jpg",
         "bio": "Político argelino, presidente de la República Argelina Democrática y Popular desde diciembre de 2019.",
-        "wikiUrl": "https://es.wikipedia.org/wiki/Abdelmadjid_Tebboune"
+        "wikiUrl": "https://es.wikipedia.org/wiki/Abdelmadjid_Tebboune",
+        "temporal": {
+          "range": {
+            "from": "2019-12-19"
+          }
+        }
       },
       "geometry": {
         "type": "Point",
@@ -1968,7 +2362,12 @@
         "inOfficeSince": "2024-04-02",
         "portrait": "worlds/world-leaders/assets/portraits/sn.jpg",
         "bio": "Inspector de Hacienda y político senegalés, presidente de la República de Senegal desde abril de 2024.",
-        "wikiUrl": "https://es.wikipedia.org/wiki/Bassirou_Diomaye_Faye"
+        "wikiUrl": "https://es.wikipedia.org/wiki/Bassirou_Diomaye_Faye",
+        "temporal": {
+          "range": {
+            "from": "2024-04-02"
+          }
+        }
       },
       "geometry": {
         "type": "Point",
@@ -1993,7 +2392,12 @@
         "inOfficeSince": "2022-12-24",
         "portrait": "worlds/world-leaders/assets/portraits/fj.jpg",
         "bio": "Militar retirado y político fiyiano, primer ministro de la República de Fiyi desde diciembre de 2022.",
-        "wikiUrl": "https://es.wikipedia.org/wiki/Sitiveni_Rabuka"
+        "wikiUrl": "https://es.wikipedia.org/wiki/Sitiveni_Rabuka",
+        "temporal": {
+          "range": {
+            "from": "2022-12-24"
+          }
+        }
       },
       "geometry": {
         "type": "Point",
@@ -2018,13 +2422,761 @@
         "inOfficeSince": "2019-05-30",
         "portrait": "worlds/world-leaders/assets/portraits/pg.jpg",
         "bio": "Político papú, primer ministro del Estado Independiente de Papúa Nueva Guinea desde mayo de 2019.",
-        "wikiUrl": "https://es.wikipedia.org/wiki/James_Marape"
+        "wikiUrl": "https://es.wikipedia.org/wiki/James_Marape",
+        "temporal": {
+          "range": {
+            "from": "2019-05-30"
+          }
+        }
       },
       "geometry": {
         "type": "Point",
         "coordinates": [
           147.1509,
           -9.4438
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "leader-es-suarez",
+      "properties": {
+        "name": "Adolfo Suárez",
+        "leader": "Adolfo Suárez",
+        "country": "España",
+        "role": "Presidente del Gobierno",
+        "roleGroup": "Jefatura de Gobierno",
+        "continent": "Europa",
+        "party": "UCD",
+        "flag": "🇪🇸",
+        "inOfficeSince": "1978-12-29",
+        "temporal": {
+          "range": {
+            "from": "1978-12-29",
+            "to": "1981-02-25"
+          }
+        },
+        "bio": "Político de la UCD y figura central de la Transición, presidente del Gobierno de 1976 a 1981.",
+        "wikiUrl": "https://es.wikipedia.org/wiki/Adolfo_Su%C3%A1rez",
+        "source": "https://es.wikipedia.org/wiki/Anexo:Presidentes_del_Gobierno_de_Espa%C3%B1a"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.7038,
+          40.4168
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "leader-es-calvo-sotelo",
+      "properties": {
+        "name": "Leopoldo Calvo-Sotelo",
+        "leader": "Leopoldo Calvo-Sotelo",
+        "country": "España",
+        "role": "Presidente del Gobierno",
+        "roleGroup": "Jefatura de Gobierno",
+        "continent": "Europa",
+        "party": "UCD",
+        "flag": "🇪🇸",
+        "inOfficeSince": "1981-02-26",
+        "temporal": {
+          "range": {
+            "from": "1981-02-26",
+            "to": "1982-12-01"
+          }
+        },
+        "bio": "Ingeniero y político de la UCD, presidente del Gobierno entre 1981 y 1982.",
+        "wikiUrl": "https://es.wikipedia.org/wiki/Leopoldo_Calvo-Sotelo",
+        "source": "https://es.wikipedia.org/wiki/Anexo:Presidentes_del_Gobierno_de_Espa%C3%B1a"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.7038,
+          40.4168
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "leader-es-gonzalez",
+      "properties": {
+        "name": "Felipe González",
+        "leader": "Felipe González",
+        "country": "España",
+        "role": "Presidente del Gobierno",
+        "roleGroup": "Jefatura de Gobierno",
+        "continent": "Europa",
+        "party": "PSOE",
+        "flag": "🇪🇸",
+        "inOfficeSince": "1982-12-02",
+        "temporal": {
+          "range": {
+            "from": "1982-12-02",
+            "to": "1996-05-04"
+          }
+        },
+        "bio": "Abogado y político del PSOE, presidente del Gobierno entre 1982 y 1996.",
+        "wikiUrl": "https://es.wikipedia.org/wiki/Felipe_Gonz%C3%A1lez",
+        "source": "https://es.wikipedia.org/wiki/Anexo:Presidentes_del_Gobierno_de_Espa%C3%B1a"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.7038,
+          40.4168
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "leader-es-aznar",
+      "properties": {
+        "name": "José María Aznar",
+        "leader": "José María Aznar",
+        "country": "España",
+        "role": "Presidente del Gobierno",
+        "roleGroup": "Jefatura de Gobierno",
+        "continent": "Europa",
+        "party": "PP",
+        "flag": "🇪🇸",
+        "inOfficeSince": "1996-05-05",
+        "temporal": {
+          "range": {
+            "from": "1996-05-05",
+            "to": "2004-04-16"
+          }
+        },
+        "bio": "Político del PP, presidente del Gobierno entre 1996 y 2004.",
+        "wikiUrl": "https://es.wikipedia.org/wiki/Jos%C3%A9_Mar%C3%ADa_Aznar",
+        "source": "https://es.wikipedia.org/wiki/Anexo:Presidentes_del_Gobierno_de_Espa%C3%B1a"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.7038,
+          40.4168
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "leader-es-zapatero",
+      "properties": {
+        "name": "José Luis Rodríguez Zapatero",
+        "leader": "José Luis Rodríguez Zapatero",
+        "country": "España",
+        "role": "Presidente del Gobierno",
+        "roleGroup": "Jefatura de Gobierno",
+        "continent": "Europa",
+        "party": "PSOE",
+        "flag": "🇪🇸",
+        "inOfficeSince": "2004-04-17",
+        "temporal": {
+          "range": {
+            "from": "2004-04-17",
+            "to": "2011-12-20"
+          }
+        },
+        "bio": "Político del PSOE, presidente del Gobierno entre 2004 y 2011.",
+        "wikiUrl": "https://es.wikipedia.org/wiki/Jos%C3%A9_Luis_Rodr%C3%ADguez_Zapatero",
+        "source": "https://es.wikipedia.org/wiki/Anexo:Presidentes_del_Gobierno_de_Espa%C3%B1a"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.7038,
+          40.4168
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "leader-es-rajoy",
+      "properties": {
+        "name": "Mariano Rajoy",
+        "leader": "Mariano Rajoy",
+        "country": "España",
+        "role": "Presidente del Gobierno",
+        "roleGroup": "Jefatura de Gobierno",
+        "continent": "Europa",
+        "party": "PP",
+        "flag": "🇪🇸",
+        "inOfficeSince": "2011-12-21",
+        "temporal": {
+          "range": {
+            "from": "2011-12-21",
+            "to": "2018-06-01"
+          }
+        },
+        "bio": "Registrador y político del PP, presidente del Gobierno entre 2011 y 2018.",
+        "wikiUrl": "https://es.wikipedia.org/wiki/Mariano_Rajoy",
+        "source": "https://es.wikipedia.org/wiki/Anexo:Presidentes_del_Gobierno_de_Espa%C3%B1a"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.7038,
+          40.4168
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "leader-fr-de-gaulle",
+      "properties": {
+        "name": "Charles de Gaulle",
+        "leader": "Charles de Gaulle",
+        "country": "Francia",
+        "role": "Presidente de la República",
+        "roleGroup": "Presidencia",
+        "continent": "Europa",
+        "party": "UNR",
+        "flag": "🇫🇷",
+        "inOfficeSince": "1959-01-08",
+        "temporal": {
+          "range": {
+            "from": "1959-01-08",
+            "to": "1969-04-27"
+          }
+        },
+        "bio": "Militar y estadista, fundador de la Quinta República y presidente de Francia entre 1959 y 1969.",
+        "wikiUrl": "https://es.wikipedia.org/wiki/Charles_de_Gaulle",
+        "source": "https://es.wikipedia.org/wiki/Presidente_de_Francia"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.3522,
+          48.8566
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "leader-fr-poher-1969",
+      "properties": {
+        "name": "Alain Poher",
+        "leader": "Alain Poher",
+        "country": "Francia",
+        "role": "Presidente interino de la República",
+        "roleGroup": "Presidencia",
+        "continent": "Europa",
+        "party": "CD",
+        "flag": "🇫🇷",
+        "inOfficeSince": "1969-04-28",
+        "temporal": {
+          "range": {
+            "from": "1969-04-28",
+            "to": "1969-06-19"
+          }
+        },
+        "bio": "Político centrista y presidente del Senado, presidente interino de la República en 1969.",
+        "wikiUrl": "https://es.wikipedia.org/wiki/Alain_Poher",
+        "source": "https://es.wikipedia.org/wiki/Presidente_de_Francia"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.3522,
+          48.8566
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "leader-fr-pompidou",
+      "properties": {
+        "name": "Georges Pompidou",
+        "leader": "Georges Pompidou",
+        "country": "Francia",
+        "role": "Presidente de la República",
+        "roleGroup": "Presidencia",
+        "continent": "Europa",
+        "party": "UDR",
+        "flag": "🇫🇷",
+        "inOfficeSince": "1969-06-20",
+        "temporal": {
+          "range": {
+            "from": "1969-06-20",
+            "to": "1974-04-01"
+          }
+        },
+        "bio": "Político gaullista, presidente de Francia entre 1969 y 1974.",
+        "wikiUrl": "https://es.wikipedia.org/wiki/Georges_Pompidou",
+        "source": "https://es.wikipedia.org/wiki/Presidente_de_Francia"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.3522,
+          48.8566
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "leader-fr-poher-1974",
+      "properties": {
+        "name": "Alain Poher",
+        "leader": "Alain Poher",
+        "country": "Francia",
+        "role": "Presidente interino de la República",
+        "roleGroup": "Presidencia",
+        "continent": "Europa",
+        "party": "CD",
+        "flag": "🇫🇷",
+        "inOfficeSince": "1974-04-02",
+        "temporal": {
+          "range": {
+            "from": "1974-04-02",
+            "to": "1974-05-26"
+          }
+        },
+        "bio": "Político centrista y presidente del Senado, presidente interino de la República en 1974.",
+        "wikiUrl": "https://es.wikipedia.org/wiki/Alain_Poher",
+        "source": "https://es.wikipedia.org/wiki/Presidente_de_Francia"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.3522,
+          48.8566
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "leader-fr-giscard",
+      "properties": {
+        "name": "Valéry Giscard d'Estaing",
+        "leader": "Valéry Giscard d'Estaing",
+        "country": "Francia",
+        "role": "Presidente de la República",
+        "roleGroup": "Presidencia",
+        "continent": "Europa",
+        "party": "UDF",
+        "flag": "🇫🇷",
+        "inOfficeSince": "1974-05-27",
+        "temporal": {
+          "range": {
+            "from": "1974-05-27",
+            "to": "1981-05-20"
+          }
+        },
+        "bio": "Político liberal, presidente de Francia entre 1974 y 1981.",
+        "wikiUrl": "https://es.wikipedia.org/wiki/Val%C3%A9ry_Giscard_d'Estaing",
+        "source": "https://es.wikipedia.org/wiki/Presidente_de_Francia"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.3522,
+          48.8566
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "leader-fr-mitterrand",
+      "properties": {
+        "name": "François Mitterrand",
+        "leader": "François Mitterrand",
+        "country": "Francia",
+        "role": "Presidente de la República",
+        "roleGroup": "Presidencia",
+        "continent": "Europa",
+        "party": "PS",
+        "flag": "🇫🇷",
+        "inOfficeSince": "1981-05-21",
+        "temporal": {
+          "range": {
+            "from": "1981-05-21",
+            "to": "1995-05-16"
+          }
+        },
+        "bio": "Político socialista, presidente de Francia entre 1981 y 1995.",
+        "wikiUrl": "https://es.wikipedia.org/wiki/Fran%C3%A7ois_Mitterrand",
+        "source": "https://es.wikipedia.org/wiki/Presidente_de_Francia"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.3522,
+          48.8566
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "leader-fr-chirac",
+      "properties": {
+        "name": "Jacques Chirac",
+        "leader": "Jacques Chirac",
+        "country": "Francia",
+        "role": "Presidente de la República",
+        "roleGroup": "Presidencia",
+        "continent": "Europa",
+        "party": "RPR",
+        "flag": "🇫🇷",
+        "inOfficeSince": "1995-05-17",
+        "temporal": {
+          "range": {
+            "from": "1995-05-17",
+            "to": "2007-05-15"
+          }
+        },
+        "bio": "Político gaullista, presidente de Francia entre 1995 y 2007.",
+        "wikiUrl": "https://es.wikipedia.org/wiki/Jacques_Chirac",
+        "source": "https://es.wikipedia.org/wiki/Presidente_de_Francia"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.3522,
+          48.8566
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "leader-fr-sarkozy",
+      "properties": {
+        "name": "Nicolas Sarkozy",
+        "leader": "Nicolas Sarkozy",
+        "country": "Francia",
+        "role": "Presidente de la República",
+        "roleGroup": "Presidencia",
+        "continent": "Europa",
+        "party": "UMP",
+        "flag": "🇫🇷",
+        "inOfficeSince": "2007-05-16",
+        "temporal": {
+          "range": {
+            "from": "2007-05-16",
+            "to": "2012-05-14"
+          }
+        },
+        "bio": "Político de la UMP, presidente de Francia entre 2007 y 2012.",
+        "wikiUrl": "https://es.wikipedia.org/wiki/Nicolas_Sarkozy",
+        "source": "https://es.wikipedia.org/wiki/Presidente_de_Francia"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.3522,
+          48.8566
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "leader-fr-hollande",
+      "properties": {
+        "name": "François Hollande",
+        "leader": "François Hollande",
+        "country": "Francia",
+        "role": "Presidente de la República",
+        "roleGroup": "Presidencia",
+        "continent": "Europa",
+        "party": "PS",
+        "flag": "🇫🇷",
+        "inOfficeSince": "2012-05-15",
+        "temporal": {
+          "range": {
+            "from": "2012-05-15",
+            "to": "2017-05-13"
+          }
+        },
+        "bio": "Político socialista, presidente de Francia entre 2012 y 2017.",
+        "wikiUrl": "https://es.wikipedia.org/wiki/Fran%C3%A7ois_Hollande",
+        "source": "https://es.wikipedia.org/wiki/Presidente_de_Francia"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.3522,
+          48.8566
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "leader-de-adenauer",
+      "properties": {
+        "name": "Konrad Adenauer",
+        "leader": "Konrad Adenauer",
+        "country": "Alemania",
+        "role": "Canciller Federal",
+        "roleGroup": "Jefatura de Gobierno",
+        "continent": "Europa",
+        "party": "CDU",
+        "flag": "🇩🇪",
+        "inOfficeSince": "1949-09-20",
+        "temporal": {
+          "range": {
+            "from": "1949-09-20",
+            "to": "1963-10-16"
+          }
+        },
+        "bio": "Político de la CDU, primer canciller federal de la RFA, entre 1949 y 1963.",
+        "wikiUrl": "https://es.wikipedia.org/wiki/Konrad_Adenauer",
+        "source": "https://es.wikipedia.org/wiki/Canciller_de_Alemania"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          13.405,
+          52.52
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "leader-de-erhard",
+      "properties": {
+        "name": "Ludwig Erhard",
+        "leader": "Ludwig Erhard",
+        "country": "Alemania",
+        "role": "Canciller Federal",
+        "roleGroup": "Jefatura de Gobierno",
+        "continent": "Europa",
+        "party": "CDU",
+        "flag": "🇩🇪",
+        "inOfficeSince": "1963-10-17",
+        "temporal": {
+          "range": {
+            "from": "1963-10-17",
+            "to": "1966-11-30"
+          }
+        },
+        "bio": "Economista y político de la CDU, canciller federal entre 1963 y 1966.",
+        "wikiUrl": "https://es.wikipedia.org/wiki/Ludwig_Erhard",
+        "source": "https://es.wikipedia.org/wiki/Canciller_de_Alemania"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          13.405,
+          52.52
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "leader-de-kiesinger",
+      "properties": {
+        "name": "Kurt Georg Kiesinger",
+        "leader": "Kurt Georg Kiesinger",
+        "country": "Alemania",
+        "role": "Canciller Federal",
+        "roleGroup": "Jefatura de Gobierno",
+        "continent": "Europa",
+        "party": "CDU",
+        "flag": "🇩🇪",
+        "inOfficeSince": "1966-12-01",
+        "temporal": {
+          "range": {
+            "from": "1966-12-01",
+            "to": "1969-10-19"
+          }
+        },
+        "bio": "Político de la CDU, canciller federal entre 1966 y 1969.",
+        "wikiUrl": "https://es.wikipedia.org/wiki/Kurt_Georg_Kiesinger",
+        "source": "https://es.wikipedia.org/wiki/Canciller_de_Alemania"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          13.405,
+          52.52
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "leader-de-brandt",
+      "properties": {
+        "name": "Willy Brandt",
+        "leader": "Willy Brandt",
+        "country": "Alemania",
+        "role": "Canciller Federal",
+        "roleGroup": "Jefatura de Gobierno",
+        "continent": "Europa",
+        "party": "SPD",
+        "flag": "🇩🇪",
+        "inOfficeSince": "1969-10-20",
+        "temporal": {
+          "range": {
+            "from": "1969-10-20",
+            "to": "1974-05-05"
+          }
+        },
+        "bio": "Político del SPD, canciller federal entre 1969 y 1974 y premio Nobel de la Paz.",
+        "wikiUrl": "https://es.wikipedia.org/wiki/Willy_Brandt",
+        "source": "https://es.wikipedia.org/wiki/Canciller_de_Alemania"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          13.405,
+          52.52
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "leader-de-schmidt",
+      "properties": {
+        "name": "Helmut Schmidt",
+        "leader": "Helmut Schmidt",
+        "country": "Alemania",
+        "role": "Canciller Federal",
+        "roleGroup": "Jefatura de Gobierno",
+        "continent": "Europa",
+        "party": "SPD",
+        "flag": "🇩🇪",
+        "inOfficeSince": "1974-05-06",
+        "temporal": {
+          "range": {
+            "from": "1974-05-06",
+            "to": "1982-10-03"
+          }
+        },
+        "bio": "Político del SPD, canciller federal entre 1974 y 1982.",
+        "wikiUrl": "https://es.wikipedia.org/wiki/Helmut_Schmidt",
+        "source": "https://es.wikipedia.org/wiki/Canciller_de_Alemania"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          13.405,
+          52.52
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "leader-de-kohl",
+      "properties": {
+        "name": "Helmut Kohl",
+        "leader": "Helmut Kohl",
+        "country": "Alemania",
+        "role": "Canciller Federal",
+        "roleGroup": "Jefatura de Gobierno",
+        "continent": "Europa",
+        "party": "CDU",
+        "flag": "🇩🇪",
+        "inOfficeSince": "1982-10-04",
+        "temporal": {
+          "range": {
+            "from": "1982-10-04",
+            "to": "1998-10-26"
+          }
+        },
+        "bio": "Político de la CDU, canciller federal entre 1982 y 1998 y artífice de la reunificación alemana.",
+        "wikiUrl": "https://es.wikipedia.org/wiki/Helmut_Kohl",
+        "source": "https://es.wikipedia.org/wiki/Canciller_de_Alemania"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          13.405,
+          52.52
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "leader-de-schroder",
+      "properties": {
+        "name": "Gerhard Schröder",
+        "leader": "Gerhard Schröder",
+        "country": "Alemania",
+        "role": "Canciller Federal",
+        "roleGroup": "Jefatura de Gobierno",
+        "continent": "Europa",
+        "party": "SPD",
+        "flag": "🇩🇪",
+        "inOfficeSince": "1998-10-27",
+        "temporal": {
+          "range": {
+            "from": "1998-10-27",
+            "to": "2005-11-21"
+          }
+        },
+        "bio": "Político del SPD, canciller federal entre 1998 y 2005.",
+        "wikiUrl": "https://es.wikipedia.org/wiki/Gerhard_Schr%C3%B6der",
+        "source": "https://es.wikipedia.org/wiki/Canciller_de_Alemania"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          13.405,
+          52.52
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "leader-de-merkel",
+      "properties": {
+        "name": "Angela Merkel",
+        "leader": "Angela Merkel",
+        "country": "Alemania",
+        "role": "Canciller Federal",
+        "roleGroup": "Jefatura de Gobierno",
+        "continent": "Europa",
+        "party": "CDU",
+        "flag": "🇩🇪",
+        "inOfficeSince": "2005-11-22",
+        "temporal": {
+          "range": {
+            "from": "2005-11-22",
+            "to": "2021-12-07"
+          }
+        },
+        "bio": "Física y política de la CDU, canciller federal entre 2005 y 2021.",
+        "wikiUrl": "https://es.wikipedia.org/wiki/Angela_Merkel",
+        "source": "https://es.wikipedia.org/wiki/Canciller_de_Alemania"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          13.405,
+          52.52
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "leader-de-merz",
+      "properties": {
+        "name": "Friedrich Merz",
+        "leader": "Friedrich Merz",
+        "country": "Alemania",
+        "role": "Canciller Federal",
+        "roleGroup": "Jefatura de Gobierno",
+        "continent": "Europa",
+        "party": "CDU",
+        "flag": "🇩🇪",
+        "inOfficeSince": "2025-05-06",
+        "temporal": {
+          "range": {
+            "from": "2025-05-06"
+          }
+        },
+        "bio": "Político de la CDU, canciller federal desde mayo de 2025.",
+        "wikiUrl": "https://es.wikipedia.org/wiki/Friedrich_Merz",
+        "source": "https://es.wikipedia.org/wiki/Canciller_de_Alemania"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          13.405,
+          52.52
         ]
       }
     }

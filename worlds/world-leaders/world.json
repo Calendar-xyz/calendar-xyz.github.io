@@ -32,7 +32,7 @@
   ],
   "calendar": {
     "default": "today",
-    "min": "2010-01-01",
+    "min": "1949-01-01",
     "max": "2030-12-31"
   },
   "strings": "strings.en.json",
@@ -40,8 +40,10 @@
     "primary": "#1b3b6f"
   },
   "systems": {
-    "time": false
+    "time": true
   },
   "contentLanguage": "es",
-  "translations": ["en"]
+  "translations": [
+    "en"
+  ]
 }
