@@ -205,7 +205,8 @@
           "range": {
             "from": "2022-10-22"
           }
-        }
+        },
+        "source": "https://es.wikipedia.org/wiki/Anexo:Presidentes_del_Consejo_de_Ministros_de_Italia"
       },
       "geometry": {
         "type": "Point",
@@ -445,7 +446,8 @@
           "range": {
             "from": "2024-04-02"
           }
-        }
+        },
+        "source": "https://es.wikipedia.org/wiki/Primer_ministro_de_Portugal"
       },
       "geometry": {
         "type": "Point",
@@ -3177,6 +3179,1866 @@
         "coordinates": [
           13.405,
           52.52
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "leader-it-alcide-de-gasperi",
+      "properties": {
+        "name": "Alcide De Gasperi",
+        "leader": "Alcide De Gasperi",
+        "country": "Italia",
+        "role": "Presidente del Consejo de Ministros",
+        "roleGroup": "Jefatura de Gobierno",
+        "continent": "Europa",
+        "party": "DC",
+        "flag": "🇮🇹",
+        "inOfficeSince": "1948-01-01",
+        "temporal": {
+          "range": {
+            "from": "1948-01-01",
+            "to": "1953-08-16"
+          }
+        },
+        "bio": "Político de la Democracia Cristiana, presidente del Consejo de Ministros entre 1945 y 1953.",
+        "wikiUrl": "https://es.wikipedia.org/wiki/Alcide_De_Gasperi",
+        "source": "https://es.wikipedia.org/wiki/Anexo:Presidentes_del_Consejo_de_Ministros_de_Italia"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.4964,
+          41.9028
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "leader-it-giuseppe-pella",
+      "properties": {
+        "name": "Giuseppe Pella",
+        "leader": "Giuseppe Pella",
+        "country": "Italia",
+        "role": "Presidente del Consejo de Ministros",
+        "roleGroup": "Jefatura de Gobierno",
+        "continent": "Europa",
+        "party": "DC",
+        "flag": "🇮🇹",
+        "inOfficeSince": "1953-08-17",
+        "temporal": {
+          "range": {
+            "from": "1953-08-17",
+            "to": "1954-01-18"
+          }
+        },
+        "bio": "Político de la Democracia Cristiana, presidente del consejo de ministros entre 1953 y 1954.",
+        "wikiUrl": "https://es.wikipedia.org/wiki/Giuseppe_Pella",
+        "source": "https://es.wikipedia.org/wiki/Anexo:Presidentes_del_Consejo_de_Ministros_de_Italia"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.4964,
+          41.9028
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "leader-it-amintore-fanfani",
+      "properties": {
+        "name": "Amintore Fanfani",
+        "leader": "Amintore Fanfani",
+        "country": "Italia",
+        "role": "Presidente del Consejo de Ministros",
+        "roleGroup": "Jefatura de Gobierno",
+        "continent": "Europa",
+        "party": "DC",
+        "flag": "🇮🇹",
+        "inOfficeSince": "1954-01-19",
+        "temporal": {
+          "range": {
+            "from": "1954-01-19",
+            "to": "1954-02-09"
+          }
+        },
+        "bio": "Político de la Democracia Cristiana, presidente del consejo de ministros en 1954.",
+        "wikiUrl": "https://es.wikipedia.org/wiki/Amintore_Fanfani",
+        "source": "https://es.wikipedia.org/wiki/Anexo:Presidentes_del_Consejo_de_Ministros_de_Italia"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.4964,
+          41.9028
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "leader-it-mario-scelba",
+      "properties": {
+        "name": "Mario Scelba",
+        "leader": "Mario Scelba",
+        "country": "Italia",
+        "role": "Presidente del Consejo de Ministros",
+        "roleGroup": "Jefatura de Gobierno",
+        "continent": "Europa",
+        "party": "DC",
+        "flag": "🇮🇹",
+        "inOfficeSince": "1954-02-10",
+        "temporal": {
+          "range": {
+            "from": "1954-02-10",
+            "to": "1955-07-05"
+          }
+        },
+        "bio": "Político de la Democracia Cristiana, presidente del consejo de ministros entre 1954 y 1955.",
+        "wikiUrl": "https://es.wikipedia.org/wiki/Mario_Scelba",
+        "source": "https://es.wikipedia.org/wiki/Anexo:Presidentes_del_Consejo_de_Ministros_de_Italia"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.4964,
+          41.9028
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "leader-it-antonio-segni",
+      "properties": {
+        "name": "Antonio Segni",
+        "leader": "Antonio Segni",
+        "country": "Italia",
+        "role": "Presidente del Consejo de Ministros",
+        "roleGroup": "Jefatura de Gobierno",
+        "continent": "Europa",
+        "party": "DC",
+        "flag": "🇮🇹",
+        "inOfficeSince": "1955-07-06",
+        "temporal": {
+          "range": {
+            "from": "1955-07-06",
+            "to": "1957-05-19"
+          }
+        },
+        "bio": "Político de la Democracia Cristiana, presidente del consejo de ministros entre 1955 y 1957.",
+        "wikiUrl": "https://es.wikipedia.org/wiki/Antonio_Segni",
+        "source": "https://es.wikipedia.org/wiki/Anexo:Presidentes_del_Consejo_de_Ministros_de_Italia"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.4964,
+          41.9028
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "leader-it-adone-zoli",
+      "properties": {
+        "name": "Adone Zoli",
+        "leader": "Adone Zoli",
+        "country": "Italia",
+        "role": "Presidente del Consejo de Ministros",
+        "roleGroup": "Jefatura de Gobierno",
+        "continent": "Europa",
+        "party": "DC",
+        "flag": "🇮🇹",
+        "inOfficeSince": "1957-05-20",
+        "temporal": {
+          "range": {
+            "from": "1957-05-20",
+            "to": "1958-07-01"
+          }
+        },
+        "bio": "Político de la Democracia Cristiana, presidente del consejo de ministros entre 1957 y 1958.",
+        "wikiUrl": "https://es.wikipedia.org/wiki/Adone_Zoli",
+        "source": "https://es.wikipedia.org/wiki/Anexo:Presidentes_del_Consejo_de_Ministros_de_Italia"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.4964,
+          41.9028
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "leader-it-amintore-fanfani-2",
+      "properties": {
+        "name": "Amintore Fanfani",
+        "leader": "Amintore Fanfani",
+        "country": "Italia",
+        "role": "Presidente del Consejo de Ministros",
+        "roleGroup": "Jefatura de Gobierno",
+        "continent": "Europa",
+        "party": "DC",
+        "flag": "🇮🇹",
+        "inOfficeSince": "1958-07-02",
+        "temporal": {
+          "range": {
+            "from": "1958-07-02",
+            "to": "1959-02-15"
+          }
+        },
+        "bio": "Político de la Democracia Cristiana, presidente del consejo de ministros entre 1958 y 1959.",
+        "wikiUrl": "https://es.wikipedia.org/wiki/Amintore_Fanfani",
+        "source": "https://es.wikipedia.org/wiki/Anexo:Presidentes_del_Consejo_de_Ministros_de_Italia"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.4964,
+          41.9028
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "leader-it-antonio-segni-2",
+      "properties": {
+        "name": "Antonio Segni",
+        "leader": "Antonio Segni",
+        "country": "Italia",
+        "role": "Presidente del Consejo de Ministros",
+        "roleGroup": "Jefatura de Gobierno",
+        "continent": "Europa",
+        "party": "DC",
+        "flag": "🇮🇹",
+        "inOfficeSince": "1959-02-16",
+        "temporal": {
+          "range": {
+            "from": "1959-02-16",
+            "to": "1960-03-25"
+          }
+        },
+        "bio": "Político de la Democracia Cristiana, presidente del consejo de ministros entre 1959 y 1960.",
+        "wikiUrl": "https://es.wikipedia.org/wiki/Antonio_Segni",
+        "source": "https://es.wikipedia.org/wiki/Anexo:Presidentes_del_Consejo_de_Ministros_de_Italia"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.4964,
+          41.9028
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "leader-it-fernando-tambroni",
+      "properties": {
+        "name": "Fernando Tambroni",
+        "leader": "Fernando Tambroni",
+        "country": "Italia",
+        "role": "Presidente del Consejo de Ministros",
+        "roleGroup": "Jefatura de Gobierno",
+        "continent": "Europa",
+        "party": "DC",
+        "flag": "🇮🇹",
+        "inOfficeSince": "1960-03-26",
+        "temporal": {
+          "range": {
+            "from": "1960-03-26",
+            "to": "1960-07-26"
+          }
+        },
+        "bio": "Político de la Democracia Cristiana, presidente del consejo de ministros en 1960.",
+        "wikiUrl": "https://es.wikipedia.org/wiki/Fernando_Tambroni",
+        "source": "https://es.wikipedia.org/wiki/Anexo:Presidentes_del_Consejo_de_Ministros_de_Italia"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.4964,
+          41.9028
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "leader-it-amintore-fanfani-3",
+      "properties": {
+        "name": "Amintore Fanfani",
+        "leader": "Amintore Fanfani",
+        "country": "Italia",
+        "role": "Presidente del Consejo de Ministros",
+        "roleGroup": "Jefatura de Gobierno",
+        "continent": "Europa",
+        "party": "DC",
+        "flag": "🇮🇹",
+        "inOfficeSince": "1960-07-27",
+        "temporal": {
+          "range": {
+            "from": "1960-07-27",
+            "to": "1963-06-21"
+          }
+        },
+        "bio": "Político de la Democracia Cristiana, presidente del consejo de ministros entre 1960 y 1963.",
+        "wikiUrl": "https://es.wikipedia.org/wiki/Amintore_Fanfani",
+        "source": "https://es.wikipedia.org/wiki/Anexo:Presidentes_del_Consejo_de_Ministros_de_Italia"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.4964,
+          41.9028
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "leader-it-giovanni-leone",
+      "properties": {
+        "name": "Giovanni Leone",
+        "leader": "Giovanni Leone",
+        "country": "Italia",
+        "role": "Presidente del Consejo de Ministros",
+        "roleGroup": "Jefatura de Gobierno",
+        "continent": "Europa",
+        "party": "DC",
+        "flag": "🇮🇹",
+        "inOfficeSince": "1963-06-22",
+        "temporal": {
+          "range": {
+            "from": "1963-06-22",
+            "to": "1963-12-04"
+          }
+        },
+        "bio": "Político de la Democracia Cristiana, presidente del consejo de ministros en 1963.",
+        "wikiUrl": "https://es.wikipedia.org/wiki/Giovanni_Leone",
+        "source": "https://es.wikipedia.org/wiki/Anexo:Presidentes_del_Consejo_de_Ministros_de_Italia"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.4964,
+          41.9028
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "leader-it-aldo-moro",
+      "properties": {
+        "name": "Aldo Moro",
+        "leader": "Aldo Moro",
+        "country": "Italia",
+        "role": "Presidente del Consejo de Ministros",
+        "roleGroup": "Jefatura de Gobierno",
+        "continent": "Europa",
+        "party": "DC",
+        "flag": "🇮🇹",
+        "inOfficeSince": "1963-12-05",
+        "temporal": {
+          "range": {
+            "from": "1963-12-05",
+            "to": "1968-06-24"
+          }
+        },
+        "bio": "Político de la Democracia Cristiana, presidente del consejo de ministros entre 1963 y 1968. Impulsor del centroizquierda y de la época del «compromiso histórico».",
+        "wikiUrl": "https://es.wikipedia.org/wiki/Aldo_Moro",
+        "source": "https://es.wikipedia.org/wiki/Anexo:Presidentes_del_Consejo_de_Ministros_de_Italia"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.4964,
+          41.9028
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "leader-it-giovanni-leone-2",
+      "properties": {
+        "name": "Giovanni Leone",
+        "leader": "Giovanni Leone",
+        "country": "Italia",
+        "role": "Presidente del Consejo de Ministros",
+        "roleGroup": "Jefatura de Gobierno",
+        "continent": "Europa",
+        "party": "DC",
+        "flag": "🇮🇹",
+        "inOfficeSince": "1968-06-25",
+        "temporal": {
+          "range": {
+            "from": "1968-06-25",
+            "to": "1968-12-12"
+          }
+        },
+        "bio": "Político de la Democracia Cristiana, presidente del consejo de ministros en 1968.",
+        "wikiUrl": "https://es.wikipedia.org/wiki/Giovanni_Leone",
+        "source": "https://es.wikipedia.org/wiki/Anexo:Presidentes_del_Consejo_de_Ministros_de_Italia"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.4964,
+          41.9028
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "leader-it-mariano-rumor",
+      "properties": {
+        "name": "Mariano Rumor",
+        "leader": "Mariano Rumor",
+        "country": "Italia",
+        "role": "Presidente del Consejo de Ministros",
+        "roleGroup": "Jefatura de Gobierno",
+        "continent": "Europa",
+        "party": "DC",
+        "flag": "🇮🇹",
+        "inOfficeSince": "1968-12-13",
+        "temporal": {
+          "range": {
+            "from": "1968-12-13",
+            "to": "1970-08-05"
+          }
+        },
+        "bio": "Político de la Democracia Cristiana, presidente del consejo de ministros entre 1968 y 1970.",
+        "wikiUrl": "https://es.wikipedia.org/wiki/Mariano_Rumor",
+        "source": "https://es.wikipedia.org/wiki/Anexo:Presidentes_del_Consejo_de_Ministros_de_Italia"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.4964,
+          41.9028
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "leader-it-emilio-colombo",
+      "properties": {
+        "name": "Emilio Colombo",
+        "leader": "Emilio Colombo",
+        "country": "Italia",
+        "role": "Presidente del Consejo de Ministros",
+        "roleGroup": "Jefatura de Gobierno",
+        "continent": "Europa",
+        "party": "DC",
+        "flag": "🇮🇹",
+        "inOfficeSince": "1970-08-06",
+        "temporal": {
+          "range": {
+            "from": "1970-08-06",
+            "to": "1972-02-17"
+          }
+        },
+        "bio": "Político de la Democracia Cristiana, presidente del consejo de ministros entre 1970 y 1972.",
+        "wikiUrl": "https://es.wikipedia.org/wiki/Emilio_Colombo",
+        "source": "https://es.wikipedia.org/wiki/Anexo:Presidentes_del_Consejo_de_Ministros_de_Italia"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.4964,
+          41.9028
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "leader-it-giulio-andreotti",
+      "properties": {
+        "name": "Giulio Andreotti",
+        "leader": "Giulio Andreotti",
+        "country": "Italia",
+        "role": "Presidente del Consejo de Ministros",
+        "roleGroup": "Jefatura de Gobierno",
+        "continent": "Europa",
+        "party": "DC",
+        "flag": "🇮🇹",
+        "inOfficeSince": "1972-02-18",
+        "temporal": {
+          "range": {
+            "from": "1972-02-18",
+            "to": "1973-07-07"
+          }
+        },
+        "bio": "Político de la Democracia Cristiana, presidente del consejo de ministros entre 1972 y 1973.",
+        "wikiUrl": "https://es.wikipedia.org/wiki/Giulio_Andreotti",
+        "source": "https://es.wikipedia.org/wiki/Anexo:Presidentes_del_Consejo_de_Ministros_de_Italia"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.4964,
+          41.9028
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "leader-it-mariano-rumor-2",
+      "properties": {
+        "name": "Mariano Rumor",
+        "leader": "Mariano Rumor",
+        "country": "Italia",
+        "role": "Presidente del Consejo de Ministros",
+        "roleGroup": "Jefatura de Gobierno",
+        "continent": "Europa",
+        "party": "DC",
+        "flag": "🇮🇹",
+        "inOfficeSince": "1973-07-08",
+        "temporal": {
+          "range": {
+            "from": "1973-07-08",
+            "to": "1974-11-22"
+          }
+        },
+        "bio": "Político de la Democracia Cristiana, presidente del consejo de ministros entre 1973 y 1974.",
+        "wikiUrl": "https://es.wikipedia.org/wiki/Mariano_Rumor",
+        "source": "https://es.wikipedia.org/wiki/Anexo:Presidentes_del_Consejo_de_Ministros_de_Italia"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.4964,
+          41.9028
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "leader-it-aldo-moro-2",
+      "properties": {
+        "name": "Aldo Moro",
+        "leader": "Aldo Moro",
+        "country": "Italia",
+        "role": "Presidente del Consejo de Ministros",
+        "roleGroup": "Jefatura de Gobierno",
+        "continent": "Europa",
+        "party": "DC",
+        "flag": "🇮🇹",
+        "inOfficeSince": "1974-11-23",
+        "temporal": {
+          "range": {
+            "from": "1974-11-23",
+            "to": "1976-07-29"
+          }
+        },
+        "bio": "Político de la Democracia Cristiana, presidente del consejo de ministros entre 1974 y 1976.",
+        "wikiUrl": "https://es.wikipedia.org/wiki/Aldo_Moro",
+        "source": "https://es.wikipedia.org/wiki/Anexo:Presidentes_del_Consejo_de_Ministros_de_Italia"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.4964,
+          41.9028
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "leader-it-giulio-andreotti-2",
+      "properties": {
+        "name": "Giulio Andreotti",
+        "leader": "Giulio Andreotti",
+        "country": "Italia",
+        "role": "Presidente del Consejo de Ministros",
+        "roleGroup": "Jefatura de Gobierno",
+        "continent": "Europa",
+        "party": "DC",
+        "flag": "🇮🇹",
+        "inOfficeSince": "1976-07-30",
+        "temporal": {
+          "range": {
+            "from": "1976-07-30",
+            "to": "1979-08-04"
+          }
+        },
+        "bio": "Político de la Democracia Cristiana, presidente del consejo de ministros entre 1976 y 1979.",
+        "wikiUrl": "https://es.wikipedia.org/wiki/Giulio_Andreotti",
+        "source": "https://es.wikipedia.org/wiki/Anexo:Presidentes_del_Consejo_de_Ministros_de_Italia"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.4964,
+          41.9028
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "leader-it-francesco-cossiga",
+      "properties": {
+        "name": "Francesco Cossiga",
+        "leader": "Francesco Cossiga",
+        "country": "Italia",
+        "role": "Presidente del Consejo de Ministros",
+        "roleGroup": "Jefatura de Gobierno",
+        "continent": "Europa",
+        "party": "DC",
+        "flag": "🇮🇹",
+        "inOfficeSince": "1979-08-05",
+        "temporal": {
+          "range": {
+            "from": "1979-08-05",
+            "to": "1980-10-17"
+          }
+        },
+        "bio": "Político de la Democracia Cristiana, presidente del consejo de ministros entre 1979 y 1980.",
+        "wikiUrl": "https://es.wikipedia.org/wiki/Francesco_Cossiga",
+        "source": "https://es.wikipedia.org/wiki/Anexo:Presidentes_del_Consejo_de_Ministros_de_Italia"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.4964,
+          41.9028
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "leader-it-arnaldo-forlani",
+      "properties": {
+        "name": "Arnaldo Forlani",
+        "leader": "Arnaldo Forlani",
+        "country": "Italia",
+        "role": "Presidente del Consejo de Ministros",
+        "roleGroup": "Jefatura de Gobierno",
+        "continent": "Europa",
+        "party": "DC",
+        "flag": "🇮🇹",
+        "inOfficeSince": "1980-10-18",
+        "temporal": {
+          "range": {
+            "from": "1980-10-18",
+            "to": "1981-06-27"
+          }
+        },
+        "bio": "Político de la Democracia Cristiana, presidente del consejo de ministros entre 1980 y 1981.",
+        "wikiUrl": "https://es.wikipedia.org/wiki/Arnaldo_Forlani",
+        "source": "https://es.wikipedia.org/wiki/Anexo:Presidentes_del_Consejo_de_Ministros_de_Italia"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.4964,
+          41.9028
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "leader-it-giovanni-spadolini",
+      "properties": {
+        "name": "Giovanni Spadolini",
+        "leader": "Giovanni Spadolini",
+        "country": "Italia",
+        "role": "Presidente del Consejo de Ministros",
+        "roleGroup": "Jefatura de Gobierno",
+        "continent": "Europa",
+        "party": "PRI",
+        "flag": "🇮🇹",
+        "inOfficeSince": "1981-06-28",
+        "temporal": {
+          "range": {
+            "from": "1981-06-28",
+            "to": "1982-11-30"
+          }
+        },
+        "bio": "Político del Partido Republicano Italiano, presidente del consejo de ministros entre 1981 y 1982.",
+        "wikiUrl": "https://es.wikipedia.org/wiki/Giovanni_Spadolini",
+        "source": "https://es.wikipedia.org/wiki/Anexo:Presidentes_del_Consejo_de_Ministros_de_Italia"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.4964,
+          41.9028
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "leader-it-amintore-fanfani-4",
+      "properties": {
+        "name": "Amintore Fanfani",
+        "leader": "Amintore Fanfani",
+        "country": "Italia",
+        "role": "Presidente del Consejo de Ministros",
+        "roleGroup": "Jefatura de Gobierno",
+        "continent": "Europa",
+        "party": "DC",
+        "flag": "🇮🇹",
+        "inOfficeSince": "1982-12-01",
+        "temporal": {
+          "range": {
+            "from": "1982-12-01",
+            "to": "1983-08-03"
+          }
+        },
+        "bio": "Político de la Democracia Cristiana, presidente del consejo de ministros entre 1982 y 1983.",
+        "wikiUrl": "https://es.wikipedia.org/wiki/Amintore_Fanfani",
+        "source": "https://es.wikipedia.org/wiki/Anexo:Presidentes_del_Consejo_de_Ministros_de_Italia"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.4964,
+          41.9028
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "leader-it-bettino-craxi",
+      "properties": {
+        "name": "Bettino Craxi",
+        "leader": "Bettino Craxi",
+        "country": "Italia",
+        "role": "Presidente del Consejo de Ministros",
+        "roleGroup": "Jefatura de Gobierno",
+        "continent": "Europa",
+        "party": "PSI",
+        "flag": "🇮🇹",
+        "inOfficeSince": "1983-08-04",
+        "temporal": {
+          "range": {
+            "from": "1983-08-04",
+            "to": "1987-04-17"
+          }
+        },
+        "bio": "Político del Partido Socialista Italiano, presidente del consejo de ministros entre 1983 y 1987. Líder socialista, el primer jefe de Gobierno no democristiano de la República.",
+        "wikiUrl": "https://es.wikipedia.org/wiki/Bettino_Craxi",
+        "source": "https://es.wikipedia.org/wiki/Anexo:Presidentes_del_Consejo_de_Ministros_de_Italia"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.4964,
+          41.9028
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "leader-it-amintore-fanfani-5",
+      "properties": {
+        "name": "Amintore Fanfani",
+        "leader": "Amintore Fanfani",
+        "country": "Italia",
+        "role": "Presidente del Consejo de Ministros",
+        "roleGroup": "Jefatura de Gobierno",
+        "continent": "Europa",
+        "party": "DC",
+        "flag": "🇮🇹",
+        "inOfficeSince": "1987-04-18",
+        "temporal": {
+          "range": {
+            "from": "1987-04-18",
+            "to": "1987-07-28"
+          }
+        },
+        "bio": "Político de la Democracia Cristiana, presidente del consejo de ministros en 1987.",
+        "wikiUrl": "https://es.wikipedia.org/wiki/Amintore_Fanfani",
+        "source": "https://es.wikipedia.org/wiki/Anexo:Presidentes_del_Consejo_de_Ministros_de_Italia"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.4964,
+          41.9028
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "leader-it-giovanni-goria",
+      "properties": {
+        "name": "Giovanni Goria",
+        "leader": "Giovanni Goria",
+        "country": "Italia",
+        "role": "Presidente del Consejo de Ministros",
+        "roleGroup": "Jefatura de Gobierno",
+        "continent": "Europa",
+        "party": "DC",
+        "flag": "🇮🇹",
+        "inOfficeSince": "1987-07-29",
+        "temporal": {
+          "range": {
+            "from": "1987-07-29",
+            "to": "1988-04-12"
+          }
+        },
+        "bio": "Político de la Democracia Cristiana, presidente del consejo de ministros entre 1987 y 1988.",
+        "wikiUrl": "https://es.wikipedia.org/wiki/Giovanni_Goria",
+        "source": "https://es.wikipedia.org/wiki/Anexo:Presidentes_del_Consejo_de_Ministros_de_Italia"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.4964,
+          41.9028
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "leader-it-ciriaco-de-mita",
+      "properties": {
+        "name": "Ciriaco De Mita",
+        "leader": "Ciriaco De Mita",
+        "country": "Italia",
+        "role": "Presidente del Consejo de Ministros",
+        "roleGroup": "Jefatura de Gobierno",
+        "continent": "Europa",
+        "party": "DC",
+        "flag": "🇮🇹",
+        "inOfficeSince": "1988-04-13",
+        "temporal": {
+          "range": {
+            "from": "1988-04-13",
+            "to": "1989-07-22"
+          }
+        },
+        "bio": "Político de la Democracia Cristiana, presidente del consejo de ministros entre 1988 y 1989.",
+        "wikiUrl": "https://es.wikipedia.org/wiki/Ciriaco_De_Mita",
+        "source": "https://es.wikipedia.org/wiki/Anexo:Presidentes_del_Consejo_de_Ministros_de_Italia"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.4964,
+          41.9028
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "leader-it-giulio-andreotti-3",
+      "properties": {
+        "name": "Giulio Andreotti",
+        "leader": "Giulio Andreotti",
+        "country": "Italia",
+        "role": "Presidente del Consejo de Ministros",
+        "roleGroup": "Jefatura de Gobierno",
+        "continent": "Europa",
+        "party": "DC",
+        "flag": "🇮🇹",
+        "inOfficeSince": "1989-07-23",
+        "temporal": {
+          "range": {
+            "from": "1989-07-23",
+            "to": "1992-06-27"
+          }
+        },
+        "bio": "Político de la Democracia Cristiana, presidente del consejo de ministros entre 1989 y 1992.",
+        "wikiUrl": "https://es.wikipedia.org/wiki/Giulio_Andreotti",
+        "source": "https://es.wikipedia.org/wiki/Anexo:Presidentes_del_Consejo_de_Ministros_de_Italia"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.4964,
+          41.9028
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "leader-it-giuliano-amato",
+      "properties": {
+        "name": "Giuliano Amato",
+        "leader": "Giuliano Amato",
+        "country": "Italia",
+        "role": "Presidente del Consejo de Ministros",
+        "roleGroup": "Jefatura de Gobierno",
+        "continent": "Europa",
+        "party": "PSI",
+        "flag": "🇮🇹",
+        "inOfficeSince": "1992-06-28",
+        "temporal": {
+          "range": {
+            "from": "1992-06-28",
+            "to": "1993-04-28"
+          }
+        },
+        "bio": "Político del Partido Socialista Italiano, presidente del consejo de ministros entre 1992 y 1993.",
+        "wikiUrl": "https://es.wikipedia.org/wiki/Giuliano_Amato",
+        "source": "https://es.wikipedia.org/wiki/Anexo:Presidentes_del_Consejo_de_Ministros_de_Italia"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.4964,
+          41.9028
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "leader-it-carlo-azeglio-ciampi",
+      "properties": {
+        "name": "Carlo Azeglio Ciampi",
+        "leader": "Carlo Azeglio Ciampi",
+        "country": "Italia",
+        "role": "Presidente del Consejo de Ministros",
+        "roleGroup": "Jefatura de Gobierno",
+        "continent": "Europa",
+        "party": "Independiente",
+        "flag": "🇮🇹",
+        "inOfficeSince": "1993-04-29",
+        "temporal": {
+          "range": {
+            "from": "1993-04-29",
+            "to": "1994-05-10"
+          }
+        },
+        "bio": "Político independiente, presidente del consejo de ministros entre 1993 y 1994.",
+        "wikiUrl": "https://es.wikipedia.org/wiki/Carlo_Azeglio_Ciampi",
+        "source": "https://es.wikipedia.org/wiki/Anexo:Presidentes_del_Consejo_de_Ministros_de_Italia"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.4964,
+          41.9028
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "leader-it-silvio-berlusconi",
+      "properties": {
+        "name": "Silvio Berlusconi",
+        "leader": "Silvio Berlusconi",
+        "country": "Italia",
+        "role": "Presidente del Consejo de Ministros",
+        "roleGroup": "Jefatura de Gobierno",
+        "continent": "Europa",
+        "party": "FI",
+        "flag": "🇮🇹",
+        "inOfficeSince": "1994-05-11",
+        "temporal": {
+          "range": {
+            "from": "1994-05-11",
+            "to": "1995-01-16"
+          }
+        },
+        "bio": "Político de Forza Italia, presidente del consejo de ministros entre 1994 y 1995. Empresario y fundador de Forza Italia.",
+        "wikiUrl": "https://es.wikipedia.org/wiki/Silvio_Berlusconi",
+        "source": "https://es.wikipedia.org/wiki/Anexo:Presidentes_del_Consejo_de_Ministros_de_Italia"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.4964,
+          41.9028
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "leader-it-lamberto-dini",
+      "properties": {
+        "name": "Lamberto Dini",
+        "leader": "Lamberto Dini",
+        "country": "Italia",
+        "role": "Presidente del Consejo de Ministros",
+        "roleGroup": "Jefatura de Gobierno",
+        "continent": "Europa",
+        "party": "Independiente",
+        "flag": "🇮🇹",
+        "inOfficeSince": "1995-01-17",
+        "temporal": {
+          "range": {
+            "from": "1995-01-17",
+            "to": "1996-05-17"
+          }
+        },
+        "bio": "Político independiente, presidente del consejo de ministros entre 1995 y 1996.",
+        "wikiUrl": "https://es.wikipedia.org/wiki/Lamberto_Dini",
+        "source": "https://es.wikipedia.org/wiki/Anexo:Presidentes_del_Consejo_de_Ministros_de_Italia"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.4964,
+          41.9028
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "leader-it-romano-prodi",
+      "properties": {
+        "name": "Romano Prodi",
+        "leader": "Romano Prodi",
+        "country": "Italia",
+        "role": "Presidente del Consejo de Ministros",
+        "roleGroup": "Jefatura de Gobierno",
+        "continent": "Europa",
+        "party": "ULIVO",
+        "flag": "🇮🇹",
+        "inOfficeSince": "1996-05-18",
+        "temporal": {
+          "range": {
+            "from": "1996-05-18",
+            "to": "1998-10-20"
+          }
+        },
+        "bio": "Político de El Olivo, presidente del consejo de ministros entre 1996 y 1998. Economista y líder de El Olivo.",
+        "wikiUrl": "https://es.wikipedia.org/wiki/Romano_Prodi",
+        "source": "https://es.wikipedia.org/wiki/Anexo:Presidentes_del_Consejo_de_Ministros_de_Italia"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.4964,
+          41.9028
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "leader-it-massimo-d-alema",
+      "properties": {
+        "name": "Massimo D’Alema",
+        "leader": "Massimo D’Alema",
+        "country": "Italia",
+        "role": "Presidente del Consejo de Ministros",
+        "roleGroup": "Jefatura de Gobierno",
+        "continent": "Europa",
+        "party": "DS",
+        "flag": "🇮🇹",
+        "inOfficeSince": "1998-10-21",
+        "temporal": {
+          "range": {
+            "from": "1998-10-21",
+            "to": "2000-04-25"
+          }
+        },
+        "bio": "Político de Demócratas de Izquierda, presidente del consejo de ministros entre 1998 y 2000.",
+        "wikiUrl": "https://es.wikipedia.org/wiki/Massimo_D%E2%80%99Alema",
+        "source": "https://es.wikipedia.org/wiki/Anexo:Presidentes_del_Consejo_de_Ministros_de_Italia"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.4964,
+          41.9028
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "leader-it-giuliano-amato-2",
+      "properties": {
+        "name": "Giuliano Amato",
+        "leader": "Giuliano Amato",
+        "country": "Italia",
+        "role": "Presidente del Consejo de Ministros",
+        "roleGroup": "Jefatura de Gobierno",
+        "continent": "Europa",
+        "party": "ULIVO",
+        "flag": "🇮🇹",
+        "inOfficeSince": "2000-04-26",
+        "temporal": {
+          "range": {
+            "from": "2000-04-26",
+            "to": "2001-06-10"
+          }
+        },
+        "bio": "Político de El Olivo, presidente del consejo de ministros entre 2000 y 2001.",
+        "wikiUrl": "https://es.wikipedia.org/wiki/Giuliano_Amato",
+        "source": "https://es.wikipedia.org/wiki/Anexo:Presidentes_del_Consejo_de_Ministros_de_Italia"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.4964,
+          41.9028
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "leader-it-silvio-berlusconi-2",
+      "properties": {
+        "name": "Silvio Berlusconi",
+        "leader": "Silvio Berlusconi",
+        "country": "Italia",
+        "role": "Presidente del Consejo de Ministros",
+        "roleGroup": "Jefatura de Gobierno",
+        "continent": "Europa",
+        "party": "FI",
+        "flag": "🇮🇹",
+        "inOfficeSince": "2001-06-11",
+        "temporal": {
+          "range": {
+            "from": "2001-06-11",
+            "to": "2006-05-16"
+          }
+        },
+        "bio": "Político de Forza Italia, presidente del consejo de ministros entre 2001 y 2006.",
+        "wikiUrl": "https://es.wikipedia.org/wiki/Silvio_Berlusconi",
+        "source": "https://es.wikipedia.org/wiki/Anexo:Presidentes_del_Consejo_de_Ministros_de_Italia"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.4964,
+          41.9028
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "leader-it-romano-prodi-2",
+      "properties": {
+        "name": "Romano Prodi",
+        "leader": "Romano Prodi",
+        "country": "Italia",
+        "role": "Presidente del Consejo de Ministros",
+        "roleGroup": "Jefatura de Gobierno",
+        "continent": "Europa",
+        "party": "ULIVO",
+        "flag": "🇮🇹",
+        "inOfficeSince": "2006-05-17",
+        "temporal": {
+          "range": {
+            "from": "2006-05-17",
+            "to": "2008-05-07"
+          }
+        },
+        "bio": "Político de El Olivo, presidente del consejo de ministros entre 2006 y 2008.",
+        "wikiUrl": "https://es.wikipedia.org/wiki/Romano_Prodi",
+        "source": "https://es.wikipedia.org/wiki/Anexo:Presidentes_del_Consejo_de_Ministros_de_Italia"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.4964,
+          41.9028
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "leader-it-silvio-berlusconi-3",
+      "properties": {
+        "name": "Silvio Berlusconi",
+        "leader": "Silvio Berlusconi",
+        "country": "Italia",
+        "role": "Presidente del Consejo de Ministros",
+        "roleGroup": "Jefatura de Gobierno",
+        "continent": "Europa",
+        "party": "FI",
+        "flag": "🇮🇹",
+        "inOfficeSince": "2008-05-08",
+        "temporal": {
+          "range": {
+            "from": "2008-05-08",
+            "to": "2011-11-15"
+          }
+        },
+        "bio": "Político de Forza Italia, presidente del consejo de ministros entre 2008 y 2011.",
+        "wikiUrl": "https://es.wikipedia.org/wiki/Silvio_Berlusconi",
+        "source": "https://es.wikipedia.org/wiki/Anexo:Presidentes_del_Consejo_de_Ministros_de_Italia"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.4964,
+          41.9028
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "leader-it-mario-monti",
+      "properties": {
+        "name": "Mario Monti",
+        "leader": "Mario Monti",
+        "country": "Italia",
+        "role": "Presidente del Consejo de Ministros",
+        "roleGroup": "Jefatura de Gobierno",
+        "continent": "Europa",
+        "party": "Independiente",
+        "flag": "🇮🇹",
+        "inOfficeSince": "2011-11-16",
+        "temporal": {
+          "range": {
+            "from": "2011-11-16",
+            "to": "2013-04-27"
+          }
+        },
+        "bio": "Político independiente, presidente del consejo de ministros entre 2011 y 2013. Economista, al frente de un gobierno técnico.",
+        "wikiUrl": "https://es.wikipedia.org/wiki/Mario_Monti",
+        "source": "https://es.wikipedia.org/wiki/Anexo:Presidentes_del_Consejo_de_Ministros_de_Italia"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.4964,
+          41.9028
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "leader-it-enrico-letta",
+      "properties": {
+        "name": "Enrico Letta",
+        "leader": "Enrico Letta",
+        "country": "Italia",
+        "role": "Presidente del Consejo de Ministros",
+        "roleGroup": "Jefatura de Gobierno",
+        "continent": "Europa",
+        "party": "PD",
+        "flag": "🇮🇹",
+        "inOfficeSince": "2013-04-28",
+        "temporal": {
+          "range": {
+            "from": "2013-04-28",
+            "to": "2014-02-21"
+          }
+        },
+        "bio": "Político del Partido Democrático, presidente del consejo de ministros entre 2013 y 2014.",
+        "wikiUrl": "https://es.wikipedia.org/wiki/Enrico_Letta",
+        "source": "https://es.wikipedia.org/wiki/Anexo:Presidentes_del_Consejo_de_Ministros_de_Italia"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.4964,
+          41.9028
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "leader-it-matteo-renzi",
+      "properties": {
+        "name": "Matteo Renzi",
+        "leader": "Matteo Renzi",
+        "country": "Italia",
+        "role": "Presidente del Consejo de Ministros",
+        "roleGroup": "Jefatura de Gobierno",
+        "continent": "Europa",
+        "party": "PD",
+        "flag": "🇮🇹",
+        "inOfficeSince": "2014-02-22",
+        "temporal": {
+          "range": {
+            "from": "2014-02-22",
+            "to": "2016-12-11"
+          }
+        },
+        "bio": "Político del Partido Democrático, presidente del consejo de ministros entre 2014 y 2016.",
+        "wikiUrl": "https://es.wikipedia.org/wiki/Matteo_Renzi",
+        "source": "https://es.wikipedia.org/wiki/Anexo:Presidentes_del_Consejo_de_Ministros_de_Italia"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.4964,
+          41.9028
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "leader-it-paolo-gentiloni",
+      "properties": {
+        "name": "Paolo Gentiloni",
+        "leader": "Paolo Gentiloni",
+        "country": "Italia",
+        "role": "Presidente del Consejo de Ministros",
+        "roleGroup": "Jefatura de Gobierno",
+        "continent": "Europa",
+        "party": "PD",
+        "flag": "🇮🇹",
+        "inOfficeSince": "2016-12-12",
+        "temporal": {
+          "range": {
+            "from": "2016-12-12",
+            "to": "2018-05-31"
+          }
+        },
+        "bio": "Político del Partido Democrático, presidente del consejo de ministros entre 2016 y 2018.",
+        "wikiUrl": "https://es.wikipedia.org/wiki/Paolo_Gentiloni",
+        "source": "https://es.wikipedia.org/wiki/Anexo:Presidentes_del_Consejo_de_Ministros_de_Italia"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.4964,
+          41.9028
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "leader-it-giuseppe-conte",
+      "properties": {
+        "name": "Giuseppe Conte",
+        "leader": "Giuseppe Conte",
+        "country": "Italia",
+        "role": "Presidente del Consejo de Ministros",
+        "roleGroup": "Jefatura de Gobierno",
+        "continent": "Europa",
+        "party": "M5S",
+        "flag": "🇮🇹",
+        "inOfficeSince": "2018-06-01",
+        "temporal": {
+          "range": {
+            "from": "2018-06-01",
+            "to": "2021-02-12"
+          }
+        },
+        "bio": "Político del Movimiento 5 Estrellas, presidente del consejo de ministros entre 2018 y 2021.",
+        "wikiUrl": "https://es.wikipedia.org/wiki/Giuseppe_Conte",
+        "source": "https://es.wikipedia.org/wiki/Anexo:Presidentes_del_Consejo_de_Ministros_de_Italia"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.4964,
+          41.9028
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "leader-it-mario-draghi",
+      "properties": {
+        "name": "Mario Draghi",
+        "leader": "Mario Draghi",
+        "country": "Italia",
+        "role": "Presidente del Consejo de Ministros",
+        "roleGroup": "Jefatura de Gobierno",
+        "continent": "Europa",
+        "party": "Independiente",
+        "flag": "🇮🇹",
+        "inOfficeSince": "2021-02-13",
+        "temporal": {
+          "range": {
+            "from": "2021-02-13",
+            "to": "2022-10-21"
+          }
+        },
+        "bio": "Político independiente, presidente del consejo de ministros entre 2021 y 2022. Economista y expresidente del Banco Central Europeo.",
+        "wikiUrl": "https://es.wikipedia.org/wiki/Mario_Draghi",
+        "source": "https://es.wikipedia.org/wiki/Anexo:Presidentes_del_Consejo_de_Ministros_de_Italia"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.4964,
+          41.9028
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "leader-pt-mario-soares",
+      "properties": {
+        "name": "Mário Soares",
+        "leader": "Mário Soares",
+        "country": "Portugal",
+        "role": "Primer Ministro",
+        "roleGroup": "Jefatura de Gobierno",
+        "continent": "Europa",
+        "party": "PS",
+        "flag": "🇵🇹",
+        "inOfficeSince": "1976-07-23",
+        "temporal": {
+          "range": {
+            "from": "1976-07-23",
+            "to": "1978-08-28"
+          }
+        },
+        "bio": "Político del Partido Socialista, primer ministro entre 1976 y 1978.",
+        "wikiUrl": "https://es.wikipedia.org/wiki/M%C3%A1rio_Soares",
+        "source": "https://es.wikipedia.org/wiki/Primer_ministro_de_Portugal"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -9.1393,
+          38.7223
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "leader-pt-alfredo-nobre-da-costa",
+      "properties": {
+        "name": "Alfredo Nobre da Costa",
+        "leader": "Alfredo Nobre da Costa",
+        "country": "Portugal",
+        "role": "Primer Ministro",
+        "roleGroup": "Jefatura de Gobierno",
+        "continent": "Europa",
+        "party": "Independiente",
+        "flag": "🇵🇹",
+        "inOfficeSince": "1978-08-29",
+        "temporal": {
+          "range": {
+            "from": "1978-08-29",
+            "to": "1978-11-21"
+          }
+        },
+        "bio": "Político independiente, primer ministro en 1978.",
+        "wikiUrl": "https://es.wikipedia.org/wiki/Alfredo_Nobre_da_Costa",
+        "source": "https://es.wikipedia.org/wiki/Primer_ministro_de_Portugal"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -9.1393,
+          38.7223
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "leader-pt-carlos-da-mota-pinto",
+      "properties": {
+        "name": "Carlos da Mota Pinto",
+        "leader": "Carlos da Mota Pinto",
+        "country": "Portugal",
+        "role": "Primer Ministro",
+        "roleGroup": "Jefatura de Gobierno",
+        "continent": "Europa",
+        "party": "Independiente",
+        "flag": "🇵🇹",
+        "inOfficeSince": "1978-11-22",
+        "temporal": {
+          "range": {
+            "from": "1978-11-22",
+            "to": "1979-07-31"
+          }
+        },
+        "bio": "Político independiente, primer ministro entre 1978 y 1979.",
+        "wikiUrl": "https://es.wikipedia.org/wiki/Carlos_da_Mota_Pinto",
+        "source": "https://es.wikipedia.org/wiki/Primer_ministro_de_Portugal"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -9.1393,
+          38.7223
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "leader-pt-maria-de-lourdes-pintasilgo",
+      "properties": {
+        "name": "Maria de Lourdes Pintasilgo",
+        "leader": "Maria de Lourdes Pintasilgo",
+        "country": "Portugal",
+        "role": "Primer Ministro",
+        "roleGroup": "Jefatura de Gobierno",
+        "continent": "Europa",
+        "party": "Independiente",
+        "flag": "🇵🇹",
+        "inOfficeSince": "1979-08-01",
+        "temporal": {
+          "range": {
+            "from": "1979-08-01",
+            "to": "1980-01-02"
+          }
+        },
+        "bio": "Política independiente, primer ministro entre 1979 y 1980. Ingeniera química y única mujer que ha dirigido el Gobierno portugués.",
+        "wikiUrl": "https://es.wikipedia.org/wiki/Maria_de_Lourdes_Pintasilgo",
+        "source": "https://es.wikipedia.org/wiki/Primer_ministro_de_Portugal"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -9.1393,
+          38.7223
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "leader-pt-francisco-sa-carneiro",
+      "properties": {
+        "name": "Francisco Sá Carneiro",
+        "leader": "Francisco Sá Carneiro",
+        "country": "Portugal",
+        "role": "Primer Ministro",
+        "roleGroup": "Jefatura de Gobierno",
+        "continent": "Europa",
+        "party": "PSD",
+        "flag": "🇵🇹",
+        "inOfficeSince": "1980-01-03",
+        "temporal": {
+          "range": {
+            "from": "1980-01-03",
+            "to": "1980-12-03"
+          }
+        },
+        "bio": "Político del Partido Social Demócrata, primer ministro en 1980. Falleció en el cargo en un accidente de aviación.",
+        "wikiUrl": "https://es.wikipedia.org/wiki/Francisco_S%C3%A1_Carneiro",
+        "source": "https://es.wikipedia.org/wiki/Primer_ministro_de_Portugal"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -9.1393,
+          38.7223
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "leader-pt-diogo-freitas-do-amaral",
+      "properties": {
+        "name": "Diogo Freitas do Amaral",
+        "leader": "Diogo Freitas do Amaral",
+        "country": "Portugal",
+        "role": "Primer Ministro",
+        "roleGroup": "Jefatura de Gobierno",
+        "continent": "Europa",
+        "party": "CDS",
+        "flag": "🇵🇹",
+        "inOfficeSince": "1980-12-04",
+        "temporal": {
+          "range": {
+            "from": "1980-12-04",
+            "to": "1981-01-08"
+          }
+        },
+        "bio": "Político del CDS-Partido Popular, primer ministro entre 1980 y 1981. Primer ministro interino tras la muerte de Sá Carneiro.",
+        "wikiUrl": "https://es.wikipedia.org/wiki/Diogo_Freitas_do_Amaral",
+        "source": "https://es.wikipedia.org/wiki/Primer_ministro_de_Portugal"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -9.1393,
+          38.7223
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "leader-pt-francisco-pinto-balsemao",
+      "properties": {
+        "name": "Francisco Pinto Balsemão",
+        "leader": "Francisco Pinto Balsemão",
+        "country": "Portugal",
+        "role": "Primer Ministro",
+        "roleGroup": "Jefatura de Gobierno",
+        "continent": "Europa",
+        "party": "PSD",
+        "flag": "🇵🇹",
+        "inOfficeSince": "1981-01-09",
+        "temporal": {
+          "range": {
+            "from": "1981-01-09",
+            "to": "1983-06-08"
+          }
+        },
+        "bio": "Político del Partido Social Demócrata, primer ministro entre 1981 y 1983.",
+        "wikiUrl": "https://es.wikipedia.org/wiki/Francisco_Pinto_Balsem%C3%A3o",
+        "source": "https://es.wikipedia.org/wiki/Primer_ministro_de_Portugal"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -9.1393,
+          38.7223
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "leader-pt-mario-soares-2",
+      "properties": {
+        "name": "Mário Soares",
+        "leader": "Mário Soares",
+        "country": "Portugal",
+        "role": "Primer Ministro",
+        "roleGroup": "Jefatura de Gobierno",
+        "continent": "Europa",
+        "party": "PS",
+        "flag": "🇵🇹",
+        "inOfficeSince": "1983-06-09",
+        "temporal": {
+          "range": {
+            "from": "1983-06-09",
+            "to": "1985-11-05"
+          }
+        },
+        "bio": "Político del Partido Socialista, primer ministro entre 1983 y 1985.",
+        "wikiUrl": "https://es.wikipedia.org/wiki/M%C3%A1rio_Soares",
+        "source": "https://es.wikipedia.org/wiki/Primer_ministro_de_Portugal"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -9.1393,
+          38.7223
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "leader-pt-anibal-cavaco-silva",
+      "properties": {
+        "name": "Aníbal Cavaco Silva",
+        "leader": "Aníbal Cavaco Silva",
+        "country": "Portugal",
+        "role": "Primer Ministro",
+        "roleGroup": "Jefatura de Gobierno",
+        "continent": "Europa",
+        "party": "PSD",
+        "flag": "🇵🇹",
+        "inOfficeSince": "1985-11-06",
+        "temporal": {
+          "range": {
+            "from": "1985-11-06",
+            "to": "1995-10-27"
+          }
+        },
+        "bio": "Político del Partido Social Demócrata, primer ministro entre 1985 y 1995.",
+        "wikiUrl": "https://es.wikipedia.org/wiki/An%C3%ADbal_Cavaco_Silva",
+        "source": "https://es.wikipedia.org/wiki/Primer_ministro_de_Portugal"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -9.1393,
+          38.7223
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "leader-pt-antonio-guterres",
+      "properties": {
+        "name": "António Guterres",
+        "leader": "António Guterres",
+        "country": "Portugal",
+        "role": "Primer Ministro",
+        "roleGroup": "Jefatura de Gobierno",
+        "continent": "Europa",
+        "party": "PS",
+        "flag": "🇵🇹",
+        "inOfficeSince": "1995-10-28",
+        "temporal": {
+          "range": {
+            "from": "1995-10-28",
+            "to": "2002-04-05"
+          }
+        },
+        "bio": "Político del Partido Socialista, primer ministro entre 1995 y 2002.",
+        "wikiUrl": "https://es.wikipedia.org/wiki/Ant%C3%B3nio_Guterres",
+        "source": "https://es.wikipedia.org/wiki/Primer_ministro_de_Portugal"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -9.1393,
+          38.7223
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "leader-pt-jose-manuel-durao-barroso",
+      "properties": {
+        "name": "José Manuel Durão Barroso",
+        "leader": "José Manuel Durão Barroso",
+        "country": "Portugal",
+        "role": "Primer Ministro",
+        "roleGroup": "Jefatura de Gobierno",
+        "continent": "Europa",
+        "party": "PSD",
+        "flag": "🇵🇹",
+        "inOfficeSince": "2002-04-06",
+        "temporal": {
+          "range": {
+            "from": "2002-04-06",
+            "to": "2004-07-16"
+          }
+        },
+        "bio": "Político del Partido Social Demócrata, primer ministro entre 2002 y 2004.",
+        "wikiUrl": "https://es.wikipedia.org/wiki/Jos%C3%A9_Manuel_Dur%C3%A3o_Barroso",
+        "source": "https://es.wikipedia.org/wiki/Primer_ministro_de_Portugal"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -9.1393,
+          38.7223
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "leader-pt-pedro-santana-lopes",
+      "properties": {
+        "name": "Pedro Santana Lopes",
+        "leader": "Pedro Santana Lopes",
+        "country": "Portugal",
+        "role": "Primer Ministro",
+        "roleGroup": "Jefatura de Gobierno",
+        "continent": "Europa",
+        "party": "PSD",
+        "flag": "🇵🇹",
+        "inOfficeSince": "2004-07-17",
+        "temporal": {
+          "range": {
+            "from": "2004-07-17",
+            "to": "2005-03-11"
+          }
+        },
+        "bio": "Político del Partido Social Demócrata, primer ministro entre 2004 y 2005.",
+        "wikiUrl": "https://es.wikipedia.org/wiki/Pedro_Santana_Lopes",
+        "source": "https://es.wikipedia.org/wiki/Primer_ministro_de_Portugal"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -9.1393,
+          38.7223
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "leader-pt-jose-socrates",
+      "properties": {
+        "name": "José Sócrates",
+        "leader": "José Sócrates",
+        "country": "Portugal",
+        "role": "Primer Ministro",
+        "roleGroup": "Jefatura de Gobierno",
+        "continent": "Europa",
+        "party": "PS",
+        "flag": "🇵🇹",
+        "inOfficeSince": "2005-03-12",
+        "temporal": {
+          "range": {
+            "from": "2005-03-12",
+            "to": "2011-06-20"
+          }
+        },
+        "bio": "Político del Partido Socialista, primer ministro entre 2005 y 2011.",
+        "wikiUrl": "https://es.wikipedia.org/wiki/Jos%C3%A9_S%C3%B3crates",
+        "source": "https://es.wikipedia.org/wiki/Primer_ministro_de_Portugal"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -9.1393,
+          38.7223
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "leader-pt-pedro-passos-coelho",
+      "properties": {
+        "name": "Pedro Passos Coelho",
+        "leader": "Pedro Passos Coelho",
+        "country": "Portugal",
+        "role": "Primer Ministro",
+        "roleGroup": "Jefatura de Gobierno",
+        "continent": "Europa",
+        "party": "PSD",
+        "flag": "🇵🇹",
+        "inOfficeSince": "2011-06-21",
+        "temporal": {
+          "range": {
+            "from": "2011-06-21",
+            "to": "2015-11-25"
+          }
+        },
+        "bio": "Político del Partido Social Demócrata, primer ministro entre 2011 y 2015.",
+        "wikiUrl": "https://es.wikipedia.org/wiki/Pedro_Passos_Coelho",
+        "source": "https://es.wikipedia.org/wiki/Primer_ministro_de_Portugal"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -9.1393,
+          38.7223
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "leader-pt-antonio-costa",
+      "properties": {
+        "name": "António Costa",
+        "leader": "António Costa",
+        "country": "Portugal",
+        "role": "Primer Ministro",
+        "roleGroup": "Jefatura de Gobierno",
+        "continent": "Europa",
+        "party": "PS",
+        "flag": "🇵🇹",
+        "inOfficeSince": "2015-11-26",
+        "temporal": {
+          "range": {
+            "from": "2015-11-26",
+            "to": "2024-04-01"
+          }
+        },
+        "bio": "Político del Partido Socialista, primer ministro entre 2015 y 2024.",
+        "wikiUrl": "https://es.wikipedia.org/wiki/Ant%C3%B3nio_Costa",
+        "source": "https://es.wikipedia.org/wiki/Primer_ministro_de_Portugal"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -9.1393,
+          38.7223
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "leader-es-juan-carlos-i",
+      "properties": {
+        "name": "Juan Carlos I",
+        "leader": "Juan Carlos I",
+        "country": "España",
+        "role": "Monarca",
+        "roleGroup": "Monarquía",
+        "continent": "Europa",
+        "party": "Monarquía",
+        "flag": "🇪🇸",
+        "inOfficeSince": "1975-11-22",
+        "temporal": {
+          "range": {
+            "from": "1975-11-22",
+            "to": "2014-06-18"
+          }
+        },
+        "bio": "Rey de España entre 1975 y 2014; impulsó la Transición y abdicó en Felipe VI. La Constitución de 1978 confirmó su reinado.",
+        "wikiUrl": "https://es.wikipedia.org/wiki/Juan_Carlos_I",
+        "source": "https://es.wikipedia.org/wiki/Anexo:Reyes_de_Espa%C3%B1a"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.7038,
+          40.4168
         ]
       }
     }

@@ -824,5 +824,425 @@
     "country": "Germany",
     "continent": "Europe",
     "bio": "CDU politician, federal chancellor since May 2025."
+  },
+  "leader-it-alcide-de-gasperi": {
+    "role": "Prime Minister",
+    "roleGroup": "Head of Government",
+    "country": "Italy",
+    "continent": "Europe",
+    "bio": "Christian Democracy politician, Prime Minister from 1948 to 1953. A central figure of Italy’s post-war reconstruction."
+  },
+  "leader-it-giuseppe-pella": {
+    "role": "Prime Minister",
+    "roleGroup": "Head of Government",
+    "country": "Italy",
+    "continent": "Europe",
+    "bio": "Christian Democracy politician, Prime Minister from 1953 to 1954."
+  },
+  "leader-it-amintore-fanfani": {
+    "role": "Prime Minister",
+    "roleGroup": "Head of Government",
+    "country": "Italy",
+    "continent": "Europe",
+    "bio": "Christian Democracy politician, Prime Minister in 1954."
+  },
+  "leader-it-mario-scelba": {
+    "role": "Prime Minister",
+    "roleGroup": "Head of Government",
+    "country": "Italy",
+    "continent": "Europe",
+    "bio": "Christian Democracy politician, Prime Minister from 1954 to 1955."
+  },
+  "leader-it-antonio-segni": {
+    "role": "Prime Minister",
+    "roleGroup": "Head of Government",
+    "country": "Italy",
+    "continent": "Europe",
+    "bio": "Christian Democracy politician, Prime Minister from 1955 to 1957."
+  },
+  "leader-it-adone-zoli": {
+    "role": "Prime Minister",
+    "roleGroup": "Head of Government",
+    "country": "Italy",
+    "continent": "Europe",
+    "bio": "Christian Democracy politician, Prime Minister from 1957 to 1958."
+  },
+  "leader-it-amintore-fanfani-2": {
+    "role": "Prime Minister",
+    "roleGroup": "Head of Government",
+    "country": "Italy",
+    "continent": "Europe",
+    "bio": "Christian Democracy politician, Prime Minister from 1958 to 1959."
+  },
+  "leader-it-antonio-segni-2": {
+    "role": "Prime Minister",
+    "roleGroup": "Head of Government",
+    "country": "Italy",
+    "continent": "Europe",
+    "bio": "Christian Democracy politician, Prime Minister from 1959 to 1960."
+  },
+  "leader-it-fernando-tambroni": {
+    "role": "Prime Minister",
+    "roleGroup": "Head of Government",
+    "country": "Italy",
+    "continent": "Europe",
+    "bio": "Christian Democracy politician, Prime Minister in 1960."
+  },
+  "leader-it-amintore-fanfani-3": {
+    "role": "Prime Minister",
+    "roleGroup": "Head of Government",
+    "country": "Italy",
+    "continent": "Europe",
+    "bio": "Christian Democracy politician, Prime Minister from 1960 to 1963."
+  },
+  "leader-it-giovanni-leone": {
+    "role": "Prime Minister",
+    "roleGroup": "Head of Government",
+    "country": "Italy",
+    "continent": "Europe",
+    "bio": "Christian Democracy politician, Prime Minister in 1963."
+  },
+  "leader-it-aldo-moro": {
+    "role": "Prime Minister",
+    "roleGroup": "Head of Government",
+    "country": "Italy",
+    "continent": "Europe",
+    "bio": "Christian Democracy politician, Prime Minister from 1963 to 1968. A key figure of the centre-left and the “historic compromise” era."
+  },
+  "leader-it-giovanni-leone-2": {
+    "role": "Prime Minister",
+    "roleGroup": "Head of Government",
+    "country": "Italy",
+    "continent": "Europe",
+    "bio": "Christian Democracy politician, Prime Minister in 1968."
+  },
+  "leader-it-mariano-rumor": {
+    "role": "Prime Minister",
+    "roleGroup": "Head of Government",
+    "country": "Italy",
+    "continent": "Europe",
+    "bio": "Christian Democracy politician, Prime Minister from 1968 to 1970."
+  },
+  "leader-it-emilio-colombo": {
+    "role": "Prime Minister",
+    "roleGroup": "Head of Government",
+    "country": "Italy",
+    "continent": "Europe",
+    "bio": "Christian Democracy politician, Prime Minister from 1970 to 1972."
+  },
+  "leader-it-giulio-andreotti": {
+    "role": "Prime Minister",
+    "roleGroup": "Head of Government",
+    "country": "Italy",
+    "continent": "Europe",
+    "bio": "Christian Democracy politician, Prime Minister from 1972 to 1973."
+  },
+  "leader-it-mariano-rumor-2": {
+    "role": "Prime Minister",
+    "roleGroup": "Head of Government",
+    "country": "Italy",
+    "continent": "Europe",
+    "bio": "Christian Democracy politician, Prime Minister from 1973 to 1974."
+  },
+  "leader-it-aldo-moro-2": {
+    "role": "Prime Minister",
+    "roleGroup": "Head of Government",
+    "country": "Italy",
+    "continent": "Europe",
+    "bio": "Christian Democracy politician, Prime Minister from 1974 to 1976."
+  },
+  "leader-it-giulio-andreotti-2": {
+    "role": "Prime Minister",
+    "roleGroup": "Head of Government",
+    "country": "Italy",
+    "continent": "Europe",
+    "bio": "Christian Democracy politician, Prime Minister from 1976 to 1979."
+  },
+  "leader-it-francesco-cossiga": {
+    "role": "Prime Minister",
+    "roleGroup": "Head of Government",
+    "country": "Italy",
+    "continent": "Europe",
+    "bio": "Christian Democracy politician, Prime Minister from 1979 to 1980."
+  },
+  "leader-it-arnaldo-forlani": {
+    "role": "Prime Minister",
+    "roleGroup": "Head of Government",
+    "country": "Italy",
+    "continent": "Europe",
+    "bio": "Christian Democracy politician, Prime Minister from 1980 to 1981."
+  },
+  "leader-it-giovanni-spadolini": {
+    "role": "Prime Minister",
+    "roleGroup": "Head of Government",
+    "country": "Italy",
+    "continent": "Europe",
+    "bio": "the Italian Republican Party politician, Prime Minister from 1981 to 1982."
+  },
+  "leader-it-amintore-fanfani-4": {
+    "role": "Prime Minister",
+    "roleGroup": "Head of Government",
+    "country": "Italy",
+    "continent": "Europe",
+    "bio": "Christian Democracy politician, Prime Minister from 1982 to 1983."
+  },
+  "leader-it-bettino-craxi": {
+    "role": "Prime Minister",
+    "roleGroup": "Head of Government",
+    "country": "Italy",
+    "continent": "Europe",
+    "bio": "the Italian Socialist Party politician, Prime Minister from 1983 to 1987. Socialist leader, the Republic’s first non-Christian-Democrat head of government."
+  },
+  "leader-it-amintore-fanfani-5": {
+    "role": "Prime Minister",
+    "roleGroup": "Head of Government",
+    "country": "Italy",
+    "continent": "Europe",
+    "bio": "Christian Democracy politician, Prime Minister in 1987."
+  },
+  "leader-it-giovanni-goria": {
+    "role": "Prime Minister",
+    "roleGroup": "Head of Government",
+    "country": "Italy",
+    "continent": "Europe",
+    "bio": "Christian Democracy politician, Prime Minister from 1987 to 1988."
+  },
+  "leader-it-ciriaco-de-mita": {
+    "role": "Prime Minister",
+    "roleGroup": "Head of Government",
+    "country": "Italy",
+    "continent": "Europe",
+    "bio": "Christian Democracy politician, Prime Minister from 1988 to 1989."
+  },
+  "leader-it-giulio-andreotti-3": {
+    "role": "Prime Minister",
+    "roleGroup": "Head of Government",
+    "country": "Italy",
+    "continent": "Europe",
+    "bio": "Christian Democracy politician, Prime Minister from 1989 to 1992."
+  },
+  "leader-it-giuliano-amato": {
+    "role": "Prime Minister",
+    "roleGroup": "Head of Government",
+    "country": "Italy",
+    "continent": "Europe",
+    "bio": "the Italian Socialist Party politician, Prime Minister from 1992 to 1993."
+  },
+  "leader-it-carlo-azeglio-ciampi": {
+    "role": "Prime Minister",
+    "roleGroup": "Head of Government",
+    "country": "Italy",
+    "continent": "Europe",
+    "bio": "independent politician, Prime Minister from 1993 to 1994."
+  },
+  "leader-it-silvio-berlusconi": {
+    "role": "Prime Minister",
+    "roleGroup": "Head of Government",
+    "country": "Italy",
+    "continent": "Europe",
+    "bio": "Forza Italia politician, Prime Minister from 1994 to 1995. Businessman and founder of Forza Italia."
+  },
+  "leader-it-lamberto-dini": {
+    "role": "Prime Minister",
+    "roleGroup": "Head of Government",
+    "country": "Italy",
+    "continent": "Europe",
+    "bio": "independent politician, Prime Minister from 1995 to 1996."
+  },
+  "leader-it-romano-prodi": {
+    "role": "Prime Minister",
+    "roleGroup": "Head of Government",
+    "country": "Italy",
+    "continent": "Europe",
+    "bio": "The Olive Tree politician, Prime Minister from 1996 to 1998. Economist and leader of The Olive Tree."
+  },
+  "leader-it-massimo-d-alema": {
+    "role": "Prime Minister",
+    "roleGroup": "Head of Government",
+    "country": "Italy",
+    "continent": "Europe",
+    "bio": "Democrats of the Left politician, Prime Minister from 1998 to 2000."
+  },
+  "leader-it-giuliano-amato-2": {
+    "role": "Prime Minister",
+    "roleGroup": "Head of Government",
+    "country": "Italy",
+    "continent": "Europe",
+    "bio": "The Olive Tree politician, Prime Minister from 2000 to 2001."
+  },
+  "leader-it-silvio-berlusconi-2": {
+    "role": "Prime Minister",
+    "roleGroup": "Head of Government",
+    "country": "Italy",
+    "continent": "Europe",
+    "bio": "Forza Italia politician, Prime Minister from 2001 to 2006."
+  },
+  "leader-it-romano-prodi-2": {
+    "role": "Prime Minister",
+    "roleGroup": "Head of Government",
+    "country": "Italy",
+    "continent": "Europe",
+    "bio": "The Olive Tree politician, Prime Minister from 2006 to 2008."
+  },
+  "leader-it-silvio-berlusconi-3": {
+    "role": "Prime Minister",
+    "roleGroup": "Head of Government",
+    "country": "Italy",
+    "continent": "Europe",
+    "bio": "Forza Italia politician, Prime Minister from 2008 to 2011."
+  },
+  "leader-it-mario-monti": {
+    "role": "Prime Minister",
+    "roleGroup": "Head of Government",
+    "country": "Italy",
+    "continent": "Europe",
+    "bio": "independent politician, Prime Minister from 2011 to 2013. Economist, at the head of a technocratic government."
+  },
+  "leader-it-enrico-letta": {
+    "role": "Prime Minister",
+    "roleGroup": "Head of Government",
+    "country": "Italy",
+    "continent": "Europe",
+    "bio": "the Democratic Party politician, Prime Minister from 2013 to 2014."
+  },
+  "leader-it-matteo-renzi": {
+    "role": "Prime Minister",
+    "roleGroup": "Head of Government",
+    "country": "Italy",
+    "continent": "Europe",
+    "bio": "the Democratic Party politician, Prime Minister from 2014 to 2016."
+  },
+  "leader-it-paolo-gentiloni": {
+    "role": "Prime Minister",
+    "roleGroup": "Head of Government",
+    "country": "Italy",
+    "continent": "Europe",
+    "bio": "the Democratic Party politician, Prime Minister from 2016 to 2018."
+  },
+  "leader-it-giuseppe-conte": {
+    "role": "Prime Minister",
+    "roleGroup": "Head of Government",
+    "country": "Italy",
+    "continent": "Europe",
+    "bio": "the Five Star Movement politician, Prime Minister from 2018 to 2021."
+  },
+  "leader-it-mario-draghi": {
+    "role": "Prime Minister",
+    "roleGroup": "Head of Government",
+    "country": "Italy",
+    "continent": "Europe",
+    "bio": "independent politician, Prime Minister from 2021 to 2022. Economist and former president of the European Central Bank."
+  },
+  "leader-pt-mario-soares": {
+    "role": "Prime Minister",
+    "roleGroup": "Head of Government",
+    "country": "Portugal",
+    "continent": "Europe",
+    "bio": "the Socialist Party politician, Prime Minister from 1976 to 1978."
+  },
+  "leader-pt-alfredo-nobre-da-costa": {
+    "role": "Prime Minister",
+    "roleGroup": "Head of Government",
+    "country": "Portugal",
+    "continent": "Europe",
+    "bio": "independent politician, Prime Minister in 1978."
+  },
+  "leader-pt-carlos-da-mota-pinto": {
+    "role": "Prime Minister",
+    "roleGroup": "Head of Government",
+    "country": "Portugal",
+    "continent": "Europe",
+    "bio": "independent politician, Prime Minister from 1978 to 1979."
+  },
+  "leader-pt-maria-de-lourdes-pintasilgo": {
+    "role": "Prime Minister",
+    "roleGroup": "Head of Government",
+    "country": "Portugal",
+    "continent": "Europe",
+    "bio": "independent politician, Prime Minister from 1979 to 1980. Chemical engineer and the only woman to have led the Portuguese government."
+  },
+  "leader-pt-francisco-sa-carneiro": {
+    "role": "Prime Minister",
+    "roleGroup": "Head of Government",
+    "country": "Portugal",
+    "continent": "Europe",
+    "bio": "the Social Democratic Party politician, Prime Minister in 1980. Died in office in a plane crash."
+  },
+  "leader-pt-diogo-freitas-do-amaral": {
+    "role": "Prime Minister",
+    "roleGroup": "Head of Government",
+    "country": "Portugal",
+    "continent": "Europe",
+    "bio": "the CDS–People’s Party politician, Prime Minister from 1980 to 1981. Acting prime minister after Sá Carneiro’s death."
+  },
+  "leader-pt-francisco-pinto-balsemao": {
+    "role": "Prime Minister",
+    "roleGroup": "Head of Government",
+    "country": "Portugal",
+    "continent": "Europe",
+    "bio": "the Social Democratic Party politician, Prime Minister from 1981 to 1983."
+  },
+  "leader-pt-mario-soares-2": {
+    "role": "Prime Minister",
+    "roleGroup": "Head of Government",
+    "country": "Portugal",
+    "continent": "Europe",
+    "bio": "the Socialist Party politician, Prime Minister from 1983 to 1985."
+  },
+  "leader-pt-anibal-cavaco-silva": {
+    "role": "Prime Minister",
+    "roleGroup": "Head of Government",
+    "country": "Portugal",
+    "continent": "Europe",
+    "bio": "the Social Democratic Party politician, Prime Minister from 1985 to 1995."
+  },
+  "leader-pt-antonio-guterres": {
+    "role": "Prime Minister",
+    "roleGroup": "Head of Government",
+    "country": "Portugal",
+    "continent": "Europe",
+    "bio": "the Socialist Party politician, Prime Minister from 1995 to 2002."
+  },
+  "leader-pt-jose-manuel-durao-barroso": {
+    "role": "Prime Minister",
+    "roleGroup": "Head of Government",
+    "country": "Portugal",
+    "continent": "Europe",
+    "bio": "the Social Democratic Party politician, Prime Minister from 2002 to 2004."
+  },
+  "leader-pt-pedro-santana-lopes": {
+    "role": "Prime Minister",
+    "roleGroup": "Head of Government",
+    "country": "Portugal",
+    "continent": "Europe",
+    "bio": "the Social Democratic Party politician, Prime Minister from 2004 to 2005."
+  },
+  "leader-pt-jose-socrates": {
+    "role": "Prime Minister",
+    "roleGroup": "Head of Government",
+    "country": "Portugal",
+    "continent": "Europe",
+    "bio": "the Socialist Party politician, Prime Minister from 2005 to 2011."
+  },
+  "leader-pt-pedro-passos-coelho": {
+    "role": "Prime Minister",
+    "roleGroup": "Head of Government",
+    "country": "Portugal",
+    "continent": "Europe",
+    "bio": "the Social Democratic Party politician, Prime Minister from 2011 to 2015."
+  },
+  "leader-pt-antonio-costa": {
+    "role": "Prime Minister",
+    "roleGroup": "Head of Government",
+    "country": "Portugal",
+    "continent": "Europe",
+    "bio": "the Socialist Party politician, Prime Minister from 2015 to 2024."
+  },
+  "leader-es-juan-carlos-i": {
+    "role": "King of Spain",
+    "roleGroup": "Monarchy",
+    "country": "Spain",
+    "continent": "Europe",
+    "bio": "King of Spain from 1975 to 2014; drove the Transition and abdicated in favour of Felipe VI. The 1978 Constitution confirmed his reign."
   }
 }

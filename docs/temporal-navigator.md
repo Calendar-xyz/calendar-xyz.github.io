@@ -200,12 +200,13 @@ fallback behaviour): `toolbar.selectedDate`, `calendar.zoomOut`,
   navigator is correctly hidden.
 - No per-world code: the navigator reads the declared range.
 
-**Pilot shipped (13 Dec 2026):** Spain (since 1978), France (Fifth Republic, acting
-presidents included) and Germany (since 1949) ship one feature per mandate with a
-`source` link; every other country keeps its current leader with an open range from
-`inOfficeSince`, so its past shows nothing instead of a wrong leader. `calendar.min`
-is 1949-01-01 and the time UI is on; portraits for the historical figures are still
-missing (role icon fallback).
+**Shipped so far (13 Dec 2026):** Spain (presidents since 1978, plus the kings),
+France (Fifth Republic, acting presidents included), Germany (since 1949), Italy
+(presidents of the Council since 1948) and Portugal (prime ministers since 1976) ship
+one feature per mandate with a `source` link; every other country keeps its current
+leader with an open range from `inOfficeSince`, so its past shows nothing instead of a
+wrong leader. `calendar.min` is 1949-01-01 and the time UI is on; portraits for the
+historical figures are still missing (role icon fallback).
 
 ## What was built
 

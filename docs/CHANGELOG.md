@@ -10,13 +10,13 @@ Record of shipped changes. Open work lives in `ROADMAP.md`.
 - Opening the popover always starts at the days view of the selection (the old level used to persist and reopen on a stale page), and the chip formats dates in the active language instead of always English.
 - Engine logic lives in `src/engine/time/temporal-range.ts` with 18 tests; design and decisions in [temporal-navigator.md](temporal-navigator.md).
 
-## World Leaders becomes historical (pilot: Spain, France, Germany)
+## World Leaders becomes historical (Spain, France, Germany, Italy, Portugal)
 
-- **One feature per mandate.** Spain (presidents since the 1978 Constitution), France (presidents of the Fifth Republic, acting presidents included) and Germany (federal chancellors since the 1949 Basic Law) now carry `properties.temporal.range { from, to }` plus a `source` link to the list they were taken from. 24 mandates added; `inOfficeSince` stays as the start date. Ranges are inclusive, so `to` is the day before the successor's first day.
+- **One feature per mandate.** Spain (presidents since the 1978 Constitution, plus the kings), France (presidents of the Fifth Republic, acting presidents included), Germany (federal chancellors since the 1949 Basic Law), Italy (presidents of the Council since the 1948 Constitution) and Portugal (prime ministers since the 1976 Constitution) now carry `properties.temporal.range { from, to }` plus a `source` link to the list they were taken from. 90 mandates in 165 features; `inOfficeSince` stays as the start date. Ranges are inclusive, so `to` is the day before the successor's first day.
 - **Every other country gets an open range from its `inOfficeSince`.** The past now shows "no leader" there instead of today's leader; 1949–2030 is a real 81-year span for the navigator (decades → years → months → days).
 - **Germany's current chancellor updated** from Olaf Scholz (2021-12-08 – 2025-05-05) to Friedrich Merz (since 2025-05-06).
 - `calendar.min` is now 1949-01-01 and `systems.time` is on for this world. Portraits for the historical figures are still missing (the marker falls back to the role icon).
-- Verified: 20 Sep 1949 shows only Adenauer; 1960, de Gaulle and Adenauer; 1995-06-15, González, Chirac and Kohl; today, 81 leaders including Merz.
+- Verified: 20 Sep 1949 shows only Adenauer; 1960, de Gaulle and Adenauer; 1985-06-01, González, Mitterrand, Kohl, Craxi, Soares and Juan Carlos I; 1995-06-15, González, Chirac, Kohl, Dini and Cavaco Silva; today, 165 features including Merz.
 
 ## Home at the root, `welcome` manifest field removed
 
