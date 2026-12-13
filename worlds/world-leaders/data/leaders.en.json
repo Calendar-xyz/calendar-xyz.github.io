@@ -1244,5 +1244,138 @@
     "country": "Spain",
     "continent": "Europe",
     "bio": "King of Spain from 1975 to 2014; drove the Transition and abdicated in favour of Felipe VI. The 1978 Constitution confirmed his reign."
+  },
+  "leader-uk-burnham": {
+    "role": "Prime Minister",
+    "roleGroup": "Head of Government",
+    "country": "United Kingdom",
+    "continent": "Europe",
+    "bio": "Labour politician, Prime Minister of the United Kingdom since July 2026."
+  },
+  "leader-us-trump": {
+    "role": "President",
+    "roleGroup": "Presidency",
+    "country": "United States",
+    "continent": "Europe",
+    "bio": "Republican businessman and politician, President of the United States since January 2025."
+  },
+  "leader-ca-carney": {
+    "role": "Prime Minister",
+    "roleGroup": "Head of Government",
+    "country": "Canada",
+    "continent": "Europe",
+    "bio": "Liberal economist and politician, Prime Minister of Canada since March 2025."
+  },
+  "leader-jp-takaichi": {
+    "role": "Prime Minister",
+    "roleGroup": "Head of Government",
+    "country": "Japan",
+    "continent": "Europe",
+    "bio": "Liberal Democratic Party politician, Prime Minister of Japan since October 2025."
+  },
+  "leader-cl-kast": {
+    "role": "President",
+    "roleGroup": "Presidency",
+    "country": "Chile",
+    "continent": "Europe",
+    "bio": "Republican Party politician, President of Chile since March 2026."
+  },
+  "leader-kr-lee": {
+    "role": "President",
+    "roleGroup": "Presidency",
+    "country": "South Korea",
+    "continent": "Europe",
+    "bio": "Democratic Party politician, President of South Korea since June 2025."
+  },
+  "leader-ma-el-mansouri": {
+    "role": "Prime Minister",
+    "roleGroup": "Head of Government",
+    "country": "Morocco",
+    "continent": "Europe",
+    "bio": "PAM lawyer and politician, Head of Government of Morocco since September 2026."
+  },
+  "leader-il-eisenkot": {
+    "role": "Prime Minister",
+    "roleGroup": "Head of Government",
+    "country": "Israel",
+    "continent": "Europe",
+    "bio": "Retired general and politician, Prime Minister of Israel since December 2026."
+  },
+  "leader-co-de-la-espriella": {
+    "role": "President",
+    "roleGroup": "Presidency",
+    "country": "Colombia",
+    "continent": "Europe",
+    "bio": "Lawyer and politician, President of Colombia since August 2026."
+  },
+  "leader-no-king-haakon": {
+    "role": "Monarch",
+    "roleGroup": "Monarchy",
+    "country": "Norway",
+    "continent": "Europe",
+    "bio": "King of Norway since August 2026, after the death of Harald V."
+  },
+  "leader-ie-connolly": {
+    "role": "President",
+    "roleGroup": "Presidency",
+    "country": "Ireland",
+    "continent": "Europe",
+    "bio": "Independent politician, President of Ireland since November 2025."
+  },
+  "leader-hu-magyar": {
+    "role": "Prime Minister",
+    "roleGroup": "Head of Government",
+    "country": "Hungary",
+    "continent": "Europe",
+    "bio": "Tisza politician, Prime Minister of Hungary since May 2026."
+  },
+  "leader-pe-fujimori": {
+    "role": "President",
+    "roleGroup": "Presidency",
+    "country": "Peru",
+    "continent": "Europe",
+    "bio": "Fuerza Popular politician, President of Peru since July 2026."
+  },
+  "leader-ve-delcy": {
+    "role": "Acting President",
+    "roleGroup": "Presidency",
+    "country": "Venezuela",
+    "continent": "Europe",
+    "bio": "PSUV politician, acting President of Venezuela since January 2026."
+  },
+  "leader-bo-paz": {
+    "role": "President",
+    "roleGroup": "Presidency",
+    "country": "Bolivia",
+    "continent": "Europe",
+    "bio": "Internationalist and politician, President of Bolivia since November 2025."
+  },
+  "leader-py-alliana": {
+    "role": "President",
+    "roleGroup": "Presidency",
+    "country": "Paraguay",
+    "continent": "Europe",
+    "bio": "Colorado Party politician, President of Paraguay since November 2026."
+  },
+  "leader-bg-yotova": {
+    "role": "President",
+    "roleGroup": "Presidency",
+    "country": "Bulgaria",
+    "continent": "Europe",
+    "bio": "Politician and journalist, President of Bulgaria since January 2026."
+  },
+  "leader-rs-brnabic": {
+    "role": "Acting President",
+    "roleGroup": "Presidency",
+    "country": "Serbia",
+    "continent": "Europe",
+    "bio": "Acting President of Serbia from September to November 2026."
+  },
+  "leader-rs-cupic": {
+    "role": "Acting President",
+    "roleGroup": "Presidency",
+    "country": "Serbia",
+    "continent": "Europe",
+    "bio": "Acting President of Serbia since November 2026."
   }
 }

@@ -205,7 +205,7 @@ France (Fifth Republic, acting presidents included), Germany (since 1949), Italy
 (presidents of the Council since 1948) and Portugal (prime ministers since 1976) ship
 one feature per mandate with a `source` link; every other country keeps its current
 leader with an open range from `inOfficeSince`, so its past shows nothing instead of a
-wrong leader. `calendar.min` is 1949-01-01 and the time UI is on; portraits for the
+wrong leader. `calendar.min` is 1948-01-01 and the time UI is on; portraits for the
 historical figures are still missing (role icon fallback).
 
 ## What was built

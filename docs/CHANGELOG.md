@@ -2,6 +2,14 @@
 
 Record of shipped changes. Open work lives in `ROADMAP.md`.
 
+## Current leaders refreshed and locked down (13 Dec 2026)
+
+- **All 81 current entries checked** against `Anexo:Jefes de Estado y de Gobierno actuales` and each leader's own article: **18 were out of date**. Replaced with the new office-holder, keeping the old one as a closed mandate (Biden→Trump, Trudeau→Carney, Starmer→Burnham, Ishiba→Takaichi, Boric→Kast, Yoon→Lee Jae-myung, Akhannouch→El Mansouri, Netanyahu→Eisenkot, Petro→de la Espriella, Harald V→Haakon VIII, Higgins→Connolly, Orbán→Magyar, Boluarte→Fujimori, Maduro→Delcy Rodríguez, Arce→Rodrigo Paz, Peña→Alliana, Radev→Yotova; Serbia also needed Vučić→Brnabić (interim)→Čupić).
+- **Start dates come from each article**, not from today's date. Serbia keeps the one-day vacancy the source shows (Brnabić until 2026-11-17, Čupić from 2026-11-19).
+- **New entries have no portrait** (the old portraits belong to the previous leader): the marker falls back to the role icon until a portrait is added with credit.
+- **New invariant test** `src/engine/data/world-leaders.test.ts`: unique ids, `range.from` = `inOfficeSince`, every range inside `calendar.min`/`max`, no two mandates of one country and role overlapping, exactly one open mandate per country and role.
+- `calendar.min` is 1948-01-01 (Italy's Constitution), the earliest mandate in the data.
+
 ## Historical temporal navigator
 
 - **The date popover is now range-aware.** Levels come from the world's `calendar.min`/`calendar.max`: `days` alone up to ~2 months, `months → days` up to 2 years, `years → months → days` up to 30 years, and `decades → years → months → days` beyond that. Pages are one month, one year, ten years (aligned to the decade) or ten decades (aligned to the century), so 1995 is a handful of deliberate picks instead of page flips through 12-year blocks.
@@ -15,7 +23,7 @@ Record of shipped changes. Open work lives in `ROADMAP.md`.
 - **One feature per mandate.** Spain (presidents since the 1978 Constitution, plus the kings), France (presidents of the Fifth Republic, acting presidents included), Germany (federal chancellors since the 1949 Basic Law), Italy (presidents of the Council since the 1948 Constitution) and Portugal (prime ministers since the 1976 Constitution) now carry `properties.temporal.range { from, to }` plus a `source` link to the list they were taken from. 90 mandates in 165 features; `inOfficeSince` stays as the start date. Ranges are inclusive, so `to` is the day before the successor's first day.
 - **Every other country gets an open range from its `inOfficeSince`.** The past now shows "no leader" there instead of today's leader; 1949–2030 is a real 81-year span for the navigator (decades → years → months → days).
 - **Germany's current chancellor updated** from Olaf Scholz (2021-12-08 – 2025-05-05) to Friedrich Merz (since 2025-05-06).
-- `calendar.min` is now 1949-01-01 and `systems.time` is on for this world. Portraits for the historical figures are still missing (the marker falls back to the role icon).
+- `calendar.min` is now 1948-01-01 (the Italian Constitution; Germany starts in 1949) and `systems.time` is on for this world. Portraits for the historical figures are still missing (the marker falls back to the role icon).
 - Verified: 20 Sep 1949 shows only Adenauer; 1960, de Gaulle and Adenauer; 1985-06-01, González, Mitterrand, Kohl, Craxi, Soares and Juan Carlos I; 1995-06-15, González, Chirac, Kohl, Dini and Cavaco Silva; today, 165 features including Merz.
 
 ## Home at the root, `welcome` manifest field removed

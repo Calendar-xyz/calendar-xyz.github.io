@@ -113,7 +113,8 @@
         "wikiUrl": "https://es.wikipedia.org/wiki/Keir_Starmer",
         "temporal": {
           "range": {
-            "from": "2024-07-05"
+            "from": "2024-07-05",
+            "to": "2026-07-19"
           }
         }
       },
@@ -143,7 +144,8 @@
         "wikiUrl": "https://es.wikipedia.org/wiki/Joe_Biden",
         "temporal": {
           "range": {
-            "from": "2021-01-20"
+            "from": "2021-01-20",
+            "to": "2025-01-19"
           }
         }
       },
@@ -173,7 +175,8 @@
         "wikiUrl": "https://es.wikipedia.org/wiki/Justin_Trudeau",
         "temporal": {
           "range": {
-            "from": "2015-11-04"
+            "from": "2015-11-04",
+            "to": "2025-03-13"
           }
         }
       },
@@ -234,7 +237,8 @@
         "wikiUrl": "https://es.wikipedia.org/wiki/Shigeru_Ishiba",
         "temporal": {
           "range": {
-            "from": "2024-10-01"
+            "from": "2024-10-01",
+            "to": "2025-10-20"
           }
         }
       },
@@ -475,7 +479,8 @@
         "wikiUrl": "https://es.wikipedia.org/wiki/Gabriel_Boric",
         "temporal": {
           "range": {
-            "from": "2022-03-11"
+            "from": "2022-03-11",
+            "to": "2026-03-10"
           }
         }
       },
@@ -535,7 +540,8 @@
         "wikiUrl": "https://es.wikipedia.org/wiki/Yoon_Suk-yeol",
         "temporal": {
           "range": {
-            "from": "2022-05-10"
+            "from": "2022-05-10",
+            "to": "2025-06-03"
           }
         }
       },
@@ -685,7 +691,8 @@
         "wikiUrl": "https://es.wikipedia.org/wiki/Aziz_Akhannouch",
         "temporal": {
           "range": {
-            "from": "2021-10-07"
+            "from": "2021-10-07",
+            "to": "2026-09-28"
           }
         }
       },
@@ -715,7 +722,8 @@
         "wikiUrl": "https://es.wikipedia.org/wiki/Benjam%C3%ADn_Netanyahu",
         "temporal": {
           "range": {
-            "from": "2022-12-29"
+            "from": "2022-12-29",
+            "to": "2026-12-09"
           }
         }
       },
@@ -865,7 +873,8 @@
         "wikiUrl": "https://es.wikipedia.org/wiki/Gustavo_Petro",
         "temporal": {
           "range": {
-            "from": "2022-08-07"
+            "from": "2022-08-07",
+            "to": "2026-08-06"
           }
         }
       },
@@ -1076,7 +1085,8 @@
         "wikiUrl": "https://es.wikipedia.org/wiki/Harald_V_de_Noruega",
         "temporal": {
           "range": {
-            "from": "1991-01-17"
+            "from": "1991-01-17",
+            "to": "2026-08-27"
           }
         }
       },
@@ -1646,7 +1656,8 @@
         "wikiUrl": "https://es.wikipedia.org/wiki/Michael_D._Higgins",
         "temporal": {
           "range": {
-            "from": "2011-11-11"
+            "from": "2011-11-11",
+            "to": "2025-11-10"
           }
         }
       },
@@ -1766,7 +1777,8 @@
         "wikiUrl": "https://es.wikipedia.org/wiki/Viktor_Orb%C3%A1n",
         "temporal": {
           "range": {
-            "from": "2010-05-29"
+            "from": "2010-05-29",
+            "to": "2026-05-08"
           }
         }
       },
@@ -1796,7 +1808,8 @@
         "wikiUrl": "https://es.wikipedia.org/wiki/Aleksandar_Vu%C4%8Di%C4%87",
         "temporal": {
           "range": {
-            "from": "2017-05-31"
+            "from": "2017-05-31",
+            "to": "2026-09-26"
           }
         }
       },
@@ -1856,7 +1869,8 @@
         "wikiUrl": "https://es.wikipedia.org/wiki/Rumen_Radev",
         "temporal": {
           "range": {
-            "from": "2017-01-22"
+            "from": "2017-01-22",
+            "to": "2026-01-22"
           }
         }
       },
@@ -1976,7 +1990,8 @@
         "wikiUrl": "https://es.wikipedia.org/wiki/Dina_Boluarte",
         "temporal": {
           "range": {
-            "from": "2022-12-07"
+            "from": "2022-12-07",
+            "to": "2026-07-27"
           }
         }
       },
@@ -2006,7 +2021,8 @@
         "wikiUrl": "https://es.wikipedia.org/wiki/Nicol%C3%A1s_Maduro",
         "temporal": {
           "range": {
-            "from": "2013-04-19"
+            "from": "2013-04-19",
+            "to": "2026-01-04"
           }
         }
       },
@@ -2066,7 +2082,8 @@
         "wikiUrl": "https://es.wikipedia.org/wiki/Luis_Arce",
         "temporal": {
           "range": {
-            "from": "2020-11-08"
+            "from": "2020-11-08",
+            "to": "2025-11-07"
           }
         }
       },
@@ -2096,7 +2113,8 @@
         "wikiUrl": "https://es.wikipedia.org/wiki/Santiago_Pe%C3%B1a",
         "temporal": {
           "range": {
-            "from": "2023-08-15"
+            "from": "2023-08-15",
+            "to": "2026-11-05"
           }
         }
       },
@@ -5039,6 +5057,555 @@
         "coordinates": [
           -3.7038,
           40.4168
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "leader-uk-burnham",
+      "properties": {
+        "name": "Andy Burnham",
+        "leader": "Andy Burnham",
+        "country": "Reino Unido",
+        "role": "Primer Ministro",
+        "roleGroup": "Jefatura de Gobierno",
+        "continent": "Europa",
+        "flag": "🇬🇧",
+        "inOfficeSince": "2026-07-20",
+        "temporal": {
+          "range": {
+            "from": "2026-07-20"
+          }
+        },
+        "bio": "Político laborista, primer ministro del Reino Unido desde julio de 2026.",
+        "wikiUrl": "https://es.wikipedia.org/wiki/Andy_Burnham",
+        "party": "Partido Laborista"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.1276,
+          51.5074
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "leader-us-trump",
+      "properties": {
+        "name": "Donald Trump",
+        "leader": "Donald Trump",
+        "country": "Estados Unidos",
+        "role": "Presidente",
+        "roleGroup": "Presidencia",
+        "continent": "América",
+        "flag": "🇺🇸",
+        "inOfficeSince": "2025-01-20",
+        "temporal": {
+          "range": {
+            "from": "2025-01-20"
+          }
+        },
+        "bio": "Empresario y político republicano, presidente de los Estados Unidos desde enero de 2025.",
+        "wikiUrl": "https://es.wikipedia.org/wiki/Donald_Trump",
+        "party": "Partido Republicano"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -77.0369,
+          38.9072
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "leader-ca-carney",
+      "properties": {
+        "name": "Mark Carney",
+        "leader": "Mark Carney",
+        "country": "Canadá",
+        "role": "Primer Ministro",
+        "roleGroup": "Jefatura de Gobierno",
+        "continent": "América",
+        "flag": "🇨🇦",
+        "inOfficeSince": "2025-03-14",
+        "temporal": {
+          "range": {
+            "from": "2025-03-14"
+          }
+        },
+        "bio": "Economista y político liberal, primer ministro de Canadá desde marzo de 2025.",
+        "wikiUrl": "https://es.wikipedia.org/wiki/Mark_Carney",
+        "party": "Partido Liberal"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.6972,
+          45.4215
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "leader-jp-takaichi",
+      "properties": {
+        "name": "Sanae Takaichi",
+        "leader": "Sanae Takaichi",
+        "country": "Japón",
+        "role": "Primera Ministra",
+        "roleGroup": "Jefatura de Gobierno",
+        "continent": "Asia",
+        "flag": "🇯🇵",
+        "inOfficeSince": "2025-10-21",
+        "temporal": {
+          "range": {
+            "from": "2025-10-21"
+          }
+        },
+        "bio": "Política del Partido Liberal Democrático, primera ministra de Japón desde octubre de 2025.",
+        "wikiUrl": "https://es.wikipedia.org/wiki/Sanae_Takaichi",
+        "party": "Partido Liberal Democrático"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.6917,
+          35.6895
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "leader-cl-kast",
+      "properties": {
+        "name": "José Antonio Kast",
+        "leader": "José Antonio Kast",
+        "country": "Chile",
+        "role": "Presidente",
+        "roleGroup": "Presidencia",
+        "continent": "América",
+        "flag": "🇨🇱",
+        "inOfficeSince": "2026-03-11",
+        "temporal": {
+          "range": {
+            "from": "2026-03-11"
+          }
+        },
+        "bio": "Político del Partido Republicano, presidente de Chile desde marzo de 2026.",
+        "wikiUrl": "https://es.wikipedia.org/wiki/Jos%C3%A9_Antonio_Kast",
+        "party": "Partido Republicano"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -70.6693,
+          -33.4489
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "leader-kr-lee",
+      "properties": {
+        "name": "Lee Jae-myung",
+        "leader": "Lee Jae-myung",
+        "country": "Corea del Sur",
+        "role": "Presidente",
+        "roleGroup": "Presidencia",
+        "continent": "Asia",
+        "flag": "🇰🇷",
+        "inOfficeSince": "2025-06-04",
+        "temporal": {
+          "range": {
+            "from": "2025-06-04"
+          }
+        },
+        "bio": "Político del Partido Demócrata, presidente de Corea del Sur desde junio de 2025.",
+        "wikiUrl": "https://es.wikipedia.org/wiki/Lee_Jae-myung",
+        "party": "Partido Demócrata"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          126.978,
+          37.5665
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "leader-ma-el-mansouri",
+      "properties": {
+        "name": "Fatima Ezzahra El Mansouri",
+        "leader": "Fatima Ezzahra El Mansouri",
+        "country": "Marruecos",
+        "role": "Primera Ministra",
+        "roleGroup": "Jefatura de Gobierno",
+        "continent": "África",
+        "flag": "🇲🇦",
+        "inOfficeSince": "2026-09-29",
+        "temporal": {
+          "range": {
+            "from": "2026-09-29"
+          }
+        },
+        "bio": "Abogada y política del PAM, jefa del Gobierno de Marruecos desde septiembre de 2026.",
+        "wikiUrl": "https://es.wikipedia.org/wiki/Fatima_Ezzahra_El_Mansouri",
+        "party": "PAM"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.8498,
+          33.9716
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "leader-il-eisenkot",
+      "properties": {
+        "name": "Gadi Eisenkot",
+        "leader": "Gadi Eisenkot",
+        "country": "Israel",
+        "role": "Primer Ministro",
+        "roleGroup": "Jefatura de Gobierno",
+        "continent": "Asia",
+        "flag": "🇮🇱",
+        "inOfficeSince": "2026-12-10",
+        "temporal": {
+          "range": {
+            "from": "2026-12-10"
+          }
+        },
+        "bio": "Militar retirado y político, primer ministro de Israel desde diciembre de 2026.",
+        "wikiUrl": "https://es.wikipedia.org/wiki/Gadi_Eisenkot",
+        "party": "Independiente"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          35.2137,
+          31.7683
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "leader-co-de-la-espriella",
+      "properties": {
+        "name": "Abelardo de la Espriella",
+        "leader": "Abelardo de la Espriella",
+        "country": "Colombia",
+        "role": "Presidente",
+        "roleGroup": "Presidencia",
+        "continent": "América",
+        "flag": "🇨🇴",
+        "inOfficeSince": "2026-08-07",
+        "temporal": {
+          "range": {
+            "from": "2026-08-07"
+          }
+        },
+        "bio": "Abogado y político, presidente de Colombia desde agosto de 2026.",
+        "wikiUrl": "https://es.wikipedia.org/wiki/Abelardo_de_la_Espriella"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.0721,
+          4.711
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "leader-no-king-haakon",
+      "properties": {
+        "name": "Haakon VIII",
+        "leader": "Haakon VIII",
+        "country": "Noruega",
+        "role": "Monarca",
+        "roleGroup": "Monarquía",
+        "continent": "Europa",
+        "flag": "🇳🇴",
+        "inOfficeSince": "2026-08-28",
+        "temporal": {
+          "range": {
+            "from": "2026-08-28"
+          }
+        },
+        "bio": "Rey de Noruega desde agosto de 2026, tras la muerte de Harald V.",
+        "wikiUrl": "https://es.wikipedia.org/wiki/Haakon_VIII_de_Noruega",
+        "party": "Monarquía"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.7522,
+          59.9139
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "leader-ie-connolly",
+      "properties": {
+        "name": "Catherine Connolly",
+        "leader": "Catherine Connolly",
+        "country": "Irlanda",
+        "role": "Presidenta",
+        "roleGroup": "Presidencia",
+        "continent": "Europa",
+        "flag": "🇮🇪",
+        "inOfficeSince": "2025-11-11",
+        "temporal": {
+          "range": {
+            "from": "2025-11-11"
+          }
+        },
+        "bio": "Política independiente, presidenta de Irlanda desde noviembre de 2025.",
+        "wikiUrl": "https://es.wikipedia.org/wiki/Catherine_Connolly",
+        "party": "Independiente"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.2603,
+          53.3498
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "leader-hu-magyar",
+      "properties": {
+        "name": "Péter Magyar",
+        "leader": "Péter Magyar",
+        "country": "Hungría",
+        "role": "Primer Ministro",
+        "roleGroup": "Jefatura de Gobierno",
+        "continent": "Europa",
+        "flag": "🇭🇺",
+        "inOfficeSince": "2026-05-09",
+        "temporal": {
+          "range": {
+            "from": "2026-05-09"
+          }
+        },
+        "bio": "Político de Tisza, primer ministro de Hungría desde mayo de 2026.",
+        "wikiUrl": "https://es.wikipedia.org/wiki/P%C3%A9ter_Magyar",
+        "party": "Tisza"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.0402,
+          47.4979
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "leader-pe-fujimori",
+      "properties": {
+        "name": "Keiko Fujimori",
+        "leader": "Keiko Fujimori",
+        "country": "Perú",
+        "role": "Presidenta",
+        "roleGroup": "Presidencia",
+        "continent": "América",
+        "flag": "🇵🇪",
+        "inOfficeSince": "2026-07-28",
+        "temporal": {
+          "range": {
+            "from": "2026-07-28"
+          }
+        },
+        "bio": "Política de Fuerza Popular, presidenta del Perú desde julio de 2026.",
+        "wikiUrl": "https://es.wikipedia.org/wiki/Keiko_Fujimori",
+        "party": "Fuerza Popular"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -77.0428,
+          -12.0464
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "leader-ve-delcy",
+      "properties": {
+        "name": "Delcy Rodríguez",
+        "leader": "Delcy Rodríguez",
+        "country": "Venezuela",
+        "role": "Presidenta encargada",
+        "roleGroup": "Presidencia",
+        "continent": "América",
+        "flag": "🇻🇪",
+        "inOfficeSince": "2026-01-05",
+        "temporal": {
+          "range": {
+            "from": "2026-01-05"
+          }
+        },
+        "bio": "Política del PSUV, presidenta encargada de Venezuela desde enero de 2026.",
+        "wikiUrl": "https://es.wikipedia.org/wiki/Delcy_Rodr%C3%ADguez",
+        "party": "PSUV"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -66.9036,
+          10.4806
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "leader-bo-paz",
+      "properties": {
+        "name": "Rodrigo Paz",
+        "leader": "Rodrigo Paz",
+        "country": "Bolivia",
+        "role": "Presidente",
+        "roleGroup": "Presidencia",
+        "continent": "América",
+        "flag": "🇧🇴",
+        "inOfficeSince": "2025-11-08",
+        "temporal": {
+          "range": {
+            "from": "2025-11-08"
+          }
+        },
+        "bio": "Internacionalista y político, presidente de Bolivia desde noviembre de 2025.",
+        "wikiUrl": "https://es.wikipedia.org/wiki/Rodrigo_Paz"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -68.1193,
+          -16.4897
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "leader-py-alliana",
+      "properties": {
+        "name": "Pedro Alliana",
+        "leader": "Pedro Alliana",
+        "country": "Paraguay",
+        "role": "Presidente",
+        "roleGroup": "Presidencia",
+        "continent": "América",
+        "flag": "🇵🇾",
+        "inOfficeSince": "2026-11-06",
+        "temporal": {
+          "range": {
+            "from": "2026-11-06"
+          }
+        },
+        "bio": "Político del Partido Colorado, presidente de Paraguay desde noviembre de 2026.",
+        "wikiUrl": "https://es.wikipedia.org/wiki/Pedro_Alliana",
+        "party": "Partido Colorado"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -57.5759,
+          -25.2637
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "leader-bg-yotova",
+      "properties": {
+        "name": "Iliana Yotova",
+        "leader": "Iliana Yotova",
+        "country": "Bulgaria",
+        "role": "Presidenta",
+        "roleGroup": "Presidencia",
+        "continent": "Europa",
+        "flag": "🇧🇬",
+        "inOfficeSince": "2026-01-23",
+        "temporal": {
+          "range": {
+            "from": "2026-01-23"
+          }
+        },
+        "bio": "Política y periodista, presidenta de Bulgaria desde enero de 2026.",
+        "wikiUrl": "https://es.wikipedia.org/wiki/Iliana_Yotova"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          23.3219,
+          42.6977
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "leader-rs-brnabic",
+      "properties": {
+        "name": "Ana Brnabić",
+        "leader": "Ana Brnabić",
+        "country": "Serbia",
+        "role": "Presidenta interina",
+        "roleGroup": "Presidencia",
+        "continent": "Europa",
+        "flag": "🇷🇸",
+        "inOfficeSince": "2026-09-27",
+        "temporal": {
+          "range": {
+            "from": "2026-09-27",
+            "to": "2026-11-17"
+          }
+        },
+        "bio": "Presidenta interina de Serbia entre septiembre y noviembre de 2026.",
+        "wikiUrl": "https://es.wikipedia.org/wiki/Ana_Brnabi%C4%87",
+        "party": "Partido Progresista Serbio"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.4489,
+          44.7866
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "leader-rs-cupic",
+      "properties": {
+        "name": "Aleksandar Čupić",
+        "leader": "Aleksandar Čupić",
+        "country": "Serbia",
+        "role": "Presidente interino",
+        "roleGroup": "Presidencia",
+        "continent": "Europa",
+        "flag": "🇷🇸",
+        "inOfficeSince": "2026-11-19",
+        "temporal": {
+          "range": {
+            "from": "2026-11-19"
+          }
+        },
+        "bio": "Presidente interino de Serbia desde noviembre de 2026.",
+        "wikiUrl": "https://es.wikipedia.org/wiki/Aleksandar_%C4%8Cupi%C4%87",
+        "party": "Independiente"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.4489,
+          44.7866
         ]
       }
     }
