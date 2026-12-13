@@ -23,6 +23,7 @@ import {
   type PageBounds,
   type RangeLevel,
 } from '../../engine/time/temporal-range';
+import { coverageByYear } from '../../engine/time/coverage';
 import { renderCalendarGrid } from './CalendarGrid';
 import { t } from '../strings';
 import { escapeHtml } from '../escape-html';
@@ -134,6 +135,7 @@ export function mountCalendarBar(
         <button type="button" class="calendar-bar__back" data-action="back" aria-label="${escapeHtml(t('calendar.backToSelection', strings))}" title="${escapeHtml(t('calendar.backToSelection', strings))}">↩</button>
       </div>
       <div class="calendar-bar__grid" data-role="grid"></div>
+      <div class="calendar-bar__coverage" data-role="coverage" hidden></div>
       <form class="calendar-bar__footer" data-role="jump-form" novalidate>
         <input type="text" class="calendar-bar__jump" data-role="jump-input" inputmode="numeric" autocomplete="off" spellcheck="false" aria-label="${escapeHtml(t('calendar.jump.label', strings))}" placeholder="${escapeHtml(t('calendar.jump.placeholder', strings))}">
         <button type="submit" class="calendar-bar__action">${escapeHtml(t('calendar.jump.go', strings))}</button>
@@ -150,8 +152,18 @@ export function mountCalendarBar(
   const contextEl = container.querySelector<HTMLElement>('[data-role="context"]')!;
   const contextText = container.querySelector<HTMLElement>('[data-role="context-text"]')!;
   const statusEl = container.querySelector<HTMLElement>('[data-role="status"]')!;
+  const coverageEl = container.querySelector<HTMLElement>('[data-role="coverage"]')!;
   const jumpForm = container.querySelector<HTMLFormElement>('[data-role="jump-form"]')!;
   const jumpInput = container.querySelector<HTMLInputElement>('[data-role="jump-input"]')!;
+
+  // Where the world has data at all: one bar per Gregorian year, shaded by how
+  // many features are active at some point in it. Computed once — layers are
+  // loaded before the toolbar mounts and do not change.
+  const coverage = coverageByYear(
+    layers.flatMap((layer) => layer.features),
+    minIso,
+    maxIso,
+  );
 
   // UI-only state, kept in this closure like PanelRight's open sections.
   let level: RangeLevel = 'days';
@@ -200,6 +212,30 @@ export function mountCalendarBar(
   function clearStatus(): void {
     statusEl.hidden = true;
     statusEl.textContent = '';
+  }
+
+  function renderCoverage(): void {
+    const max = coverage.reduce((best, bucket) => Math.max(best, bucket.count), 0);
+    // A strip of one or two bars says nothing; only show it for real spans.
+    if (coverage.length < 3 || max === 0) return;
+    const peak = coverage.reduce((best, bucket) => (bucket.count > best.count ? bucket : best));
+    coverageEl.hidden = false;
+    coverageEl.setAttribute('role', 'img');
+    coverageEl.setAttribute(
+      'aria-label',
+      t('calendar.coverage', strings, {
+        from: String(coverage[0].year),
+        to: String(coverage[coverage.length - 1].year),
+        year: String(peak.year),
+        count: String(peak.count),
+      }),
+    );
+    coverageEl.innerHTML = coverage
+      .map(
+        (bucket) =>
+          `<span aria-hidden="true" title="${bucket.year}: ${bucket.count}" style="opacity:${(0.12 + (0.88 * bucket.count) / max).toFixed(2)}"></span>`,
+      )
+      .join('');
   }
 
   function renderDays(page: PageBounds, system: CalendarSystem): void {
@@ -657,6 +693,7 @@ export function mountCalendarBar(
   const initial = store.get().selectedDate;
   anchorIso = initial;
   focusKey = initial;
+  renderCoverage();
   render();
 
   store.subscribe(() => {

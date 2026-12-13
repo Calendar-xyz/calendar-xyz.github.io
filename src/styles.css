@@ -2102,6 +2102,24 @@ select:disabled {
   gap: 0.3rem;
   margin-top: 0.5rem;
 }
+/* One bar per Gregorian year of the world's range, shaded by how many features
+   have data in it: an empty map on an old date is "no data", not "nobody". */
+.calendar-bar__coverage {
+  display: flex;
+  align-items: stretch;
+  gap: 1px;
+  height: 12px;
+  margin-top: 0.45rem;
+}
+.calendar-bar__coverage[hidden] {
+  display: none;
+}
+.calendar-bar__coverage span {
+  flex: 1 1 0;
+  min-width: 1px;
+  border-radius: 1px;
+  background: var(--color-accent);
+}
 .calendar-bar__jump {
   flex: 1;
   min-width: 0;

@@ -2,6 +2,10 @@
 
 Record of shipped changes. Open work lives in `ROADMAP.md`.
 
+## Data coverage strip
+
+- **The calendar popover shows where the data is.** A thin strip under the day grid, one bar per Gregorian year of the world's range, shaded by how many features have data at some point in that year (`src/engine/time/coverage.ts`, tested). A labelled graphic for screen readers — “Data coverage 1948–2030; busiest year: 2026 (94)” — and hidden for worlds shorter than three years. An empty map on an old date now reads as “no data for this world yet” instead of “nobody governed”.
+
 ## Markers, language and focus
 
 - **Markers that share a coordinate no longer stack.** Two active features on the same point (a country's king and its head of government, both mapped to the capital) are drawn with a small deterministic offset (~10 km) so both stay visible and clickable; `src/engine/space/marker-collision.ts` with tests. Layers that use `style.dedupeMarkers` are unaffected.
