@@ -1,0 +1,549 @@
+// Generates the world-leaders dataset for every country of the current
+// leaders roster, filling in the offices the hand-curated data does not have.
+//
+// Sources: es.wikipedia roster (who holds each office and its role), the
+// Wikipedia pageprops API (QIDs, following redirects), Wikidata (office start,
+// capital coordinates, ISO, continent, English labels) and, only for people
+// whose Wikidata statements have no start date, their article intro.
+//
+// Curated history is never replaced: if a country already has an open mandate
+// for the same office group, the roster row is skipped.
+//
+// Usage:
+//   node scripts/fetch-world-leaders.mjs --dry
+//   node scripts/fetch-world-leaders.mjs --write
+//   node scripts/fetch-world-leaders.mjs --html <saved-page.html>   (offline roster)
+import { readFile, writeFile } from 'node:fs/promises';
+import { resolve, dirname } from 'node:path';
+import { fileURLToPath } from 'node:url';
+
+const UA = 'universal-map-app-leaders-fetch/1.0 (https://github.com/; one-time data authoring)';
+const ROOT = process.env.LEADERS_ROOT
+  ? resolve(process.env.LEADERS_ROOT)
+  : resolve(dirname(fileURLToPath(import.meta.url)), '..');
+const GEOJSON = resolve(ROOT, 'worlds/world-leaders/data/leaders.geojson');
+const EN = resolve(ROOT, 'worlds/world-leaders/data/leaders.en.json');
+const ROSTER_PAGE = 'Anexo:Jefes de Estado y de Gobierno actuales';
+const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
+
+const args = process.argv.slice(2);
+const write = args.includes('--write');
+const htmlPath = args.includes('--html') ? args[args.indexOf('--html') + 1] : null;
+
+const strip = (s) =>
+  s
+    .replace(/<style[\s\S]*?<\/style>/g, ' ')
+    .replace(/<[^>]+>/g, ' ')
+    .replace(/&nbsp;/g, ' ')
+    .replace(/&amp;/g, '&')
+    .replace(/&quot;/g, '"')
+    .replace(/&#39;/g, "'")
+    .replace(/&lt;/g, '<')
+    .replace(/&gt;/g, '>')
+    .replace(/\s+/g, ' ')
+    .trim();
+const norm = (s) =>
+  s
+    .normalize('NFD')
+    .replace(/[\u0300-\u036f]/g, '')
+    .toLowerCase()
+    .replace(/[^a-z0-9]+/g, ' ')
+    .trim();
+const ROLE_RE =
+  /^(presidente|presidenta|primer|primera|canciller|rey|reina|monarca|jefe|jefa|copríncipe|coprincesa|sultán|sultana|emir|líder|taoiseach|gran|príncipe|princesa|ministro|ministra|consejo|presidencia|alto representante|jeque|jequesa|emperador|emperatriz|copresidente|copresidenta|papa|gobernador|gobernadora|capitanes|capitán|premier|o le ao|príncipe|princesa|gran duque|duque|archiduque)/i;
+
+const COUNTRY_ALIASES = new Map([['eau', 'emiratos arabes unidos']]);
+// Parallel or alternative governments on the page, not states.
+const EXCLUDED_COUNTRIES = new Set([
+  'consejo politico supremo',
+  'gobierno de unidad nacional de birmania',
+  'gobierno de estabilidad nacional',
+  'gobierno de paz y unidad',
+  'consejo de coordinacion',
+  'soberana orden militar de malta',
+]);
+const START_OVERRIDES = new Map([['chad|allamaye halina', '2024-05-23']]);
+
+async function fetchJson(url) {
+  for (let attempt = 0; attempt < 6; attempt++) {
+    const response = await fetch(url, { headers: { 'User-Agent': UA } });
+    if (response.status === 429) {
+      await sleep(2000 * (attempt + 1));
+      continue;
+    }
+    if (!response.ok) throw new Error(`${response.status} ${url}`);
+    return response.json();
+  }
+  throw new Error(`429 persisted: ${url}`);
+}
+
+async function sparql(query) {
+  for (let attempt = 0; attempt < 6; attempt++) {
+    const response = await fetch('https://query.wikidata.org/sparql', {
+      method: 'POST',
+      headers: {
+        'User-Agent': UA,
+        'Content-Type': 'application/x-www-form-urlencoded',
+        Accept: 'application/sparql-results+json',
+      },
+      body: new globalThis.URLSearchParams({ query, format: 'json' }).toString(),
+    });
+    if (response.status === 429 || response.status >= 500) {
+      await sleep(4000 * (attempt + 1));
+      continue;
+    }
+    if (!response.ok) throw new Error(`SPARQL ${response.status}: ${(await response.text()).slice(0, 200)}`);
+    return (await response.json()).results.bindings;
+  }
+  throw new Error('SPARQL rate limit persisted');
+}
+
+function links(html) {
+  return [...html.matchAll(/<a[^>]+href="([^"]+)"[^>]*>([\s\S]*?)<\/a>/g)]
+    .map((m) => {
+      let href = m[1].replace(/^https?:\/\/[^/]+/, '');
+      let redlink = false;
+      if (href.startsWith('/w/index.php')) {
+        const title = /[?&]title=([^&]+)/.exec(href);
+        href = title ? `/wiki/${title[1]}` : '';
+        redlink = true;
+      }
+      const article = decodeURIComponent(href.replace(/^\/wiki\//, '').replace(/ /g, '_'));
+      return { article, redlink, html: m[0], text: strip(m[2]) };
+    })
+    .filter((l) => l.article && !/^(Archivo|File|Categoría|Category):/.test(l.article));
+}
+
+function office(cellHtml) {
+  if (!cellHtml) return null;
+  const all = links(cellHtml);
+  if (!all.length) return null;
+  const index = all.findIndex(
+    (l) => !l.article.startsWith('Anexo:') && !ROLE_RE.test(l.text) && !ROLE_RE.test(l.article.replace(/_/g, ' ')),
+  );
+  if (index === -1) return null;
+  const person = all[index];
+  const role = strip(cellHtml.slice(0, cellHtml.indexOf(person.html)))
+    .replace(/\([^)]*$/, '')
+    .trim();
+  return { role, person: person.text, article: person.article, redlink: person.redlink };
+}
+
+const isMonarchy = (role) =>
+  /^(rey|reina|emperador|emperatriz|monarca|sultán|sultana|emir|príncipe|princesa|copríncipe|coprincesa|gran duque)/i.test(
+    role,
+  );
+
+const ROLE_EN = [
+  [/presidente del (gobierno|consejo)/i, 'Prime Minister'],
+  [/^presidente/i, 'President'],
+  [/^presidenta/i, 'President'],
+  [/^primer ministro|^primera ministra/i, 'Prime Minister'],
+  [/^canciller/i, 'Chancellor'],
+  [/^rey|^reina|^monarca/i, 'Monarch'],
+  [/^copríncipe|^coprincesa/i, 'Co-Prince'],
+  [/^sultán|^sultana/i, 'Sultan'],
+  [/^emir/i, 'Emir'],
+  [/^líder supremo/i, 'Supreme Leader'],
+  [/^taoiseach/i, 'Taoiseach'],
+  [/^jefe de estado/i, 'Head of State'],
+  [/^jefe de gobierno/i, 'Head of Government'],
+  [/^alto representante/i, 'High Representative'],
+];
+const roleEn = (role) => (ROLE_EN.find(([re]) => re.test(role)) ?? [null, role])[1];
+
+const MONTHS_ES = [
+  'enero',
+  'febrero',
+  'marzo',
+  'abril',
+  'mayo',
+  'junio',
+  'julio',
+  'agosto',
+  'septiembre',
+  'octubre',
+  'noviembre',
+  'diciembre',
+];
+const MONTH_NUMBER_ES = Object.fromEntries(MONTHS_ES.map((name, index) => [name, index + 1]));
+const MONTHS_EN = [
+  'January',
+  'February',
+  'March',
+  'April',
+  'May',
+  'June',
+  'July',
+  'August',
+  'September',
+  'October',
+  'November',
+  'December',
+];
+const CONTINENTS = [
+  [/europa/i, 'Europa', 'Europe'],
+  [/am[ée]rica/i, 'América', 'Americas'],
+  [/asia/i, 'Asia', 'Asia'],
+  [/[áa]frica/i, 'África', 'Africa'],
+  [/ocean[íi]a/i, 'Oceanía', 'Oceania'],
+];
+const isoFlag = (iso) =>
+  iso && iso.length === 2
+    ? String.fromCodePoint(...[...iso.toUpperCase()].map((c) => 0x1f1e6 + c.charCodeAt(0) - 65))
+    : '';
+
+function parseStart(text, months) {
+  const dates = [];
+  const source = text ?? '';
+  // The latest "desde ..." in the intro is the safest guess: earlier ones often
+  // describe previous jobs ("líder de la oposición desde 2001, primer ministro
+  // desde 2025").
+  for (const m of source.matchAll(/desde (?:el )?(\d{1,2}) de ([a-záéíóú]+) de (\d{4})/gi)) {
+    if (months[norm(m[2])])
+      dates.push(`${m[3]}-${String(months[norm(m[2])]).padStart(2, '0')}-${m[1].padStart(2, '0')}`);
+  }
+  for (const m of source.matchAll(/desde (?:el )?([a-záéíóú]+) de (\d{4})/gi)) {
+    if (months[norm(m[1])]) dates.push(`${m[2]}-${String(months[norm(m[1])]).padStart(2, '0')}-01`);
+  }
+  for (const m of source.matchAll(/desde (?:el )?(\d{4})/gi)) dates.push(`${m[1]}-01-01`);
+  return dates.sort().at(-1) ?? null;
+}
+
+async function resolveQids(titles) {
+  const unique = [...new Set(titles.filter(Boolean).map((t) => t.replace(/_/g, ' ')))];
+  const map = new Map();
+  for (let i = 0; i < unique.length; i += 50) {
+    const batch = unique.slice(i, i + 50);
+    const url =
+      'https://es.wikipedia.org/w/api.php?action=query&format=json&formatversion=2&redirects=1' +
+      '&prop=pageprops&ppprop=wikibase_item' +
+      `&titles=${batch.map(encodeURIComponent).join('|')}`;
+    const data = await fetchJson(url);
+    const redirects = new Map((data.query.redirects ?? []).map((r) => [norm(r.from), r.to]));
+    const qidByTitle = new Map((data.query.pages ?? []).map((p) => [norm(p.title), p.pageprops?.wikibase_item]));
+    for (const title of batch) {
+      let current = title;
+      for (let hop = 0; hop < 3; hop++) {
+        const next = redirects.get(norm(current));
+        if (!next) break;
+        current = next;
+      }
+      const qid = qidByTitle.get(norm(current));
+      if (qid) map.set(norm(title), qid);
+    }
+    await sleep(400);
+  }
+  return map;
+}
+
+async function positionsFor(qids) {
+  const positions = new Map();
+  const HEAD_RE =
+    /presidente|presidenta|primer ministro|primera ministra|canciller|rey|reina|monarca|sult[aá]n|emir|jefe de estado|jefe de gobierno|taoiseach|copr[ií]ncipe|l[ií]der supremo|pr[ií]ncipe|princesa|gran duque|duque|papa|prime minister|president|monarch|king|queen|chancellor|prince|sultan|emir|head of state|head of government|supreme leader/i;
+  for (let i = 0; i < qids.length; i += 30) {
+    const values = qids
+      .slice(i, i + 30)
+      .map((qid) => `wd:${qid}`)
+      .join(' ');
+    const rows = await sparql(`SELECT ?p ?pos ?posLabel ?start ?c ?cLabel WHERE {
+      VALUES ?p { ${values} }
+      ?p p:P39 ?st . ?st ps:P39 ?pos .
+      FILTER NOT EXISTS { ?st pq:P582 ?end }
+      OPTIONAL { ?st pq:P580 ?start }
+      OPTIONAL { ?pos wdt:P1001 ?c }
+      SERVICE wikibase:label { bd:serviceParam wikibase:language "es,en". }
+    }`);
+    for (const row of rows) {
+      const label = row.posLabel?.value ?? '';
+      if (!HEAD_RE.test(label)) continue;
+      const person = row.p.value.split('/').pop();
+      if (!positions.has(person)) positions.set(person, []);
+      positions.get(person).push({
+        label,
+        start: row.start?.value?.slice(0, 10) ?? null,
+        country: row.c?.value.split('/').pop() ?? null,
+      });
+    }
+    await sleep(700);
+  }
+  return positions;
+}
+
+async function countryInfo(qids) {
+  const info = new Map();
+  for (let i = 0; i < qids.length; i += 40) {
+    const values = qids
+      .slice(i, i + 40)
+      .map((qid) => `wd:${qid}`)
+      .join(' ');
+    const rows = await sparql(`SELECT ?c ?coord ?iso ?contEs ?contEn ?en WHERE {
+      VALUES ?c { ${values} }
+      OPTIONAL { ?c wdt:P36 ?cap . ?cap wdt:P625 ?capCoord }
+      OPTIONAL { ?c wdt:P625 ?countryCoord }
+      OPTIONAL { ?c wdt:P297 ?iso }
+      OPTIONAL { ?c wdt:P30 ?cont . ?cont rdfs:label ?contEs FILTER(lang(?contEs)="es") }
+      OPTIONAL { ?c wdt:P30 ?cont . ?cont rdfs:label ?contEn FILTER(lang(?contEn)="en") }
+      OPTIONAL { ?c rdfs:label ?en FILTER(lang(?en)="en") }
+      BIND(COALESCE(?capCoord, ?countryCoord) AS ?coord)
+    }`);
+    for (const row of rows) {
+      const qid = row.c.value.split('/').pop();
+      if (!info.has(qid))
+        info.set(qid, { coord: null, iso: null, continent: null, continentEn: null, countryEn: null });
+      const entry = info.get(qid);
+      if (!entry.coord && row.coord) {
+        const match = /Point\(([-\d.]+) ([-\d.]+)\)/i.exec(row.coord.value);
+        if (match) entry.coord = [Number(match[1]), Number(match[2])];
+      }
+      if (!entry.iso && row.iso) entry.iso = row.iso.value;
+      if (!entry.continent && row.contEs) {
+        const match = CONTINENTS.find(([re]) => re.test(row.contEs.value));
+        if (match) {
+          entry.continent = match[1];
+          entry.continentEn = match[2];
+        }
+      }
+      if (!entry.countryEn && row.en) entry.countryEn = row.en.value;
+    }
+    await sleep(800);
+  }
+  return info;
+}
+
+async function countryStatements(qids) {
+  const map = new Map();
+  for (let i = 0; i < qids.length; i += 40) {
+    const values = qids
+      .slice(i, i + 40)
+      .map((qid) => `wd:${qid}`)
+      .join(' ');
+    const rows = await sparql(`SELECT ?c ?prop ?p ?start WHERE {
+      VALUES ?c { ${values} }
+      { ?c p:P35 ?st . ?st ps:P35 ?p . BIND(wd:P35 AS ?prop) }
+      UNION
+      { ?c p:P6 ?st . ?st ps:P6 ?p . BIND(wd:P6 AS ?prop) }
+      FILTER NOT EXISTS { ?st pq:P582 ?end }
+      OPTIONAL { ?st pq:P580 ?start }
+    }`);
+    for (const row of rows) {
+      const country = row.c.value.split('/').pop();
+      if (!map.has(country)) map.set(country, []);
+      map.get(country).push({
+        prop: row.prop.value.split('/').pop(),
+        person: row.p.value.split('/').pop(),
+        start: row.start?.value?.slice(0, 10) ?? null,
+      });
+    }
+    await sleep(800);
+  }
+  return map;
+}
+
+async function main() {
+  const html = htmlPath
+    ? await readFile(htmlPath, 'utf8')
+    : (
+        await fetchJson(
+          `https://es.wikipedia.org/w/api.php?action=parse&format=json&formatversion=2&prop=text&page=${encodeURIComponent(ROSTER_PAGE)}`,
+        )
+      ).parse.text;
+
+  const rows = [];
+  const trRe = /<tr[^>]*>([\s\S]*?)<\/tr>/g;
+  let m;
+  while ((m = trRe.exec(html))) {
+    const cells = [];
+    const tdRe = /<t[dh][^>]*>([\s\S]*?)<\/t[dh]>/g;
+    let c;
+    while ((c = tdRe.exec(m[1]))) cells.push(c[1]);
+    if (cells.length < 3) continue;
+    const countryLinks = links(cells[0]);
+    if (!countryLinks.length) continue;
+    const state = office(cells[2]);
+    const gov = cells[3] ? office(cells[3]) : null;
+    if (!state && !gov) continue;
+    rows.push({ country: countryLinks[0].text, countryArticle: countryLinks[0].article, state, gov });
+  }
+
+  const countryQids = await resolveQids(rows.map((r) => r.countryArticle));
+  const personQids = await resolveQids(rows.flatMap((r) => [r.state?.article, r.gov?.article]));
+  const personQidFor = (article) => (article ? personQids.get(norm(article.replace(/_/g, ' '))) : undefined);
+
+  const uniquePersonQids = [
+    ...new Set(rows.flatMap((r) => [personQidFor(r.state?.article), personQidFor(r.gov?.article)]).filter(Boolean)),
+  ];
+  const positions = await positionsFor(uniquePersonQids);
+
+  const cQids = [
+    ...new Set(rows.map((r) => countryQids.get(norm(r.countryArticle.replace(/_/g, ' ')))).filter(Boolean)),
+  ];
+  const info = await countryInfo(cQids);
+  const statements = await countryStatements(cQids);
+
+  const geo = JSON.parse(await readFile(GEOJSON, 'utf8'));
+  const en = JSON.parse(await readFile(EN, 'utf8'));
+
+  const openGroups = new Set();
+  const existingCountryLabel = new Map();
+  const coordsByCountry = new Map();
+  const continentByCountry = new Map();
+  const enCountryByCountry = new Map();
+  for (const feature of geo.features) {
+    const key = norm(feature.properties.country);
+    existingCountryLabel.set(key, feature.properties.country);
+    if (feature.properties.temporal?.range && !feature.properties.temporal.range.to)
+      openGroups.add(`${key}|${feature.properties.roleGroup}`);
+    if (!coordsByCountry.has(key) && feature.geometry?.type === 'Point')
+      coordsByCountry.set(key, feature.geometry.coordinates);
+    if (!continentByCountry.has(key) && feature.properties.continent)
+      continentByCountry.set(key, feature.properties.continent);
+    if (!enCountryByCountry.has(key) && en[feature.id]?.country) enCountryByCountry.set(key, en[feature.id].country);
+  }
+
+  const added = [];
+  const pending = [];
+  const skipped = [];
+  for (const row of rows) {
+    const rawKey = norm(row.country);
+    const countryKey = COUNTRY_ALIASES.get(rawKey) ?? rawKey;
+    if (EXCLUDED_COUNTRIES.has(countryKey)) continue;
+    const countryQid = countryQids.get(norm(row.countryArticle.replace(/_/g, ' ')));
+    const country = existingCountryLabel.get(countryKey) ?? row.country;
+    const existingCoords = coordsByCountry.get(countryKey);
+    const cInfo = countryQid ? info.get(countryQid) : null;
+
+    for (const [officeRow, group, prop] of [
+      [row.state, isMonarchy(row.state?.role ?? '') ? 'Monarquía' : 'Presidencia', 'P35'],
+      [row.gov, 'Jefatura de Gobierno', 'P6'],
+    ]) {
+      if (!officeRow) continue;
+      if (openGroups.has(`${countryKey}|${group}`)) {
+        skipped.push(`${country} / ${group}`);
+        continue;
+      }
+      const personQid = personQidFor(officeRow.article);
+      const candidates = personQid ? (positions.get(personQid) ?? []) : [];
+      const forCountry = candidates.filter((p) => p.country === countryQid);
+      const withStart = (forCountry.length ? forCountry : candidates).filter((p) => p.start);
+      const best = withStart.sort((a, b) => (a.start < b.start ? 1 : -1))[0];
+      let start = best?.start ?? null;
+      if (!start) start = START_OVERRIDES.get(`${countryKey}|${norm(officeRow.person)}`) ?? null;
+      if (!start && countryQid) {
+        const countryRows = statements.get(countryQid) ?? [];
+        start = countryRows.find((s) => s.prop === prop && s.person === personQid && s.start)?.start ?? null;
+      }
+      const coords = existingCoords ?? cInfo?.coord;
+      const base = {
+        row,
+        officeRow,
+        group,
+        country,
+        countryKey,
+        countryQid,
+        personQid,
+        cInfo,
+        coords,
+        start,
+        prop,
+      };
+      if (!coords) {
+        pending.push({ ...base, reason: 'no coordinates' });
+        continue;
+      }
+      if (!start) {
+        pending.push({ ...base, reason: 'no start' });
+        continue;
+      }
+      addRow(base);
+    }
+  }
+
+  function addRow(base) {
+    const { officeRow, group, country, countryKey, cInfo, coords, start } = base;
+    const duplicate = geo.features.some(
+      (feature) =>
+        norm(feature.properties.country) === countryKey && norm(feature.properties.leader) === norm(officeRow.person),
+    );
+    if (duplicate) return;
+    const continent = continentByCountry.get(countryKey) ?? cInfo?.continent ?? 'Europa';
+    const continentEn = CONTINENTS.find(([, es]) => es === continent)?.[2] ?? 'Europe';
+    const countryEn = enCountryByCountry.get(countryKey) ?? cInfo?.countryEn ?? country;
+    const role = officeRow.role.charAt(0).toUpperCase() + officeRow.role.slice(1);
+    const monthEs = MONTHS_ES[Number(start.slice(5, 7)) - 1];
+    const year = start.slice(0, 4);
+    const monthEn = MONTHS_EN[Number(start.slice(5, 7)) - 1];
+    const iso = cInfo?.iso ?? countryKey.replace(/\s+/g, '').slice(0, 2);
+    const id = `leader-${iso.toLowerCase()}-${norm(officeRow.person).replace(/\s+/g, '-')}`;
+    geo.features.push({
+      type: 'Feature',
+      id,
+      properties: {
+        name: officeRow.person,
+        leader: officeRow.person,
+        country,
+        role,
+        roleGroup: group,
+        continent,
+        flag: isoFlag(cInfo?.iso),
+        inOfficeSince: start,
+        temporal: { range: { from: start } },
+        bio: `Es ${role.charAt(0).toLowerCase()}${role.slice(1)} de ${country} desde ${monthEs} de ${year}.`,
+        wikiUrl: `https://es.wikipedia.org/wiki/${encodeURI(officeRow.article.replace(/ /g, '_'))}`,
+        source: `https://es.wikipedia.org/wiki/${encodeURI(ROSTER_PAGE.replace(/ /g, '_'))}`,
+      },
+      geometry: { type: 'Point', coordinates: coords },
+    });
+    en[id] = {
+      role: roleEn(role),
+      roleGroup: group === 'Monarquía' ? 'Monarchy' : group === 'Presidencia' ? 'Presidency' : 'Head of Government',
+      country: countryEn,
+      continent: continentEn,
+      bio: `${roleEn(role)} of ${countryEn} since ${monthEn} ${year}.`,
+    };
+    openGroups.add(`${countryKey}|${group}`);
+    added.push(`${country} / ${group} / ${officeRow.person} (${start})`);
+  }
+
+  // Last resort for people with no dated statement: the article intro.
+  const needDate = pending.filter((item) => item.reason === 'no start' && !item.officeRow.redlink);
+  const titles = [...new Set(needDate.map((item) => item.officeRow.article.replace(/_/g, ' ')))];
+  const extracts = new Map();
+  for (let i = 0; i < titles.length; i += 20) {
+    const batch = titles.slice(i, i + 20);
+    const data = await fetchJson(
+      `https://es.wikipedia.org/w/api.php?action=query&format=json&formatversion=2&redirects=1&prop=extracts&exintro=1&explaintext=1&titles=${batch.map(encodeURIComponent).join('|')}`,
+    );
+    for (const page of data.query.pages ?? []) if (page.extract) extracts.set(norm(page.title), page.extract);
+    await sleep(900);
+  }
+
+  const unresolved = [];
+  for (const item of pending) {
+    if (item.reason === 'no coordinates') {
+      unresolved.push(`${item.country} / ${item.officeRow.person}: no coordinates`);
+      continue;
+    }
+    const text = extracts.get(norm(item.officeRow.article.replace(/_/g, ' '))) ?? '';
+    const start = parseStart(text, MONTH_NUMBER_ES);
+    if (start) addRow({ ...item, start });
+    else unresolved.push(`${item.country} / ${item.officeRow.person} (${item.officeRow.article}): no start`);
+  }
+
+  console.log(
+    `rows ${rows.length} | added ${added.length} | skipped ${skipped.length} | unresolved ${unresolved.length}`,
+  );
+  for (const line of added.slice(0, 10)) console.log('  +', line);
+  for (const line of unresolved) console.log('  ?', line);
+
+  if (write) {
+    await writeFile(GEOJSON, `${JSON.stringify(geo, null, 2)}\n`);
+    await writeFile(EN, `${JSON.stringify(en, null, 2)}\n`);
+    console.log(`Wrote ${GEOJSON} (${geo.features.length} features, ${Object.keys(en).length} English entries)`);
+  }
+}
+
+main().catch((error) => {
+  console.error(error);
+  process.exitCode = 1;
+});

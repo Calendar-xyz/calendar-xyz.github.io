@@ -2,6 +2,13 @@
 
 Record of shipped changes. Open work lives in `ROADMAP.md`.
 
+## World Leaders covers every country
+
+- **Generated from the API, not hand-written.** `scripts/fetch-world-leaders.mjs` (also `pnpm fetch:leaders`) reads the current-leaders roster through the Wikipedia API, resolves every country and person to a Wikidata QID (pageprops, following redirects) and takes the office start date, capital coordinates, ISO code, continent and English labels from Wikidata. People whose Wikidata statement has no date fall back to their article intro. One row per office: head of state and head of government when they are different people.
+- **267 new mandates** (443 features; 340 open offices across ~205 states, including associated and partially recognised states). Parallel or alternative governments on the page (Libya, Sudan, Belarus opposition, Myanmar NUG, Sovereign Order of Malta…) are excluded by name. Hand-curated history for Spain, France, Germany, Italy and Portugal is untouched: a country that already has an open mandate for an office is skipped, never replaced.
+- **Coverage guard:** the world-leaders test now also requires at least 190 countries with an open mandate, on top of unique ids, no overlaps, one open per country and role, and ranges inside the calendar.
+- Known gaps: 7 dates are year-precision (stored as January 1), the generated rows have no portrait (role icon), and `party` is not filled for them.
+
 ## Data coverage strip
 
 - **The calendar popover shows where the data is.** A thin strip under the day grid, one bar per Gregorian year of the world's range, shaded by how many features have data at some point in that year (`src/engine/time/coverage.ts`, tested). A labelled graphic for screen readers — “Data coverage 1948–2030; busiest year: 2026 (94)” — and hidden for worlds shorter than three years. An empty map on an old date now reads as “no data for this world yet” instead of “nobody governed”.

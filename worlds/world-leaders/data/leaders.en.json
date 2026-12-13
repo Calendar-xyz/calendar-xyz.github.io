@@ -1377,5 +1377,1818 @@
     "country": "Serbia",
     "continent": "Europe",
     "bio": "Acting President of Serbia since November 2026."
+  },
+  "leader-af-haibatula-ajundzada": {
+    "role": "Supreme Leader",
+    "roleGroup": "Presidency",
+    "country": "Afghanistan",
+    "continent": "Asia",
+    "bio": "Supreme Leader of Afghanistan since August 2021."
+  },
+  "leader-af-mohammad-hasan-akhund": {
+    "role": "Prime Minister",
+    "roleGroup": "Head of Government",
+    "country": "Afghanistan",
+    "continent": "Asia",
+    "bio": "Prime Minister of Afghanistan since July 2023."
+  },
+  "leader-al-bajram-begaj": {
+    "role": "President",
+    "roleGroup": "Presidency",
+    "country": "Albania",
+    "continent": "Europe",
+    "bio": "President of Albania since July 2022."
+  },
+  "leader-al-edi-rama": {
+    "role": "Prime Minister",
+    "roleGroup": "Head of Government",
+    "country": "Albania",
+    "continent": "Europe",
+    "bio": "Prime Minister of Albania since September 2013."
+  },
+  "leader-de-frank-walter-steinmeier": {
+    "role": "President",
+    "roleGroup": "Presidency",
+    "country": "Germany",
+    "continent": "Europe",
+    "bio": "President of Germany since March 2017."
+  },
+  "leader-ad-josep-lluis-serrano-pentinat": {
+    "role": "Co-Prince",
+    "roleGroup": "Monarchy",
+    "country": "Andorra",
+    "continent": "Europe",
+    "bio": "Co-Prince of Andorra since May 2025."
+  },
+  "leader-ad-xavier-espot-zamora": {
+    "role": "Prime Minister",
+    "roleGroup": "Head of Government",
+    "country": "Andorra",
+    "continent": "Europe",
+    "bio": "Prime Minister of Andorra since May 2019."
+  },
+  "leader-ao-joao-lourenco": {
+    "role": "President",
+    "roleGroup": "Presidency",
+    "country": "Angola",
+    "continent": "Africa",
+    "bio": "President of Angola since September 2017."
+  },
+  "leader-ag-carlos-iii": {
+    "role": "Monarch",
+    "roleGroup": "Monarchy",
+    "country": "Antigua and Barbuda",
+    "continent": "Americas",
+    "bio": "Monarch of Antigua and Barbuda since September 2022."
+  },
+  "leader-ag-gaston-browne": {
+    "role": "Prime Minister",
+    "roleGroup": "Head of Government",
+    "country": "Antigua and Barbuda",
+    "continent": "Americas",
+    "bio": "Prime Minister of Antigua and Barbuda since June 2014."
+  },
+  "leader-sa-salman-bin-abdulaziz": {
+    "role": "Monarch",
+    "roleGroup": "Monarchy",
+    "country": "Saudi Arabia",
+    "continent": "Asia",
+    "bio": "Monarch of Saudi Arabia since January 2015."
+  },
+  "leader-sa-mohamed-bin-salman": {
+    "role": "Prime Minister",
+    "roleGroup": "Head of Government",
+    "country": "Saudi Arabia",
+    "continent": "Asia",
+    "bio": "Prime Minister of Saudi Arabia since September 2022."
+  },
+  "leader-dz-sifi-ghrieb": {
+    "role": "Prime Minister",
+    "roleGroup": "Head of Government",
+    "country": "Algeria",
+    "continent": "Africa",
+    "bio": "Prime Minister of Algeria since August 2025."
+  },
+  "leader-am-vahagn-jachaturian": {
+    "role": "President",
+    "roleGroup": "Presidency",
+    "country": "Armenia",
+    "continent": "Asia",
+    "bio": "President of Armenia since March 2022."
+  },
+  "leader-am-nikol-pashinian": {
+    "role": "Prime Minister",
+    "roleGroup": "Head of Government",
+    "country": "Armenia",
+    "continent": "Asia",
+    "bio": "Prime Minister of Armenia since June 2021."
+  },
+  "leader-au-carlos-iii": {
+    "role": "Monarch",
+    "roleGroup": "Monarchy",
+    "country": "Australia",
+    "continent": "Oceania",
+    "bio": "Monarch of Australia since September 2022."
+  },
+  "leader-at-christian-stocker": {
+    "role": "Chancellor",
+    "roleGroup": "Head of Government",
+    "country": "Austria",
+    "continent": "Europe",
+    "bio": "Chancellor of Austria since March 2025."
+  },
+  "leader-az-ilham-aliyev": {
+    "role": "President",
+    "roleGroup": "Presidency",
+    "country": "Azerbaijan",
+    "continent": "Asia",
+    "bio": "President of Azerbaijan since October 2003."
+  },
+  "leader-az-ali-asadov": {
+    "role": "Prime Minister",
+    "roleGroup": "Head of Government",
+    "country": "Azerbaijan",
+    "continent": "Asia",
+    "bio": "Prime Minister of Azerbaijan since October 2019."
+  },
+  "leader-bs-carlos-iii": {
+    "role": "Monarch",
+    "roleGroup": "Monarchy",
+    "country": "The Bahamas",
+    "continent": "Americas",
+    "bio": "Monarch of The Bahamas since September 2022."
+  },
+  "leader-bs-philip-davis": {
+    "role": "Prime Minister",
+    "roleGroup": "Head of Government",
+    "country": "The Bahamas",
+    "continent": "Americas",
+    "bio": "Prime Minister of The Bahamas since September 2021."
+  },
+  "leader-bh-hamad-bin-isa-al-jalifa": {
+    "role": "Monarch",
+    "roleGroup": "Monarchy",
+    "country": "Bahrain",
+    "continent": "Asia",
+    "bio": "Monarch of Bahrain since March 1999."
+  },
+  "leader-bh-salman-bin-hamad-al-jalifa": {
+    "role": "Prime Minister",
+    "roleGroup": "Head of Government",
+    "country": "Bahrain",
+    "continent": "Asia",
+    "bio": "Prime Minister of Bahrain since November 2020."
+  },
+  "leader-bd-mirza-fakhrul-islam-alamgir": {
+    "role": "President",
+    "roleGroup": "Presidency",
+    "country": "Bangladesh",
+    "continent": "Asia",
+    "bio": "President of Bangladesh since August 2026."
+  },
+  "leader-bd-tarique-rahman": {
+    "role": "Prime Minister",
+    "roleGroup": "Head of Government",
+    "country": "Bangladesh",
+    "continent": "Asia",
+    "bio": "Prime Minister of Bangladesh since February 2026."
+  },
+  "leader-bb-jeffrey-bostic": {
+    "role": "President",
+    "roleGroup": "Presidency",
+    "country": "Barbados",
+    "continent": "Americas",
+    "bio": "President of Barbados since November 2025."
+  },
+  "leader-bb-mia-mottley": {
+    "role": "Prime Minister",
+    "roleGroup": "Head of Government",
+    "country": "Barbados",
+    "continent": "Americas",
+    "bio": "Prime Minister of Barbados since May 2018."
+  },
+  "leader-be-bart-de-wever": {
+    "role": "Prime Minister",
+    "roleGroup": "Head of Government",
+    "country": "Belgium",
+    "continent": "Europe",
+    "bio": "Prime Minister of Belgium since February 2025."
+  },
+  "leader-bz-carlos-iii": {
+    "role": "Monarch",
+    "roleGroup": "Monarchy",
+    "country": "Belize",
+    "continent": "Americas",
+    "bio": "Monarch of Belize since September 2022."
+  },
+  "leader-bz-johnny-briceno": {
+    "role": "Prime Minister",
+    "roleGroup": "Head of Government",
+    "country": "Belize",
+    "continent": "Americas",
+    "bio": "Prime Minister of Belize since November 2020."
+  },
+  "leader-bj-romuald-wadagni": {
+    "role": "President",
+    "roleGroup": "Presidency",
+    "country": "Benin",
+    "continent": "Africa",
+    "bio": "President of Benin since May 2026."
+  },
+  "leader-by-aleksandr-turchin": {
+    "role": "Prime Minister",
+    "roleGroup": "Head of Government",
+    "country": "Belarus",
+    "continent": "Europe",
+    "bio": "Prime Minister of Belarus since March 2025."
+  },
+  "leader-mm-min-aung-hlaing": {
+    "role": "President",
+    "roleGroup": "Presidency",
+    "country": "Myanmar",
+    "continent": "Asia",
+    "bio": "President of Myanmar since July 2024."
+  },
+  "leader-bw-duma-boko": {
+    "role": "President",
+    "roleGroup": "Presidency",
+    "country": "Botswana",
+    "continent": "Africa",
+    "bio": "President of Botswana since November 2024."
+  },
+  "leader-bn-hassanal-bolkiah": {
+    "role": "Sultan",
+    "roleGroup": "Monarchy",
+    "country": "Brunei",
+    "continent": "Asia",
+    "bio": "Sultan of Brunei since January 1984."
+  },
+  "leader-bf-ibrahim-traore": {
+    "role": "President",
+    "roleGroup": "Presidency",
+    "country": "Burkina Faso",
+    "continent": "Africa",
+    "bio": "President of Burkina Faso since September 2022."
+  },
+  "leader-bf-jean-emmanuel-ouedraogo": {
+    "role": "Prime Minister",
+    "roleGroup": "Head of Government",
+    "country": "Burkina Faso",
+    "continent": "Africa",
+    "bio": "Prime Minister of Burkina Faso since December 2024."
+  },
+  "leader-bi-evariste-ndayishimiye": {
+    "role": "President",
+    "roleGroup": "Presidency",
+    "country": "Burundi",
+    "continent": "Africa",
+    "bio": "President of Burundi since June 2020."
+  },
+  "leader-bi-nestor-ntahontuye": {
+    "role": "Prime Minister",
+    "roleGroup": "Head of Government",
+    "country": "Burundi",
+    "continent": "Africa",
+    "bio": "Prime Minister of Burundi since August 2025."
+  },
+  "leader-bt-jigme-khesar-namgyel-wangchuck": {
+    "role": "Monarch",
+    "roleGroup": "Monarchy",
+    "country": "Bhutan",
+    "continent": "Asia",
+    "bio": "Monarch of Bhutan since November 2008."
+  },
+  "leader-bt-tshering-tobgay": {
+    "role": "Prime Minister",
+    "roleGroup": "Head of Government",
+    "country": "Bhutan",
+    "continent": "Asia",
+    "bio": "Prime Minister of Bhutan since January 2024."
+  },
+  "leader-cv-jose-maria-neves": {
+    "role": "President",
+    "roleGroup": "Presidency",
+    "country": "Cape Verde",
+    "continent": "Africa",
+    "bio": "President of Cape Verde since November 2021."
+  },
+  "leader-cv-francisco-carvalho": {
+    "role": "Prime Minister",
+    "roleGroup": "Head of Government",
+    "country": "Cape Verde",
+    "continent": "Africa",
+    "bio": "Prime Minister of Cape Verde since June 2026."
+  },
+  "leader-kh-norodom-sihamoni": {
+    "role": "Monarch",
+    "roleGroup": "Monarchy",
+    "country": "Cambodia",
+    "continent": "Asia",
+    "bio": "Monarch of Cambodia since October 2004."
+  },
+  "leader-kh-hun-manet": {
+    "role": "Prime Minister",
+    "roleGroup": "Head of Government",
+    "country": "Cambodia",
+    "continent": "Asia",
+    "bio": "Prime Minister of Cambodia since August 2023."
+  },
+  "leader-cm-paul-biya": {
+    "role": "President",
+    "roleGroup": "Presidency",
+    "country": "Cameroon",
+    "continent": "Africa",
+    "bio": "President of Cameroon since November 1982."
+  },
+  "leader-cm-joseph-dion-ngute": {
+    "role": "Prime Minister",
+    "roleGroup": "Head of Government",
+    "country": "Cameroon",
+    "continent": "Africa",
+    "bio": "Prime Minister of Cameroon since January 2019."
+  },
+  "leader-ca-carlos-iii": {
+    "role": "Monarch",
+    "roleGroup": "Monarchy",
+    "country": "Canada",
+    "continent": "Americas",
+    "bio": "Monarch of Canada since September 2022."
+  },
+  "leader-qa-mohammed-bin-abdulrahman-al-thani": {
+    "role": "Prime Minister",
+    "roleGroup": "Head of Government",
+    "country": "Qatar",
+    "continent": "Asia",
+    "bio": "Prime Minister of Qatar since March 2023."
+  },
+  "leader-td-mahamat-deby": {
+    "role": "President",
+    "roleGroup": "Presidency",
+    "country": "Chad",
+    "continent": "Africa",
+    "bio": "President of Chad since April 2021."
+  },
+  "leader-td-allamaye-halina": {
+    "role": "Prime Minister",
+    "roleGroup": "Head of Government",
+    "country": "Chad",
+    "continent": "Africa",
+    "bio": "Prime Minister of Chad since May 2024."
+  },
+  "leader-cn-li-qiang": {
+    "role": "Prime Minister",
+    "roleGroup": "Head of Government",
+    "country": "China",
+    "continent": "Asia",
+    "bio": "Prime Minister of China since March 2023."
+  },
+  "leader-cy-nikos-christodoulidis": {
+    "role": "President",
+    "roleGroup": "Presidency",
+    "country": "Cyprus",
+    "continent": "Europe",
+    "bio": "President of Cyprus since February 2023."
+  },
+  "leader-km-azali-assoumani": {
+    "role": "President",
+    "roleGroup": "Presidency",
+    "country": "Comoros",
+    "continent": "Africa",
+    "bio": "President of Comoros since May 2019."
+  },
+  "leader-kp-pak-thae-song": {
+    "role": "Prime Minister",
+    "roleGroup": "Head of Government",
+    "country": "North Korea",
+    "continent": "Asia",
+    "bio": "Prime Minister of North Korea since December 2024."
+  },
+  "leader-kr-han-seong-sook": {
+    "role": "Prime Minister",
+    "roleGroup": "Head of Government",
+    "country": "South Korea",
+    "continent": "Asia",
+    "bio": "Prime Minister of South Korea since July 2026."
+  },
+  "leader-ci-alassane-ouattara": {
+    "role": "President",
+    "roleGroup": "Presidency",
+    "country": "Ivory Coast",
+    "continent": "Africa",
+    "bio": "President of Ivory Coast since December 2010."
+  },
+  "leader-ci-robert-beugre-mambe": {
+    "role": "Prime Minister",
+    "roleGroup": "Head of Government",
+    "country": "Ivory Coast",
+    "continent": "Africa",
+    "bio": "Prime Minister of Ivory Coast since October 2023."
+  },
+  "leader-cr-laura-fernandez-delgado": {
+    "role": "President",
+    "roleGroup": "Presidency",
+    "country": "Costa Rica",
+    "continent": "Americas",
+    "bio": "President of Costa Rica since May 2026."
+  },
+  "leader-hr-andrej-plenkovic": {
+    "role": "Prime Minister",
+    "roleGroup": "Head of Government",
+    "country": "Croatia",
+    "continent": "Europe",
+    "bio": "Prime Minister of Croatia since October 2016."
+  },
+  "leader-cu-manuel-marrero": {
+    "role": "Prime Minister",
+    "roleGroup": "Head of Government",
+    "country": "Cuba",
+    "continent": "Americas",
+    "bio": "Prime Minister of Cuba since December 2019."
+  },
+  "leader-dk-mette-frederiksen": {
+    "role": "Prime Minister",
+    "roleGroup": "Head of Government",
+    "country": "Denmark",
+    "continent": "Europe",
+    "bio": "Prime Minister of Denmark since June 2019."
+  },
+  "leader-dm-sylvanie-burton": {
+    "role": "President",
+    "roleGroup": "Presidency",
+    "country": "Dominica",
+    "continent": "Americas",
+    "bio": "President of Dominica since October 2023."
+  },
+  "leader-dm-roosevelt-skerrit": {
+    "role": "Prime Minister",
+    "roleGroup": "Head of Government",
+    "country": "Dominica",
+    "continent": "Americas",
+    "bio": "Prime Minister of Dominica since January 2004."
+  },
+  "leader-eg-mostafa-madbuli": {
+    "role": "Prime Minister",
+    "roleGroup": "Head of Government",
+    "country": "Egypt",
+    "continent": "Africa",
+    "bio": "Prime Minister of Egypt since June 2018."
+  },
+  "leader-ae-mohamed-bin-rashid-al-maktum": {
+    "role": "Prime Minister",
+    "roleGroup": "Head of Government",
+    "country": "United Arab Emirates",
+    "continent": "Asia",
+    "bio": "Prime Minister of United Arab Emirates since February 2006."
+  },
+  "leader-er-isaias-afwerki": {
+    "role": "President",
+    "roleGroup": "Presidency",
+    "country": "Eritrea",
+    "continent": "Africa",
+    "bio": "President of Eritrea since May 1993."
+  },
+  "leader-sk-peter-pellegrini": {
+    "role": "President",
+    "roleGroup": "Presidency",
+    "country": "Slovakia",
+    "continent": "Europe",
+    "bio": "President of Slovakia since June 2024."
+  },
+  "leader-sk-robert-fico": {
+    "role": "Prime Minister",
+    "roleGroup": "Head of Government",
+    "country": "Slovakia",
+    "continent": "Europe",
+    "bio": "Prime Minister of Slovakia since October 2023."
+  },
+  "leader-si-natasa-pirc-musar": {
+    "role": "President",
+    "roleGroup": "Presidency",
+    "country": "Slovenia",
+    "continent": "Europe",
+    "bio": "President of Slovenia since December 2022."
+  },
+  "leader-si-janez-jansa": {
+    "role": "Prime Minister",
+    "roleGroup": "Head of Government",
+    "country": "Slovenia",
+    "continent": "Europe",
+    "bio": "Prime Minister of Slovenia since May 2026."
+  },
+  "leader-ee-ulle-madise": {
+    "role": "President",
+    "roleGroup": "Presidency",
+    "country": "Estonia",
+    "continent": "Europe",
+    "bio": "President of Estonia since October 2026."
+  },
+  "leader-ee-kristen-michal": {
+    "role": "Prime Minister",
+    "roleGroup": "Head of Government",
+    "country": "Estonia",
+    "continent": "Europe",
+    "bio": "Prime Minister of Estonia since July 2024."
+  },
+  "leader-et-taye-atske-selassie": {
+    "role": "President",
+    "roleGroup": "Presidency",
+    "country": "Ethiopia",
+    "continent": "Africa",
+    "bio": "President of Ethiopia since October 2024."
+  },
+  "leader-fi-petteri-orpo": {
+    "role": "Prime Minister",
+    "roleGroup": "Head of Government",
+    "country": "Finland",
+    "continent": "Europe",
+    "bio": "Prime Minister of Finland since June 2023."
+  },
+  "leader-fj-naiqama-lalabalavu": {
+    "role": "President",
+    "roleGroup": "Presidency",
+    "country": "Fiji",
+    "continent": "Oceania",
+    "bio": "President of Fiji since November 2024."
+  },
+  "leader-fr-sebastien-lecornu": {
+    "role": "Prime Minister",
+    "roleGroup": "Head of Government",
+    "country": "France",
+    "continent": "Europe",
+    "bio": "Prime Minister of France since September 2025."
+  },
+  "leader-ga-brice-clotaire-oligui-nguema": {
+    "role": "President",
+    "roleGroup": "Presidency",
+    "country": "Gabon",
+    "continent": "Africa",
+    "bio": "President of Gabon since August 2023."
+  },
+  "leader-gm-adama-barrow": {
+    "role": "President",
+    "roleGroup": "Presidency",
+    "country": "The Gambia",
+    "continent": "Africa",
+    "bio": "President of The Gambia since January 2017."
+  },
+  "leader-ge-mijeil-kavelashvili": {
+    "role": "President",
+    "roleGroup": "Presidency",
+    "country": "Georgia",
+    "continent": "Europe",
+    "bio": "President of Georgia since December 2024."
+  },
+  "leader-ge-irakli-kobajidze": {
+    "role": "Prime Minister",
+    "roleGroup": "Head of Government",
+    "country": "Georgia",
+    "continent": "Europe",
+    "bio": "Prime Minister of Georgia since February 2024."
+  },
+  "leader-gh-john-mahama": {
+    "role": "President",
+    "roleGroup": "Presidency",
+    "country": "Ghana",
+    "continent": "Africa",
+    "bio": "President of Ghana since January 2025."
+  },
+  "leader-gr-konstantinos-tasoulas": {
+    "role": "President",
+    "roleGroup": "Presidency",
+    "country": "Greece",
+    "continent": "Europe",
+    "bio": "President of Greece since March 2025."
+  },
+  "leader-gd-carlos-iii": {
+    "role": "Monarch",
+    "roleGroup": "Monarchy",
+    "country": "Grenada",
+    "continent": "Americas",
+    "bio": "Monarch of Grenada since September 2022."
+  },
+  "leader-gd-dickon-mitchell": {
+    "role": "Prime Minister",
+    "roleGroup": "Head of Government",
+    "country": "Grenada",
+    "continent": "Americas",
+    "bio": "Prime Minister of Grenada since June 2022."
+  },
+  "leader-gn-mamady-doumbouya": {
+    "role": "President",
+    "roleGroup": "Presidency",
+    "country": "Guinea",
+    "continent": "Africa",
+    "bio": "President of Guinea since October 2021."
+  },
+  "leader-gn-bah-oury": {
+    "role": "Prime Minister",
+    "roleGroup": "Head of Government",
+    "country": "Guinea",
+    "continent": "Africa",
+    "bio": "Prime Minister of Guinea since February 2024."
+  },
+  "leader-gw-horta-inta-a-na-man": {
+    "role": "President",
+    "roleGroup": "Presidency",
+    "country": "Guinea-Bissau",
+    "continent": "Africa",
+    "bio": "President of Guinea-Bissau since November 2025."
+  },
+  "leader-gq-teodoro-obiang-nguema": {
+    "role": "President",
+    "roleGroup": "Presidency",
+    "country": "Equatorial Guinea",
+    "continent": "Africa",
+    "bio": "President of Equatorial Guinea since August 1979."
+  },
+  "leader-gq-manuel-osa-nsue-nsua": {
+    "role": "Prime Minister",
+    "roleGroup": "Head of Government",
+    "country": "Equatorial Guinea",
+    "continent": "Africa",
+    "bio": "Prime Minister of Equatorial Guinea since August 2024."
+  },
+  "leader-gy-irfaan-ali": {
+    "role": "President",
+    "roleGroup": "Presidency",
+    "country": "Guyana",
+    "continent": "Americas",
+    "bio": "President of Guyana since August 2020."
+  },
+  "leader-gy-mark-phillips": {
+    "role": "Prime Minister",
+    "roleGroup": "Head of Government",
+    "country": "Guyana",
+    "continent": "Americas",
+    "bio": "Prime Minister of Guyana since August 2020."
+  },
+  "leader-ht-alix-didier-fils-aime": {
+    "role": "Prime Minister",
+    "roleGroup": "Head of Government",
+    "country": "Haiti",
+    "continent": "Americas",
+    "bio": "Prime Minister of Haiti since November 2024."
+  },
+  "leader-hn-nasry-asfura": {
+    "role": "President",
+    "roleGroup": "Presidency",
+    "country": "Honduras",
+    "continent": "Americas",
+    "bio": "President of Honduras since January 2026."
+  },
+  "leader-hu-andras-baka": {
+    "role": "President",
+    "roleGroup": "Presidency",
+    "country": "Hungary",
+    "continent": "Europe",
+    "bio": "President of Hungary since August 2026."
+  },
+  "leader-in-draupadi-murmu": {
+    "role": "President",
+    "roleGroup": "Presidency",
+    "country": "India",
+    "continent": "Asia",
+    "bio": "President of India since July 2022."
+  },
+  "leader-iq-nizar-amidi": {
+    "role": "President",
+    "roleGroup": "Presidency",
+    "country": "Iraq",
+    "continent": "Asia",
+    "bio": "President of Iraq since April 2026."
+  },
+  "leader-iq-mohammed-shia-al-sudani": {
+    "role": "Prime Minister",
+    "roleGroup": "Head of Government",
+    "country": "Iraq",
+    "continent": "Asia",
+    "bio": "Prime Minister of Iraq since October 2022."
+  },
+  "leader-ie-micheal-martin": {
+    "role": "Taoiseach",
+    "roleGroup": "Head of Government",
+    "country": "Ireland",
+    "continent": "Europe",
+    "bio": "Taoiseach of Ireland since January 2025."
+  },
+  "leader-is-kristrun-frostadottir": {
+    "role": "Prime Minister",
+    "roleGroup": "Head of Government",
+    "country": "Iceland",
+    "continent": "Europe",
+    "bio": "Prime Minister of Iceland since December 2024."
+  },
+  "leader-mh-hilda-heine": {
+    "role": "President",
+    "roleGroup": "Presidency",
+    "country": "Marshall Islands",
+    "continent": "Oceania",
+    "bio": "President of Marshall Islands since January 2024."
+  },
+  "leader-sb-carlos-iii": {
+    "role": "Monarch",
+    "roleGroup": "Monarchy",
+    "country": "Solomon Islands",
+    "continent": "Oceania",
+    "bio": "Monarch of Solomon Islands since September 2022."
+  },
+  "leader-sb-jeremiah-manele": {
+    "role": "Prime Minister",
+    "roleGroup": "Head of Government",
+    "country": "Solomon Islands",
+    "continent": "Oceania",
+    "bio": "Prime Minister of Solomon Islands since May 2024."
+  },
+  "leader-il-isaac-herzog": {
+    "role": "President",
+    "roleGroup": "Presidency",
+    "country": "Israel",
+    "continent": "Asia",
+    "bio": "President of Israel since June 2021."
+  },
+  "leader-it-sergio-mattarella": {
+    "role": "President",
+    "roleGroup": "Presidency",
+    "country": "Italy",
+    "continent": "Europe",
+    "bio": "President of Italy since February 2015."
+  },
+  "leader-jm-carlos-iii": {
+    "role": "Monarch",
+    "roleGroup": "Monarchy",
+    "country": "Jamaica",
+    "continent": "Americas",
+    "bio": "Monarch of Jamaica since September 2022."
+  },
+  "leader-jm-andrew-holness": {
+    "role": "Prime Minister",
+    "roleGroup": "Head of Government",
+    "country": "Jamaica",
+    "continent": "Americas",
+    "bio": "Prime Minister of Jamaica since March 2016."
+  },
+  "leader-jo-jafar-hassan": {
+    "role": "Prime Minister",
+    "roleGroup": "Head of Government",
+    "country": "Jordan",
+    "continent": "Asia",
+    "bio": "Prime Minister of Jordan since September 2024."
+  },
+  "leader-kz-kassym-jomart-tokayev": {
+    "role": "President",
+    "roleGroup": "Presidency",
+    "country": "Kazakhstan",
+    "continent": "Asia",
+    "bio": "President of Kazakhstan since March 2019."
+  },
+  "leader-kz-olzhas-bektenov": {
+    "role": "Prime Minister",
+    "roleGroup": "Head of Government",
+    "country": "Kazakhstan",
+    "continent": "Asia",
+    "bio": "Prime Minister of Kazakhstan since February 2024."
+  },
+  "leader-kg-sadyr-zhaparov": {
+    "role": "President",
+    "roleGroup": "Presidency",
+    "country": "Kyrgyzstan",
+    "continent": "Asia",
+    "bio": "President of Kyrgyzstan since January 2021."
+  },
+  "leader-kg-adylbek-kasymaliev": {
+    "role": "President",
+    "roleGroup": "Head of Government",
+    "country": "Kyrgyzstan",
+    "continent": "Asia",
+    "bio": "President of Kyrgyzstan since December 2024."
+  },
+  "leader-ki-taneti-mamau": {
+    "role": "President",
+    "roleGroup": "Presidency",
+    "country": "Kiribati",
+    "continent": "Oceania",
+    "bio": "President of Kiribati since March 2016."
+  },
+  "leader-kw-mishal-al-ahmad-al-jaber-al-sabah": {
+    "role": "Emir",
+    "roleGroup": "Monarchy",
+    "country": "Kuwait",
+    "continent": "Asia",
+    "bio": "Emir of Kuwait since December 2023."
+  },
+  "leader-kw-ahmad-al-abdullah-al-sabah": {
+    "role": "Prime Minister",
+    "roleGroup": "Head of Government",
+    "country": "Kuwait",
+    "continent": "Asia",
+    "bio": "Prime Minister of Kuwait since May 2024."
+  },
+  "leader-la-thongloun-sisoulith": {
+    "role": "President",
+    "roleGroup": "Presidency",
+    "country": "Laos",
+    "continent": "Asia",
+    "bio": "President of Laos since March 2021."
+  },
+  "leader-la-sonexay-siphandone": {
+    "role": "Prime Minister",
+    "roleGroup": "Head of Government",
+    "country": "Laos",
+    "continent": "Asia",
+    "bio": "Prime Minister of Laos since December 2022."
+  },
+  "leader-ls-letsie-iii": {
+    "role": "Monarch",
+    "roleGroup": "Monarchy",
+    "country": "Lesotho",
+    "continent": "Africa",
+    "bio": "Monarch of Lesotho since January 1996."
+  },
+  "leader-ls-sam-matekane": {
+    "role": "Prime Minister",
+    "roleGroup": "Head of Government",
+    "country": "Lesotho",
+    "continent": "Africa",
+    "bio": "Prime Minister of Lesotho since October 2022."
+  },
+  "leader-lv-edgars-rinkevics": {
+    "role": "President",
+    "roleGroup": "Presidency",
+    "country": "Latvia",
+    "continent": "Europe",
+    "bio": "President of Latvia since July 2023."
+  },
+  "leader-lv-andris-kulbergs": {
+    "role": "Prime Minister",
+    "roleGroup": "Head of Government",
+    "country": "Latvia",
+    "continent": "Europe",
+    "bio": "Prime Minister of Latvia since May 2026."
+  },
+  "leader-lb-joseph-aoun": {
+    "role": "President",
+    "roleGroup": "Presidency",
+    "country": "Lebanon",
+    "continent": "Asia",
+    "bio": "President of Lebanon since January 2025."
+  },
+  "leader-lb-nawaf-salam": {
+    "role": "Prime Minister",
+    "roleGroup": "Head of Government",
+    "country": "Lebanon",
+    "continent": "Asia",
+    "bio": "Prime Minister of Lebanon since February 2025."
+  },
+  "leader-lr-joseph-boakai": {
+    "role": "President",
+    "roleGroup": "Presidency",
+    "country": "Liberia",
+    "continent": "Africa",
+    "bio": "President of Liberia since January 2024."
+  },
+  "leader-ly-mohamed-al-menfi": {
+    "role": "Prime Minister",
+    "roleGroup": "Presidency",
+    "country": "Libya",
+    "continent": "Africa",
+    "bio": "Prime Minister of Libya since March 2021."
+  },
+  "leader-ly-abdul-hamid-dbeibah": {
+    "role": "Prime Minister",
+    "roleGroup": "Head of Government",
+    "country": "Libya",
+    "continent": "Africa",
+    "bio": "Prime Minister of Libya since March 2021."
+  },
+  "leader-li-juan-adan-ii": {
+    "role": "Príncipe",
+    "roleGroup": "Monarchy",
+    "country": "Liechtenstein",
+    "continent": "Europe",
+    "bio": "Príncipe of Liechtenstein since November 1989."
+  },
+  "leader-li-brigitte-haas": {
+    "role": "Prime Minister",
+    "roleGroup": "Head of Government",
+    "country": "Liechtenstein",
+    "continent": "Europe",
+    "bio": "Prime Minister of Liechtenstein since April 2025."
+  },
+  "leader-lt-gitanas-nauseda": {
+    "role": "President",
+    "roleGroup": "Presidency",
+    "country": "Lithuania",
+    "continent": "Europe",
+    "bio": "President of Lithuania since July 2019."
+  },
+  "leader-lt-mindaugas-sinkevicius": {
+    "role": "Prime Minister",
+    "roleGroup": "Head of Government",
+    "country": "Lithuania",
+    "continent": "Europe",
+    "bio": "Prime Minister of Lithuania since July 2026."
+  },
+  "leader-lu-guillermo-v": {
+    "role": "Gran duque",
+    "roleGroup": "Monarchy",
+    "country": "Luxembourg",
+    "continent": "Europe",
+    "bio": "Gran duque of Luxembourg since October 2025."
+  },
+  "leader-lu-luc-frieden": {
+    "role": "Prime Minister",
+    "roleGroup": "Head of Government",
+    "country": "Luxembourg",
+    "continent": "Europe",
+    "bio": "Prime Minister of Luxembourg since November 2023."
+  },
+  "leader-mk-gordana-silianovska-davkova": {
+    "role": "President",
+    "roleGroup": "Presidency",
+    "country": "North Macedonia",
+    "continent": "Europe",
+    "bio": "President of North Macedonia since May 2024."
+  },
+  "leader-mk-hristijan-mickoski": {
+    "role": "Prime Minister",
+    "roleGroup": "Head of Government",
+    "country": "North Macedonia",
+    "continent": "Europe",
+    "bio": "Prime Minister of North Macedonia since June 2024."
+  },
+  "leader-mg-michael-randrianirina": {
+    "role": "Prime Minister",
+    "roleGroup": "Presidency",
+    "country": "Madagascar",
+    "continent": "Africa",
+    "bio": "Prime Minister of Madagascar since October 2025."
+  },
+  "leader-mg-mamitiana-rajaonarison": {
+    "role": "Prime Minister",
+    "roleGroup": "Head of Government",
+    "country": "Madagascar",
+    "continent": "Africa",
+    "bio": "Prime Minister of Madagascar since March 2026."
+  },
+  "leader-my-ibrahim-ismail-de-johor": {
+    "role": "Monarch",
+    "roleGroup": "Monarchy",
+    "country": "Malaysia",
+    "continent": "Asia",
+    "bio": "Monarch of Malaysia since January 2010."
+  },
+  "leader-mw-peter-mutharika": {
+    "role": "President",
+    "roleGroup": "Presidency",
+    "country": "Malawi",
+    "continent": "Africa",
+    "bio": "President of Malawi since October 2025."
+  },
+  "leader-mv-mohamed-muizzu": {
+    "role": "President",
+    "roleGroup": "Presidency",
+    "country": "Maldives",
+    "continent": "Asia",
+    "bio": "President of Maldives since November 2023."
+  },
+  "leader-ml-assimi-goita": {
+    "role": "President",
+    "roleGroup": "Presidency",
+    "country": "Mali",
+    "continent": "Africa",
+    "bio": "President of Mali since May 2021."
+  },
+  "leader-ml-abdoulaye-maiga": {
+    "role": "Prime Minister",
+    "roleGroup": "Head of Government",
+    "country": "Mali",
+    "continent": "Africa",
+    "bio": "Prime Minister of Mali since November 2024."
+  },
+  "leader-mt-myriam-spiteri-debono": {
+    "role": "President",
+    "roleGroup": "Presidency",
+    "country": "Malta",
+    "continent": "Europe",
+    "bio": "President of Malta since April 2024."
+  },
+  "leader-mt-robert-abela": {
+    "role": "Prime Minister",
+    "roleGroup": "Head of Government",
+    "country": "Malta",
+    "continent": "Europe",
+    "bio": "Prime Minister of Malta since January 2020."
+  },
+  "leader-mu-dharam-gokhool": {
+    "role": "President",
+    "roleGroup": "Presidency",
+    "country": "Mauritius",
+    "continent": "Africa",
+    "bio": "President of Mauritius since December 2024."
+  },
+  "leader-mr-mohamed-ould-ghazouani": {
+    "role": "President",
+    "roleGroup": "Presidency",
+    "country": "Mauritania",
+    "continent": "Africa",
+    "bio": "President of Mauritania since August 2019."
+  },
+  "leader-mr-moctar-ould-diay": {
+    "role": "Prime Minister",
+    "roleGroup": "Head of Government",
+    "country": "Mauritania",
+    "continent": "Africa",
+    "bio": "Prime Minister of Mauritania since August 2024."
+  },
+  "leader-fm-wesly-simina": {
+    "role": "President",
+    "roleGroup": "Presidency",
+    "country": "Federated States of Micronesia",
+    "continent": "Oceania",
+    "bio": "President of Federated States of Micronesia since May 2023."
+  },
+  "leader-md-maia-sandu": {
+    "role": "President",
+    "roleGroup": "Presidency",
+    "country": "Moldova",
+    "continent": "Europe",
+    "bio": "President of Moldova since December 2020."
+  },
+  "leader-mc-alberto-ii": {
+    "role": "Príncipe",
+    "roleGroup": "Monarchy",
+    "country": "Monaco",
+    "continent": "Europe",
+    "bio": "Príncipe of Monaco since April 2005."
+  },
+  "leader-mc-christophe-mirmand": {
+    "role": "Ministro de Estado",
+    "roleGroup": "Head of Government",
+    "country": "Monaco",
+    "continent": "Europe",
+    "bio": "Ministro de Estado of Monaco since July 2025."
+  },
+  "leader-mn-ukhnaagiin-khurelsukh": {
+    "role": "President",
+    "roleGroup": "Presidency",
+    "country": "Mongolia",
+    "continent": "Asia",
+    "bio": "President of Mongolia since June 2021."
+  },
+  "leader-mn-nyam-osoryn-uchral": {
+    "role": "Prime Minister",
+    "roleGroup": "Head of Government",
+    "country": "Mongolia",
+    "continent": "Asia",
+    "bio": "Prime Minister of Mongolia since March 2026."
+  },
+  "leader-me-jakov-milatovic": {
+    "role": "President",
+    "roleGroup": "Presidency",
+    "country": "Montenegro",
+    "continent": "Europe",
+    "bio": "President of Montenegro since May 2023."
+  },
+  "leader-me-milojko-spajic": {
+    "role": "Prime Minister",
+    "roleGroup": "Head of Government",
+    "country": "Montenegro",
+    "continent": "Europe",
+    "bio": "Prime Minister of Montenegro since October 2023."
+  },
+  "leader-mz-daniel-chapo": {
+    "role": "President",
+    "roleGroup": "Presidency",
+    "country": "Mozambique",
+    "continent": "Africa",
+    "bio": "President of Mozambique since January 2025."
+  },
+  "leader-mz-maria-benvinda-levy": {
+    "role": "Prime Minister",
+    "roleGroup": "Head of Government",
+    "country": "Mozambique",
+    "continent": "Africa",
+    "bio": "Prime Minister of Mozambique since January 2025."
+  },
+  "leader-na-netumbo-nandi-ndaitwah": {
+    "role": "President",
+    "roleGroup": "Presidency",
+    "country": "Namibia",
+    "continent": "Africa",
+    "bio": "President of Namibia since March 2025."
+  },
+  "leader-na-elijah-ngurare": {
+    "role": "Prime Minister",
+    "roleGroup": "Head of Government",
+    "country": "Namibia",
+    "continent": "Africa",
+    "bio": "Prime Minister of Namibia since March 2025."
+  },
+  "leader-nr-david-adeang": {
+    "role": "President",
+    "roleGroup": "Presidency",
+    "country": "Nauru",
+    "continent": "Oceania",
+    "bio": "President of Nauru since October 2023."
+  },
+  "leader-np-ram-chandra-poudel": {
+    "role": "President",
+    "roleGroup": "Presidency",
+    "country": "Nepal",
+    "continent": "Asia",
+    "bio": "President of Nepal since March 2023."
+  },
+  "leader-np-balendra-shah": {
+    "role": "Prime Minister",
+    "roleGroup": "Head of Government",
+    "country": "Nepal",
+    "continent": "Asia",
+    "bio": "Prime Minister of Nepal since March 2026."
+  },
+  "leader-ni-daniel-ortega": {
+    "role": "Copresidentes",
+    "roleGroup": "Presidency",
+    "country": "Nicaragua",
+    "continent": "Americas",
+    "bio": "Copresidentes of Nicaragua since January 2007."
+  },
+  "leader-ne-abdourahamane-tchiani": {
+    "role": "Prime Minister",
+    "roleGroup": "Presidency",
+    "country": "Niger",
+    "continent": "Africa",
+    "bio": "Prime Minister of Niger since July 2023."
+  },
+  "leader-ne-ali-lamine-zeine": {
+    "role": "Prime Minister",
+    "roleGroup": "Head of Government",
+    "country": "Niger",
+    "continent": "Africa",
+    "bio": "Prime Minister of Niger since August 2023."
+  },
+  "leader-nz-carlos-iii": {
+    "role": "Monarch",
+    "roleGroup": "Monarchy",
+    "country": "New Zealand",
+    "continent": "Oceania",
+    "bio": "Monarch of New Zealand since September 2022."
+  },
+  "leader-om-haitham-bin-tariq-al-said": {
+    "role": "Sultan",
+    "roleGroup": "Monarchy",
+    "country": "Oman",
+    "continent": "Asia",
+    "bio": "Sultan of Oman since January 2020."
+  },
+  "leader-nl-rob-jetten": {
+    "role": "Prime Minister",
+    "roleGroup": "Head of Government",
+    "country": "Netherlands",
+    "continent": "Europe",
+    "bio": "Prime Minister of Netherlands since February 2026."
+  },
+  "leader-pk-asif-ali-zardari": {
+    "role": "President",
+    "roleGroup": "Presidency",
+    "country": "Pakistan",
+    "continent": "Asia",
+    "bio": "President of Pakistan since March 2024."
+  },
+  "leader-pw-surangel-whipps-jr": {
+    "role": "President",
+    "roleGroup": "Presidency",
+    "country": "Palau",
+    "continent": "Oceania",
+    "bio": "President of Palau since January 2021."
+  },
+  "leader-ps-mahmud-abbas": {
+    "role": "President",
+    "roleGroup": "Presidency",
+    "country": "Palestine",
+    "continent": "Asia",
+    "bio": "President of Palestine since October 2008."
+  },
+  "leader-ps-mohammad-mustafa": {
+    "role": "Prime Minister",
+    "roleGroup": "Head of Government",
+    "country": "Palestine",
+    "continent": "Asia",
+    "bio": "Prime Minister of Palestine since March 2024."
+  },
+  "leader-pa-jose-raul-mulino": {
+    "role": "President",
+    "roleGroup": "Presidency",
+    "country": "Panama",
+    "continent": "Americas",
+    "bio": "President of Panama since July 2024."
+  },
+  "leader-pg-carlos-iii": {
+    "role": "Monarch",
+    "roleGroup": "Monarchy",
+    "country": "Papua New Guinea",
+    "continent": "Oceania",
+    "bio": "Monarch of Papua New Guinea since September 2022."
+  },
+  "leader-pl-karol-nawrocki": {
+    "role": "President",
+    "roleGroup": "Presidency",
+    "country": "Poland",
+    "continent": "Europe",
+    "bio": "President of Poland since August 2025."
+  },
+  "leader-pt-antonio-jose-seguro": {
+    "role": "President",
+    "roleGroup": "Presidency",
+    "country": "Portugal",
+    "continent": "Europe",
+    "bio": "President of Portugal since March 2026."
+  },
+  "leader-cf-faustin-archange-touadera": {
+    "role": "President",
+    "roleGroup": "Presidency",
+    "country": "Central African Republic",
+    "continent": "Africa",
+    "bio": "President of Central African Republic since March 2016."
+  },
+  "leader-cf-felix-moloua": {
+    "role": "Prime Minister",
+    "roleGroup": "Head of Government",
+    "country": "Central African Republic",
+    "continent": "Africa",
+    "bio": "Prime Minister of Central African Republic since February 2022."
+  },
+  "leader-cz-andrej-babis": {
+    "role": "Prime Minister",
+    "roleGroup": "Head of Government",
+    "country": "Czech Republic",
+    "continent": "Europe",
+    "bio": "Prime Minister of Czech Republic since December 2025."
+  },
+  "leader-cg-denis-sassou-nguesso": {
+    "role": "President",
+    "roleGroup": "Presidency",
+    "country": "Republic of the Congo",
+    "continent": "Africa",
+    "bio": "President of Republic of the Congo since October 1997."
+  },
+  "leader-cg-anatole-collinet-makosso": {
+    "role": "Prime Minister",
+    "roleGroup": "Head of Government",
+    "country": "Republic of the Congo",
+    "continent": "Africa",
+    "bio": "Prime Minister of Republic of the Congo since May 2021."
+  },
+  "leader-cd-felix-tshisekedi": {
+    "role": "President",
+    "roleGroup": "Presidency",
+    "country": "Democratic Republic of the Congo",
+    "continent": "Africa",
+    "bio": "President of Democratic Republic of the Congo since January 2019."
+  },
+  "leader-cd-judith-suminwa": {
+    "role": "Prime Minister",
+    "roleGroup": "Head of Government",
+    "country": "Democratic Republic of the Congo",
+    "continent": "Africa",
+    "bio": "Prime Minister of Democratic Republic of the Congo since June 2024."
+  },
+  "leader-do-luis-abinader": {
+    "role": "President",
+    "roleGroup": "Presidency",
+    "country": "Dominican Republic",
+    "continent": "Americas",
+    "bio": "President of Dominican Republic since August 2020."
+  },
+  "leader-rw-paul-kagame": {
+    "role": "President",
+    "roleGroup": "Presidency",
+    "country": "Rwanda",
+    "continent": "Africa",
+    "bio": "President of Rwanda since April 2000."
+  },
+  "leader-rw-justin-nsengiyumva": {
+    "role": "Prime Minister",
+    "roleGroup": "Head of Government",
+    "country": "Rwanda",
+    "continent": "Africa",
+    "bio": "Prime Minister of Rwanda since July 2025."
+  },
+  "leader-ro-luca-niculescu": {
+    "role": "Prime Minister",
+    "roleGroup": "Head of Government",
+    "country": "Romania",
+    "continent": "Europe",
+    "bio": "Prime Minister of Romania since October 2026."
+  },
+  "leader-ru-mijail-mishustin": {
+    "role": "Prime Minister",
+    "roleGroup": "Head of Government",
+    "country": "Russia",
+    "continent": "Europe",
+    "bio": "Prime Minister of Russia since January 2020."
+  },
+  "leader-ws-vaaletoa-sualauvi-ii": {
+    "role": "O le Ao o le Malo",
+    "roleGroup": "Presidency",
+    "country": "Samoa",
+    "continent": "Oceania",
+    "bio": "O le Ao o le Malo of Samoa since July 2017."
+  },
+  "leader-ws-la-auli-leuatea-schmidt": {
+    "role": "Prime Minister",
+    "roleGroup": "Head of Government",
+    "country": "Samoa",
+    "continent": "Oceania",
+    "bio": "Prime Minister of Samoa since September 2025."
+  },
+  "leader-kn-carlos-iii": {
+    "role": "Monarch",
+    "roleGroup": "Monarchy",
+    "country": "Saint Kitts and Nevis",
+    "continent": "Americas",
+    "bio": "Monarch of Saint Kitts and Nevis since September 2022."
+  },
+  "leader-kn-terrance-drew": {
+    "role": "Prime Minister",
+    "roleGroup": "Head of Government",
+    "country": "Saint Kitts and Nevis",
+    "continent": "Americas",
+    "bio": "Prime Minister of Saint Kitts and Nevis since August 2022."
+  },
+  "leader-vc-carlos-iii": {
+    "role": "Monarch",
+    "roleGroup": "Monarchy",
+    "country": "Saint Vincent and the Grenadines",
+    "continent": "Americas",
+    "bio": "Monarch of Saint Vincent and the Grenadines since September 2022."
+  },
+  "leader-lc-carlos-iii": {
+    "role": "Monarch",
+    "roleGroup": "Monarchy",
+    "country": "Saint Lucia",
+    "continent": "Americas",
+    "bio": "Monarch of Saint Lucia since September 2022."
+  },
+  "leader-lc-philip-j-pierre": {
+    "role": "Prime Minister",
+    "roleGroup": "Head of Government",
+    "country": "Saint Lucia",
+    "continent": "Americas",
+    "bio": "Prime Minister of Saint Lucia since July 2021."
+  },
+  "leader-st-carlos-vila-nova": {
+    "role": "President",
+    "roleGroup": "Presidency",
+    "country": "São Tomé and Príncipe",
+    "continent": "Africa",
+    "bio": "President of São Tomé and Príncipe since October 2021."
+  },
+  "leader-st-americo-ramos": {
+    "role": "Prime Minister",
+    "roleGroup": "Head of Government",
+    "country": "São Tomé and Príncipe",
+    "continent": "Africa",
+    "bio": "Prime Minister of São Tomé and Príncipe since January 2025."
+  },
+  "leader-rs-uro-macut": {
+    "role": "Prime Minister",
+    "roleGroup": "Head of Government",
+    "country": "Serbia",
+    "continent": "Europe",
+    "bio": "Prime Minister of Serbia since April 2025."
+  },
+  "leader-sc-patrick-herminie": {
+    "role": "President",
+    "roleGroup": "Presidency",
+    "country": "Seychelles",
+    "continent": "Africa",
+    "bio": "President of Seychelles since October 2025."
+  },
+  "leader-sl-julius-maada-bio": {
+    "role": "President",
+    "roleGroup": "Presidency",
+    "country": "Sierra Leone",
+    "continent": "Africa",
+    "bio": "President of Sierra Leone since April 2018."
+  },
+  "leader-sg-tharman-shanmugaratnam": {
+    "role": "President",
+    "roleGroup": "Presidency",
+    "country": "Singapore",
+    "continent": "Asia",
+    "bio": "President of Singapore since September 2023."
+  },
+  "leader-sy-ahmed-al-charaa": {
+    "role": "President",
+    "roleGroup": "Presidency",
+    "country": "Syria",
+    "continent": "Asia",
+    "bio": "President of Syria since January 2025."
+  },
+  "leader-so-hassan-sheikh-mohamud": {
+    "role": "President",
+    "roleGroup": "Presidency",
+    "country": "Somalia",
+    "continent": "Africa",
+    "bio": "President of Somalia since May 2022."
+  },
+  "leader-so-hamza-abdi-barre": {
+    "role": "Prime Minister",
+    "roleGroup": "Head of Government",
+    "country": "Somalia",
+    "continent": "Africa",
+    "bio": "Prime Minister of Somalia since June 2022."
+  },
+  "leader-lk-anura-kumara-dissanayaka": {
+    "role": "President",
+    "roleGroup": "Presidency",
+    "country": "Sri Lanka",
+    "continent": "Asia",
+    "bio": "President of Sri Lanka since September 2024."
+  },
+  "leader-lk-harini-amarasuriya": {
+    "role": "Prime Minister",
+    "roleGroup": "Head of Government",
+    "country": "Sri Lanka",
+    "continent": "Asia",
+    "bio": "Prime Minister of Sri Lanka since September 2024."
+  },
+  "leader-sz-mswati-iii": {
+    "role": "Monarch",
+    "roleGroup": "Monarchy",
+    "country": "Eswatini",
+    "continent": "Africa",
+    "bio": "Monarch of Eswatini since April 1986."
+  },
+  "leader-sz-russell-dlamini": {
+    "role": "Prime Minister",
+    "roleGroup": "Head of Government",
+    "country": "Eswatini",
+    "continent": "Africa",
+    "bio": "Prime Minister of Eswatini since November 2023."
+  },
+  "leader-sd-abdel-fattah-abdelrahman-burhan": {
+    "role": "Prime Minister",
+    "roleGroup": "Presidency",
+    "country": "Sudan",
+    "continent": "Africa",
+    "bio": "Prime Minister of Sudan since October 2021."
+  },
+  "leader-sd-kamil-idris": {
+    "role": "Prime Minister",
+    "roleGroup": "Head of Government",
+    "country": "Sudan",
+    "continent": "Africa",
+    "bio": "Prime Minister of Sudan since May 2025."
+  },
+  "leader-ss-salva-kiir-mayardit": {
+    "role": "President",
+    "roleGroup": "Presidency",
+    "country": "South Sudan",
+    "continent": "Africa",
+    "bio": "President of South Sudan since July 2005."
+  },
+  "leader-sr-jennifer-simons": {
+    "role": "President",
+    "roleGroup": "Presidency",
+    "country": "Suriname",
+    "continent": "Americas",
+    "bio": "President of Suriname since July 2025."
+  },
+  "leader-th-anutin-charnvirakul": {
+    "role": "Prime Minister",
+    "roleGroup": "Head of Government",
+    "country": "Thailand",
+    "continent": "Asia",
+    "bio": "Prime Minister of Thailand since September 2025."
+  },
+  "leader-tz-samia-suluhu": {
+    "role": "President",
+    "roleGroup": "Presidency",
+    "country": "Tanzania",
+    "continent": "Africa",
+    "bio": "President of Tanzania since March 2021."
+  },
+  "leader-tz-mwigulu-nchemba": {
+    "role": "Prime Minister",
+    "roleGroup": "Head of Government",
+    "country": "Tanzania",
+    "continent": "Africa",
+    "bio": "Prime Minister of Tanzania since November 2025."
+  },
+  "leader-tj-emomali-rahmon": {
+    "role": "President",
+    "roleGroup": "Presidency",
+    "country": "Tajikistan",
+    "continent": "Asia",
+    "bio": "President of Tajikistan since November 1994."
+  },
+  "leader-tj-kokhir-rasulzoda": {
+    "role": "Prime Minister",
+    "roleGroup": "Head of Government",
+    "country": "Tajikistan",
+    "continent": "Asia",
+    "bio": "Prime Minister of Tajikistan since November 2013."
+  },
+  "leader-tl-jose-ramos-horta": {
+    "role": "President",
+    "roleGroup": "Presidency",
+    "country": "Timor-Leste",
+    "continent": "Asia",
+    "bio": "President of Timor-Leste since May 2022."
+  },
+  "leader-tl-xanana-gusmao": {
+    "role": "Prime Minister",
+    "roleGroup": "Head of Government",
+    "country": "Timor-Leste",
+    "continent": "Asia",
+    "bio": "Prime Minister of Timor-Leste since July 2023."
+  },
+  "leader-tg-jean-lucien-savi-de-tove": {
+    "role": "President",
+    "roleGroup": "Presidency",
+    "country": "Togo",
+    "continent": "Africa",
+    "bio": "President of Togo since May 2025."
+  },
+  "leader-tg-faure-gnassingbe": {
+    "role": "Prime Minister",
+    "roleGroup": "Head of Government",
+    "country": "Togo",
+    "continent": "Africa",
+    "bio": "Prime Minister of Togo since May 2025."
+  },
+  "leader-to-tupou-vi": {
+    "role": "Monarch",
+    "roleGroup": "Monarchy",
+    "country": "Tonga",
+    "continent": "Oceania",
+    "bio": "Monarch of Tonga since March 2012."
+  },
+  "leader-to-fatafehi-fakafanua": {
+    "role": "Prime Minister",
+    "roleGroup": "Head of Government",
+    "country": "Tonga",
+    "continent": "Oceania",
+    "bio": "Prime Minister of Tonga since December 2025."
+  },
+  "leader-tt-christine-kangaloo": {
+    "role": "President",
+    "roleGroup": "Presidency",
+    "country": "Trinidad and Tobago",
+    "continent": "Americas",
+    "bio": "President of Trinidad and Tobago since March 2023."
+  },
+  "leader-tt-kamla-persad-bissessar": {
+    "role": "Prime Minister",
+    "roleGroup": "Head of Government",
+    "country": "Trinidad and Tobago",
+    "continent": "Americas",
+    "bio": "Prime Minister of Trinidad and Tobago since May 2025."
+  },
+  "leader-tn-kais-saied": {
+    "role": "President",
+    "roleGroup": "Presidency",
+    "country": "Tunisia",
+    "continent": "Africa",
+    "bio": "President of Tunisia since October 2019."
+  },
+  "leader-tn-sara-zaafarani": {
+    "role": "Prime Minister",
+    "roleGroup": "Head of Government",
+    "country": "Tunisia",
+    "continent": "Africa",
+    "bio": "Prime Minister of Tunisia since March 2025."
+  },
+  "leader-tm-serdar-berdimuhamedow": {
+    "role": "President",
+    "roleGroup": "Presidency",
+    "country": "Turkmenistan",
+    "continent": "Asia",
+    "bio": "President of Turkmenistan since March 2022."
+  },
+  "leader-tv-carlos-iii": {
+    "role": "Monarch",
+    "roleGroup": "Monarchy",
+    "country": "Tuvalu",
+    "continent": "Oceania",
+    "bio": "Monarch of Tuvalu since September 2022."
+  },
+  "leader-tv-feleti-teo": {
+    "role": "Prime Minister",
+    "roleGroup": "Head of Government",
+    "country": "Tuvalu",
+    "continent": "Oceania",
+    "bio": "Prime Minister of Tuvalu since February 2024."
+  },
+  "leader-ua-serhii-koretskyi": {
+    "role": "Prime Minister",
+    "roleGroup": "Head of Government",
+    "country": "Ukraine",
+    "continent": "Europe",
+    "bio": "Prime Minister of Ukraine since July 2026."
+  },
+  "leader-ug-yoweri-museveni": {
+    "role": "President",
+    "roleGroup": "Presidency",
+    "country": "Uganda",
+    "continent": "Africa",
+    "bio": "President of Uganda since January 1986."
+  },
+  "leader-ug-robinah-nabbanja": {
+    "role": "Prime Minister",
+    "roleGroup": "Head of Government",
+    "country": "Uganda",
+    "continent": "Africa",
+    "bio": "Prime Minister of Uganda since June 2021."
+  },
+  "leader-uz-shavkat-mirziyayev": {
+    "role": "President",
+    "roleGroup": "Presidency",
+    "country": "Uzbekistan",
+    "continent": "Asia",
+    "bio": "President of Uzbekistan since December 2016."
+  },
+  "leader-uz-abdulla-aripov": {
+    "role": "Prime Minister",
+    "roleGroup": "Head of Government",
+    "country": "Uzbekistan",
+    "continent": "Asia",
+    "bio": "Prime Minister of Uzbekistan since December 2016."
+  },
+  "leader-vu-nikenike-vurobaravu": {
+    "role": "President",
+    "roleGroup": "Presidency",
+    "country": "Vanuatu",
+    "continent": "Oceania",
+    "bio": "President of Vanuatu since July 2022."
+  },
+  "leader-va-leon-xiv": {
+    "role": "Papa",
+    "roleGroup": "Presidency",
+    "country": "Vatican City",
+    "continent": "Europe",
+    "bio": "Papa of Vatican City since May 2025."
+  },
+  "leader-vn-le-minh-hung": {
+    "role": "Prime Minister",
+    "roleGroup": "Head of Government",
+    "country": "Vietnam",
+    "continent": "Asia",
+    "bio": "Prime Minister of Vietnam since April 2026."
+  },
+  "leader-ye-rashad-al-alimi": {
+    "role": "President",
+    "roleGroup": "Presidency",
+    "country": "Yemen",
+    "continent": "Asia",
+    "bio": "President of Yemen since April 2022."
+  },
+  "leader-ye-shaya-al-zindani": {
+    "role": "Prime Minister",
+    "roleGroup": "Head of Government",
+    "country": "Yemen",
+    "continent": "Asia",
+    "bio": "Prime Minister of Yemen since February 2026."
+  },
+  "leader-dj-ismail-omar-guelleh": {
+    "role": "President",
+    "roleGroup": "Presidency",
+    "country": "Djibouti",
+    "continent": "Africa",
+    "bio": "President of Djibouti since May 1999."
+  },
+  "leader-dj-abdoulkader-kamil-mohamed": {
+    "role": "Prime Minister",
+    "roleGroup": "Head of Government",
+    "country": "Djibouti",
+    "continent": "Africa",
+    "bio": "Prime Minister of Djibouti since April 2013."
+  },
+  "leader-zm-hakainde-hichilema": {
+    "role": "President",
+    "roleGroup": "Presidency",
+    "country": "Zambia",
+    "continent": "Africa",
+    "bio": "President of Zambia since August 2021."
+  },
+  "leader-zw-emmerson-mnangagwa": {
+    "role": "President",
+    "roleGroup": "Presidency",
+    "country": "Zimbabwe",
+    "continent": "Africa",
+    "bio": "President of Zimbabwe since November 2017."
+  },
+  "leader-ck-carlos-iii": {
+    "role": "Monarch",
+    "roleGroup": "Monarchy",
+    "country": "Cook Islands",
+    "continent": "Oceania",
+    "bio": "Monarch of Cook Islands since September 2022."
+  },
+  "leader-ck-mark-brown": {
+    "role": "Prime Minister",
+    "roleGroup": "Head of Government",
+    "country": "Cook Islands",
+    "continent": "Oceania",
+    "bio": "Prime Minister of Cook Islands since October 2020."
+  },
+  "leader-nu-carlos-iii": {
+    "role": "Monarch",
+    "roleGroup": "Monarchy",
+    "country": "Niue",
+    "continent": "Oceania",
+    "bio": "Monarch of Niue since September 2022."
+  },
+  "leader-nu-dalton-tagelagi": {
+    "role": "Premier",
+    "roleGroup": "Head of Government",
+    "country": "Niue",
+    "continent": "Oceania",
+    "bio": "Premier of Niue since June 2020."
+  },
+  "leader-ch-unal-ustel": {
+    "role": "Prime Minister",
+    "roleGroup": "Presidency",
+    "country": "Northern Cyprus",
+    "continent": "Europe",
+    "bio": "Prime Minister of Northern Cyprus since May 2022."
+  },
+  "leader-xk-albin-kurti": {
+    "role": "Prime Minister",
+    "roleGroup": "Presidency",
+    "country": "Kosovo",
+    "continent": "Europe",
+    "bio": "Prime Minister of Kosovo since March 2021."
+  },
+  "leader-re-bucharaya-hamudi-beyun": {
+    "role": "Prime Minister",
+    "roleGroup": "Presidency",
+    "country": "Sahrawi Arab Democratic Republic",
+    "continent": "Africa",
+    "bio": "Prime Minister of Sahrawi Arab Democratic Republic since January 2020."
+  },
+  "leader-tw-cho-jung-tai": {
+    "role": "Prime Minister",
+    "roleGroup": "Presidency",
+    "country": "Taiwan",
+    "continent": "Asia",
+    "bio": "Prime Minister of Taiwan since May 2024."
+  },
+  "leader-tr-aleksandr-rozenberg": {
+    "role": "Prime Minister",
+    "roleGroup": "Presidency",
+    "country": "Transnistria",
+    "continent": "Europe",
+    "bio": "Prime Minister of Transnistria since May 2022."
+  },
+  "leader-un-ursula-von-der-leyen": {
+    "role": "President",
+    "roleGroup": "Presidency",
+    "country": "European Union",
+    "continent": "Europe",
+    "bio": "President of European Union since December 2019."
+  },
+  "leader-gw-ilidio-vieira-te": {
+    "role": "Prime Minister",
+    "roleGroup": "Head of Government",
+    "country": "Guinea-Bissau",
+    "continent": "Africa",
+    "bio": "Prime Minister of Guinea-Bissau since November 2025."
+  },
+  "leader-mu-navinchandra-ramgoolam": {
+    "role": "Prime Minister",
+    "roleGroup": "Head of Government",
+    "country": "Mauritius",
+    "continent": "Africa",
+    "bio": "Prime Minister of Mauritius since November 2024."
+  },
+  "leader-md-eugen-osmochescu": {
+    "role": "Prime Minister",
+    "roleGroup": "Head of Government",
+    "country": "Moldova",
+    "continent": "Europe",
+    "bio": "Prime Minister of Moldova since November 2025."
+  },
+  "leader-vc-godwin-friday": {
+    "role": "Prime Minister",
+    "roleGroup": "Head of Government",
+    "country": "Saint Vincent and the Grenadines",
+    "continent": "Americas",
+    "bio": "Prime Minister of Saint Vincent and the Grenadines since November 2025."
+  },
+  "leader-sn-ousmane-sonko": {
+    "role": "Prime Minister",
+    "roleGroup": "Head of Government",
+    "country": "Senegal",
+    "continent": "Africa",
+    "bio": "Prime Minister of Senegal since January 2024."
+  },
+  "leader-vu-jotham-napat": {
+    "role": "Prime Minister",
+    "roleGroup": "Head of Government",
+    "country": "Vanuatu",
+    "continent": "Oceania",
+    "bio": "Prime Minister of Vanuatu since January 2016."
   }
 }

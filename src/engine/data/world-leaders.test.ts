@@ -84,6 +84,15 @@ describe('world-leaders temporal data', () => {
     }
   });
 
+  it('covers at least the UN member states (generated from the roster)', () => {
+    const countries = new Set(
+      geojson.features.filter((feature) => !rangeOf(feature).to).map((feature) => feature.properties.country),
+    );
+    // 193 UN members; the roster also lists associated and partially
+    // recognised states, so a floor is enough to catch a collapsed dataset.
+    expect(countries.size).toBeGreaterThanOrEqual(190);
+  });
+
   it('keeps historical mandates to the current constitutional order (from 1948)', () => {
     expect(world.calendar.min).toBe('1948-01-01');
   });

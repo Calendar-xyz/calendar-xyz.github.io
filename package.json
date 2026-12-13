@@ -14,6 +14,7 @@
     "build:moon-map-photos": "tsc --noEmit && vite build --mode moon-map-photos --outDir builds/moon-map-photos",
     "build:world-leaders": "tsc --noEmit && vite build --mode world-leaders --outDir builds/world-leaders",
     "preview": "vite preview",
+    "fetch:leaders": "node scripts/fetch-world-leaders.mjs --write",
     "test": "vitest run"
   },
   "dependencies": {
