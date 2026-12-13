@@ -20,6 +20,7 @@ import { mountMapToolbar } from './ui/panels/MapToolbar';
 import { mountSettingsControl } from './ui/panels/SettingsControl';
 import { mountAppChrome } from './ui/app-chrome';
 import { ensureCalendarSystemLoaded } from './engine/time/calendar-conversion';
+import { pickInitialDate, withDateParam } from './engine/time/calendar-url';
 import type { GeoFeature } from './engine/time/temporal-types';
 import type { LoadedLayer } from './engine/taxonomy/compute-dimensions';
 import { activatePlugins } from './engine/plugins/activate';
@@ -92,8 +93,12 @@ async function bootstrap(): Promise<void> {
   const detailLayers = loadedLayers.filter((l) => l.manifest.panel?.showByDefault === false);
 
   const store = createStore<AppState>({
-    selectedDate:
+    selectedDate: pickInitialDate(
+      searchParams.get('date'),
+      appManifest.calendar.min,
+      appManifest.calendar.max,
       appManifest.calendar.default === 'today' ? new Date().toISOString().slice(0, 10) : appManifest.calendar.default,
+    ),
     activeFilters: {},
     selectedFeatureId: null,
     activeBaseLayerId: appManifest.baseLayers[0].id,
@@ -106,6 +111,17 @@ async function bootstrap(): Promise<void> {
 
   const mapContainer = document.querySelector<HTMLDivElement>('#map')!;
   const mapAdapter = await createLeafletMapAdapter(mapContainer, appManifest);
+
+  // Keep `?date=` in the URL: a date is shareable and a reload keeps it. The
+  // parameter is only written when the selection actually changes, so the bare
+  // world URL stays clean until the user picks a date.
+  let urlDate = store.get().selectedDate;
+  store.subscribe(() => {
+    const selected = store.get().selectedDate;
+    if (selected === urlDate) return;
+    urlDate = selected;
+    window.history.replaceState(null, '', withDateParam(window.location.href, selected));
+  });
 
   function renderMap(): void {
     const state = store.get();

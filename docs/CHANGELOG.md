@@ -2,6 +2,11 @@
 
 Record of shipped changes. Open work lives in `ROADMAP.md`.
 
+## Shareable dates (`?date=`)
+
+- **The selected date lives in the URL.** `?date=1995-06-15` opens the world on that day (validated against `calendar.min/max`; malformed or out-of-range values fall back to the manifest default), and the parameter is rewritten as the selection changes, so a date can be linked, reloaded or bookmarked. The helper is `src/engine/time/calendar-url.ts` with its own tests.
+- Only written when the date changes: the bare world URL stays clean, and other query parameters (`?world=`) are preserved.
+
 ## Current leaders refreshed and locked down (13 Dec 2026)
 
 - **All 81 current entries checked** against `Anexo:Jefes de Estado y de Gobierno actuales` and each leader's own article: **18 were out of date**. Replaced with the new office-holder, keeping the old one as a closed mandate (Biden→Trump, Trudeau→Carney, Starmer→Burnham, Ishiba→Takaichi, Boric→Kast, Yoon→Lee Jae-myung, Akhannouch→El Mansouri, Netanyahu→Eisenkot, Petro→de la Espriella, Harald V→Haakon VIII, Higgins→Connolly, Orbán→Magyar, Boluarte→Fujimori, Maduro→Delcy Rodríguez, Arce→Rodrigo Paz, Peña→Alliana, Radev→Yotova; Serbia also needed Vučić→Brnabić (interim)→Čupić).
