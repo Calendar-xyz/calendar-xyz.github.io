@@ -163,6 +163,7 @@ async function bootstrap(): Promise<void> {
   mountMapToolbar(document.querySelector('#map-toolbar')!, store, loadedLayers, strings, {
     calendar: appManifest.calendar,
     showDate: appManifest.systems?.time !== false,
+    locale: language,
   });
   subscribePluginHooks(store, createPluginContext(store, loadedLayers));
 

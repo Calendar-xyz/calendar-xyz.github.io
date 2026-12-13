@@ -2,6 +2,14 @@
 
 Record of shipped changes. Open work lives in `ROADMAP.md`.
 
+## Historical temporal navigator
+
+- **The date popover is now range-aware.** Levels come from the world's `calendar.min`/`calendar.max`: `days` alone up to ~2 months, `months → days` up to 2 years, `years → months → days` up to 30 years, and `decades → years → months → days` beyond that. Pages are one month, one year, ten years (aligned to the decade) or ten decades (aligned to the century), so 1995 is a handful of deliberate picks instead of page flips through 12-year blocks.
+- **No more silent clamping.** Years, months and decades outside the declared range are disabled, paging stops at the edges, and the selection never changes while browsing (a `Selected: …` line with `↩` appears instead). Jump accepts `1995`, `1995-03`, `1995-03-14` or `today` in the displayed calendar system, previews the resolved date (both calendars in Islamic/Hebrew/Julian) and rejects out-of-range input with a message.
+- **Keyboard:** arrows, `Home`/`End`, `PageUp`/`PageDown`, `-`/`+` to zoom, `j` for the field, `t` for today, `Enter` to pick or zoom in, `Esc` to close. The day grid and pick grids use a roving tabindex.
+- Opening the popover always starts at the days view of the selection (the old level used to persist and reopen on a stale page), and the chip formats dates in the active language instead of always English.
+- Engine logic lives in `src/engine/time/temporal-range.ts` with 18 tests; design and decisions in [temporal-navigator.md](temporal-navigator.md). The `world-leaders` history that motivates it (mandates with sources) is still pending.
+
 ## Home at the root, `welcome` manifest field removed
 
 - **The bare root always shows Home.** `/` mounts the shared Home view (`HomeView.ts`) and loads no world manifest, layer data, or map; every world's own URL (`/<id>/`, `?world=<id>`, or a standalone per-world build) opens that world directly. The old `welcome` boolean in `world.json` no longer did anything (all four worlds set it `true`, and it was ignored once the root became Home-first), so it was removed from the manifests, the schema, the runtime type, and the docs.

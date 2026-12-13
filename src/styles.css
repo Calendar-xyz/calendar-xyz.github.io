@@ -2040,6 +2040,107 @@ select:disabled {
   color: var(--color-white);
   font-weight: var(--font-weight-semibold);
 }
+/* Pick grids by level: months fit four across (12 or 13 of them), years and
+   decades are ten cells in two rows of five. */
+.calendar-bar__picks--months {
+  grid-template-columns: repeat(4, 1fr);
+}
+.calendar-bar__picks--years,
+.calendar-bar__picks--decades {
+  grid-template-columns: repeat(5, 1fr);
+}
+.calendar-bar__pick:disabled {
+  opacity: 0.35;
+  cursor: default;
+}
+.calendar-bar__pick:focus-visible,
+.calendar-bar__action:focus-visible,
+.calendar-bar__back:focus-visible,
+.calendar-bar__jump:focus-visible {
+  outline: 2px solid var(--color-accent);
+  outline-offset: 1px;
+}
+.calendar-bar__title-btn:disabled {
+  cursor: default;
+}
+.calendar-bar__title-btn:disabled:hover {
+  background: transparent;
+}
+/* "Selected: 13 Dec 2026" while browsing a different page, with the way
+   back to the selection. */
+.calendar-bar__context {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem;
+  margin-bottom: 0.4rem;
+  font-size: var(--font-size-xs);
+  color: var(--color-text-light);
+}
+.calendar-bar__context[hidden] {
+  display: none;
+}
+.calendar-bar__back {
+  flex-shrink: 0;
+  width: 1.5rem;
+  height: 1.5rem;
+  padding: 0;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-full);
+  background: var(--color-white);
+  color: var(--color-text);
+  font: inherit;
+  line-height: 1;
+  cursor: pointer;
+}
+.calendar-bar__back:hover {
+  background: var(--color-bg-alt);
+}
+.calendar-bar__footer {
+  display: flex;
+  align-items: center;
+  gap: 0.3rem;
+  margin-top: 0.5rem;
+}
+.calendar-bar__jump {
+  flex: 1;
+  min-width: 0;
+  font: inherit;
+  font-size: var(--font-size-sm);
+  padding: 0.3rem 0.5rem;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-sm);
+  background: var(--color-white);
+  color: var(--color-text);
+}
+.calendar-bar__jump[aria-invalid='true'] {
+  border-color: var(--color-danger);
+}
+.calendar-bar__action {
+  flex-shrink: 0;
+  font: inherit;
+  font-size: var(--font-size-sm);
+  padding: 0.3rem 0.55rem;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-sm);
+  background: var(--color-white);
+  color: var(--color-text);
+  cursor: pointer;
+}
+.calendar-bar__action:hover {
+  background: var(--color-bg-alt);
+}
+.calendar-bar__status {
+  margin: 0.4rem 0 0;
+  font-size: var(--font-size-xs);
+  color: var(--color-text-light);
+}
+.calendar-bar__status[data-tone='error'] {
+  color: var(--color-danger);
+}
+.calendar-bar__status[hidden] {
+  display: none;
+}
 .calendar-bar__grid {
   margin-top: 0.5rem;
 }

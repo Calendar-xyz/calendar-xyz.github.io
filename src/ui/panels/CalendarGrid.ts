@@ -21,6 +21,8 @@ export interface CalendarGridDeps {
   // (e.g. the drill-down calendar browsing a month the user hasn't picked a
   // day in yet). Defaults to `selectedIso`.
   anchorIso?: string;
+  // The keyboard cursor (roving tabindex). Defaults to `selectedIso`.
+  focusedIso?: string;
 }
 
 // Rebuilds innerHTML from scratch on every call — same pattern as
@@ -34,12 +36,20 @@ export function renderCalendarGrid(container: HTMLElement, deps: CalendarGridDep
       ? buildWeekCells(anchorIso, system, layers, activeFilters)
       : buildMonthCells(anchorIso, system, layers, activeFilters);
 
+  // Roving tabindex: exactly one enabled cell is tabbable. The focused cell
+  // comes from the keyboard cursor (deps.focusedIso) and falls back to the
+  // selected date, then to the first enabled day of the page.
+  const enabled = (iso: string) => iso >= min && iso <= max;
+  const focusIso = deps.focusedIso ?? selectedIso;
+  let focusIndex = cells.findIndex((cell) => cell.iso === focusIso && enabled(cell.iso));
+  if (focusIndex === -1) focusIndex = cells.findIndex((cell) => enabled(cell.iso));
+
   const weekdayHeader = WEEKDAY_KEYS.map(
     (key) => `<span class="calendar-grid__weekday">${escapeHtml(t(`calendar.weekday.${key}`, strings))}</span>`,
   ).join('');
 
   const cellsHtml = cells
-    .map((cell) => {
+    .map((cell, index) => {
       // A cell can be both !inCurrentPeriod (blank) and out-of-range —
       // both get the same muted/disabled treatment, no third visual state.
       const outOfRange = cell.iso < min || cell.iso > max;
@@ -52,7 +62,8 @@ export function renderCalendarGrid(container: HTMLElement, deps: CalendarGridDep
       if (cell.iso === selectedIso) classes.push('calendar-grid__cell--selected');
       if (cell.hasEvents) classes.push('calendar-grid__cell--has-events');
       const disabled = muted ? 'disabled' : '';
-      return `<button type="button" class="${classes.join(' ')}" data-iso="${escapeHtml(cell.iso)}" ${disabled}>${cell.day}</button>`;
+      const tabindex = index === focusIndex ? 0 : -1;
+      return `<button type="button" class="${classes.join(' ')}" data-iso="${escapeHtml(cell.iso)}" data-cell="${escapeHtml(cell.iso)}" tabindex="${tabindex}" ${disabled}>${cell.day}</button>`;
     })
     .join('');
 

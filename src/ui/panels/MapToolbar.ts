@@ -7,6 +7,7 @@ import { buildToolbarPills, countActiveIn, splitVisiblePills, type ToolbarPill }
 import { stepMonth } from './toolbar-date';
 import { escapeHtml } from '../escape-html';
 import { t } from '../strings';
+import type { Language } from '../language';
 
 const MAX_VISIBLE_DESKTOP = 8;
 const MAX_VISIBLE_MOBILE = 4;
@@ -15,6 +16,8 @@ export interface MapToolbarOptions {
   calendar: CalendarConfig;
   // false for worlds with `systems.time: false` — no date chip, no calendar.
   showDate: boolean;
+  // Locale for formatted dates (months and days), matching the loaded strings.
+  locale?: Language;
 }
 
 // Top-of-map bar: date chip (prev / chip -> calendar popover / next) beside
@@ -32,6 +35,7 @@ export function mountMapToolbar(
   options: MapToolbarOptions,
 ): void {
   const { calendar } = options;
+  const locale = options.locale ?? 'en';
 
   container.innerHTML = `
     <div class="map-toolbar__date" data-role="date">
@@ -56,6 +60,7 @@ export function mountMapToolbar(
   let calendarOpen = false;
   let moreOpen = false;
   let hasPills = false;
+  let calendarBar: { reset(): void } | null = null;
   // Last rendered filters markup: store updates that don't change it (e.g.
   // opening a panel) skip the rebuild.
   let lastFiltersHtml = '';
@@ -70,6 +75,9 @@ export function mountMapToolbar(
     calendarOpen = open;
     popover.hidden = !open;
     chip.setAttribute('aria-expanded', String(open));
+    // Opening always starts at the days view of the current selection; a
+    // level left over from the last visit is a dead end for a jump.
+    if (open) calendarBar?.reset();
     if (!open && restoreFocus) chip.focus();
     // A dialog: keyboard users land inside it (the selected day, else the first enabled control).
     if (open) {
@@ -82,7 +90,9 @@ export function mountMapToolbar(
 
   function renderDate(): void {
     const state = store.get();
-    chip.textContent = formatCalendarDate(state.selectedDate, state.calendarSystem);
+    const formatted = formatCalendarDate(state.selectedDate, state.calendarSystem, locale);
+    chip.textContent = formatted;
+    chip.setAttribute('aria-label', t('toolbar.selectedDate', strings, { date: formatted }));
     prevBtn.disabled =
       stepMonth(state.selectedDate, state.calendarSystem, -1, calendar.min, calendar.max) === state.selectedDate;
     nextBtn.disabled =
@@ -97,7 +107,7 @@ export function mountMapToolbar(
   }
 
   if (options.showDate) {
-    mountCalendarBar(popover, store, calendar, strings, layers, () => setCalendarOpen(false));
+    calendarBar = mountCalendarBar(popover, store, calendar, strings, layers, () => setCalendarOpen(false), locale);
     prevBtn.addEventListener('click', () => step(-1));
     nextBtn.addEventListener('click', () => step(1));
     chip.addEventListener('click', () => {

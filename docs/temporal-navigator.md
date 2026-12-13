@@ -1,15 +1,16 @@
 # Temporal navigator — interface design
 
 Design for moving through historical dates (roadmap: _registro de calendario histórico_, 13 Dec 2026).
-**Status: proposal.** Not implemented. Two decisions are open for the owner (end of this file).
-Nothing here changes the engine's data model: storage stays Gregorian/ISO 8601.
+**Status: implemented 13 Dec 2026** (`src/engine/time/temporal-range.ts`, `src/ui/panels/CalendarBar.ts`);
+the data side of the roadmap item (mandates with sources in `world-leaders`) is still open.
+Storage stays Gregorian/ISO 8601.
 
 ## Goal
 
 Answer "who governed in 1995?" in three or four deliberate actions, with the current
 date always readable, instead of "step the calendar bar back a few months".
 
-## What ships today (verified 13 Dec 2026, `pnpm dev`)
+## What shipped before this change (verified 13 Dec 2026, `pnpm dev`)
 
 - Date group at the bottom centre: `‹ December 13, 2026 ›`. The arrows step **one month**
   (`stepMonth`), clamped to `calendar.min`/`calendar.max`.
@@ -82,14 +83,14 @@ Consequences per world:
                  │
         ┌────────▼──────────────────────────────────┐
         │ ‹            December 2026             › │  header: page title + paging
-        │ Selected: 13 Dec 2026        ↩  Today   │  context line (↩ only while browsing)
+        │ Selected: 13 Dec 2026              ↩     │  context line (only while browsing)
         ├───────────────────────────────────────────┤
         │ Su  Mo  Tu  We  Th  Fr  Sa               │
         │             1   2   3   4   5            │  body: the current level
         │  6   7   8   9  10  11  12               │
         │  …                                       │
         ├───────────────────────────────────────────┤
-        │ Jump  [ 1995-03-14        ] →             │  footer: jump (collapsed on mobile)
+        │ [ 1995-03-14          ] [Go] [Today]     │  footer: jump + today
         └───────────────────────────────────────────┘
 ```
 
@@ -99,16 +100,16 @@ Consequences per world:
 - **Header arrows** page by the current level: one month (days), one year (months),
   10 years (years), 100 years (decades). Disabled at the range ends.
 - **Context line** exists in the markup only when the viewed span differs from the
-  selected date's span: `Selected: 13 Dec 2026   ↩  Today`. `↩` recentres on the
-  selection without changing it; `Today` goes to today, or to the nearest bound when
-  today is out of range (with a one-line note, never silence).
-- **Body**: the day grid is the existing `CalendarGrid` untouched. Month, year and
-  decade levels are a single parametric pick grid (buttons, 4 or 5 columns).
-  Out-of-range cells are disabled (`aria-disabled`, muted); whole pages outside the
+  selected date's span: `Selected: 13 Dec 2026   ↩`. `↩` recentres on the selection
+  without changing it. `Today` lives in the footer, so it is reachable whether or not
+  the line is visible.
+- **Body**: the day grid is the existing `CalendarGrid` (plus roving tabindex). Month,
+  year and decade levels are a single parametric pick grid (buttons, 4 or 5 columns).
+  Out-of-range cells are disabled (`disabled`, muted); whole pages outside the
   range are unreachable because paging is clamped, so a 2010–2030 world shows
   `2010–2019`, `2020–2029`, `2030–2039` with 2030-only enabled in the last one.
-- **Footer jump** (see below). On mobile it collapses behind a `⌕` toggle; the input
-  then sits on its own row and takes focus.
+- **Footer** is the jump field plus `Go` and `Today`. It stays visible on mobile: it
+  fits in one row at 390 px (verified), so there is no collapsible variant.
 - The chip keeps showing the selected date at all times (`December 13, 2026`), and
   gains `aria-haspopup="dialog"`/`aria-expanded` (already present) plus a label that
   names the selection, not just "Choose date".
@@ -145,7 +146,8 @@ Arrows move by cell; the map below applies at every level:
 | `Home` / `End`        | first / last cell of the current page                   |
 | `PageUp` / `PageDown` | previous / next page (month, year, 10 years, 100 years) |
 | `Enter` / `Space`     | activate the focused cell (pick or zoom in)             |
-| `+` / `-` (`=` / `_`) | zoom out / in                                           |
+| `-` / `_`             | zoom out (to the next coarser level)                    |
+| `+` / `=`             | zoom in, into the focused cell's span                   |
 | `j` or `/`            | focus the jump field                                    |
 | `t`                   | today (or the nearest bound, with a note)               |
 | `Esc`                 | close and return focus to the chip                      |
@@ -163,26 +165,28 @@ A single text field plus `Go`, accepting, in the **displayed calendar system**:
 - `1995-03-14` → that day;
 - `today` / `hoy` → today.
 
-While typing, a preview line shows the resolved date in both systems and the range
-check: `→ 14 Mar 1995 (Jumada al-Ula 1415)`. `Enter` commits, `Esc` clears focus.
-Out of range is an inline error with a one-click `go to 2010-01-01`; unparseable input
-is an error, never a silent clamp. A bare year is padded/validated against the system's
-year length (Hebrew and Islamic years are four digits but different meanings, which is
-exactly why the field follows the display lens and shows the Gregorian equivalent).
+While typing, a preview line shows the resolved date and the range check; in a
+non-Gregorian system it shows both: `→ Muharram 1, 1447 AH · June 26, 2025`.
+`Enter` commits, `Esc` blurs the field. Out of range is an inline error naming the
+world's `calendar.min`/`calendar.max`; unparseable input is an error, never a silent
+clamp. A bare year is validated against the display system's real months and days
+(Hebrew and Islamic years are four digits but different meanings, which is exactly
+why the field follows the display lens and shows the Gregorian equivalent).
 
 ### Mobile (≤ 48 rem)
 
-Same component: popover anchored above the chip, `max-height: 60vh` with internal
-scroll, 44 px touch targets, 5-column pickers, jump collapsed to `⌕`. No hover-only
-affordance: every action has a visible button or a key.
+Same component: popover anchored above the chip, 374 px wide and 318 px tall at
+390 × 844 (measured), 44 px touch targets, 5-column pickers, the footer stays on one
+row. No hover-only affordance: every action has a visible button or a key.
 
 ### Strings
 
 New keys in `public/strings/site.en.json` and `site.es.json` (with the existing
-fallback behaviour): `calendar.jump.label`, `calendar.jump.placeholder`,
-`calendar.jump.error.outOfRange`, `calendar.jump.error.invalid`, `calendar.today`,
-`calendar.backToSelection`, `calendar.level.days/months/years/decades`,
-`calendar.pagePrev/pageNext`, `calendar.range.before/after`, `calendar.announce.page`.
+fallback behaviour): `toolbar.selectedDate`, `calendar.zoomOut`,
+`calendar.backToSelection`, `calendar.selected`, `calendar.today`,
+`calendar.today.outOfRange`, `calendar.jump.label`, `calendar.jump.placeholder`,
+`calendar.jump.go`, `calendar.jump.invalid`, `calendar.jump.outOfRange`,
+`calendar.jump.preview`, `calendar.jump.previewBoth`, `calendar.jump.previewOut`.
 
 ## Data (separate work, but the navigator is pointless without it)
 
@@ -196,47 +200,61 @@ fallback behaviour): `calendar.jump.label`, `calendar.jump.placeholder`,
   navigator is correctly hidden.
 - No per-world code: the navigator reads the declared range.
 
-## Implementation plan (after sign-off)
+## What was built
 
-Engine (`src/engine/time/temporal-range.ts`, with tests — the repo's tests are pure
-functions, no DOM library):
+Engine (`src/engine/time/temporal-range.ts`, `temporal-range.test.ts`, 18 tests):
 
-- `spanDays(min, max)`, `levelsFor(min, max)` → the level list above;
-- `pageBounds(level, anchor, system)` → first/last date of the page and its cells;
-- `stepPage(level, anchor, direction, system)` and `clampPageToRange`;
-- `parseJump(text, system)` → `{ iso } | { error }`.
+- `levelsForRange(min, max)` → the level list above; `coarserLevel`/`finerLevel`;
+- `pageBounds(level, anchor, system)` → first/last date and display years of the page;
+- `stepPage(level, anchor, direction, system)`, `canStepPage` (range edges);
+- `parseJump(text, system, min, max)` → `{ ok } | { invalid | outOfRange }`.
 
 UI:
 
-- `CalendarBar.ts` → the navigator (keep the file and `nextSelectedDate` exports to
-  limit churn; the drill-down functions move to a parametric pick grid).
-- `CalendarGrid.ts` unchanged for days.
-- `MapToolbar.ts`: reset level on open, chip label, focus return, close on day pick.
+- `CalendarBar.ts` is now the navigator: adaptive levels, context line with `↩`, jump
+  field with preview, `Today`, paging, keyboard map and roving tabindex. It returns
+  `{ reset() }`, which `MapToolbar.ts` calls on open, so a stale level never survives
+  a close/reopen.
+- `CalendarGrid.ts`: optional `focusedIso`, `data-cell`, roving tabindex (one tabbable
+  cell per page).
+- `MapToolbar.ts` / `main.ts`: the chip uses the active language (`formatCalendarDate(…,
+locale)`, previously always English) and its label names the selection.
 
-Tests: engine functions above; `parseJump`; the pure keyboard-target helper. The DOM
-and keyboard map are verified by hand in Chromium at 1280 px and 390 px, plus the
-existing `pnpm test`/`typecheck`/`lint`/`format:check`.
+Verified by hand in Chromium at 1280 px and 390 px, with `world-leaders`' time UI
+enabled temporarily to exercise years/decades (its data is still non-temporal):
+
+- levels per range: one-month world (days, title disabled), one-year world
+  (months → days), 21-year world (years → months → days);
+- `1995` in a 2010–2030 world is rejected with "Outside this world's range"; `2015-03-14`
+  selects and focuses that day; previews show both calendars in Islamic mode
+  (`→ Muharram 1, 1447 AH · June 26, 2025`);
+- keyboard: arrows move the cursor without changing the selection, `Enter` zooms in,
+  `-`/`+` zoom out/in, `PageUp/PageDown` page, `Home/End`, `j` focuses the field,
+  `t` selects today, `Esc` closes and returns focus to the chip;
+- the context line appears while browsing and `↩` recentres; a day pick closes the
+  popover; reopening always starts at days.
+
+`pnpm test` (397), `typecheck`, `lint` and `format:check` pass.
 
 ## Acceptance criteria
 
 1. In a 2010–2030 world, 1995 is unreachable by design (disabled, explained); in a
-   1900–2030 world it takes decade → year → month at most, in ≤ 4 clicks.
-2. Every page shows its span and the selected date is readable at all times.
+   1900–2030 world it takes decade → year → month at most, in ≤ 4 clicks. — met
+   (verified with the 21-year range; the 1900–2030 data is still missing).
+2. Every page shows its span and the selected date is readable at all times. — met.
 3. No click or key ever silently clamps to a different date; out-of-range is disabled
-   or rejected with a message.
-4. Keyboard-only user can open, browse, jump, pick and close without a mouse.
-5. A one-month world exposes no zoom; a >30-year world exposes decades.
-6. `pnpm test`, `typecheck`, `lint`, `format:check` green; 390 px layout fits.
+   or rejected with a message. — met (out-of-range years now disabled; jump rejected).
+4. Keyboard-only user can open, browse, jump, pick and close without a mouse. — met.
+5. A one-month world exposes no zoom; a >30-year world exposes decades. — met.
+6. `pnpm test`, `typecheck`, `lint`, `format:check` green; 390 px layout fits. — met.
 
-## Open decisions (owner)
+## Decisions (owner, 13 Dec 2026)
 
-1. **How far back the data goes.** Recommendation: from each state's current
-   constitutional order (Spain 1978, France 1958, …), not 1900 or the state's founding.
-   Sources are traceable and the definition is defensible; the UI is range-driven and
-   does not change either way.
-2. **Shared vs per-world navigator.** Recommendation: one shared component whose range
-   comes from `world.json`. A per-world navigator would fork code for no benefit; the
-   only world-specific thing is `calendar.min`/`max` and, later, how far the data goes.
+1. **Past range for the data:** from each state's current constitutional order (Spain
+   1978, France 1958, …), not 1900 or the state's founding. Sources are traceable and
+   the definition is defensible; the navigator is range-driven and does not change.
+2. **One shared navigator**, range from `world.json`. A per-world navigator would fork
+   code for no benefit.
 
 ## Out of scope
 
