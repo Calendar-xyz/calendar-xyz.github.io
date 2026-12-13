@@ -1616,13 +1616,6 @@
     "continent": "Africa",
     "bio": "President of Botswana since November 2024."
   },
-  "leader-bn-hassanal-bolkiah": {
-    "role": "Sultan",
-    "roleGroup": "Monarchy",
-    "country": "Brunei",
-    "continent": "Asia",
-    "bio": "Sultan of Brunei since January 1984."
-  },
   "leader-bf-ibrahim-traore": {
     "role": "President",
     "roleGroup": "Presidency",
@@ -2463,13 +2456,6 @@
     "continent": "Africa",
     "bio": "President of Mozambique since January 2025."
   },
-  "leader-mz-maria-benvinda-levy": {
-    "role": "Prime Minister",
-    "roleGroup": "Head of Government",
-    "country": "Mozambique",
-    "continent": "Africa",
-    "bio": "Prime Minister of Mozambique since January 2025."
-  },
   "leader-na-netumbo-nandi-ndaitwah": {
     "role": "President",
     "roleGroup": "Presidency",
@@ -3023,6 +3009,13 @@
     "continent": "Oceania",
     "bio": "President of Vanuatu since July 2022."
   },
+  "leader-vu-jotham-napat": {
+    "role": "Prime Minister",
+    "roleGroup": "Head of Government",
+    "country": "Vanuatu",
+    "continent": "Oceania",
+    "bio": "Prime Minister of Vanuatu since February 2025."
+  },
   "leader-va-leon-xiv": {
     "role": "Papa",
     "roleGroup": "Presidency",
@@ -3149,6 +3142,13 @@
     "continent": "Europe",
     "bio": "President of European Union since December 2019."
   },
+  "leader-bn-hassanal-bolkiah": {
+    "role": "Sultan",
+    "roleGroup": "Monarchy",
+    "country": "Brunei",
+    "continent": "Asia",
+    "bio": "Sultan of Brunei since January 1984."
+  },
   "leader-gw-ilidio-vieira-te": {
     "role": "Prime Minister",
     "roleGroup": "Head of Government",
@@ -3170,6 +3170,13 @@
     "continent": "Europe",
     "bio": "Prime Minister of Moldova since November 2025."
   },
+  "leader-mz-maria-benvinda-levy": {
+    "role": "Prime Minister",
+    "roleGroup": "Head of Government",
+    "country": "Mozambique",
+    "continent": "Africa",
+    "bio": "Prime Minister of Mozambique since January 2025."
+  },
   "leader-vc-godwin-friday": {
     "role": "Prime Minister",
     "roleGroup": "Head of Government",
@@ -3183,12 +3190,5 @@
     "country": "Senegal",
     "continent": "Africa",
     "bio": "Prime Minister of Senegal since January 2024."
-  },
-  "leader-vu-jotham-napat": {
-    "role": "Prime Minister",
-    "roleGroup": "Head of Government",
-    "country": "Vanuatu",
-    "continent": "Oceania",
-    "bio": "Prime Minister of Vanuatu since January 2016."
   }
 }

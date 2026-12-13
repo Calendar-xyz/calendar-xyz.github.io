@@ -62,7 +62,10 @@ const EXCLUDED_COUNTRIES = new Set([
   'consejo de coordinacion',
   'soberana orden militar de malta',
 ]);
-const START_OVERRIDES = new Map([['chad|allamaye halina', '2024-05-23']]);
+const START_OVERRIDES = new Map([
+  ['chad|allamaye halina', '2024-05-23'],
+  ['vanuatu|jotham napat', '2025-02-11'],
+]);
 
 async function fetchJson(url) {
   for (let attempt = 0; attempt < 6; attempt++) {
@@ -340,6 +343,41 @@ async function countryStatements(qids) {
   return map;
 }
 
+async function partiesFor(qids) {
+  const candidates = new Map();
+  for (let i = 0; i < qids.length; i += 60) {
+    const values = qids
+      .slice(i, i + 60)
+      .map((qid) => `wd:${qid}`)
+      .join(' ');
+    const rows = await sparql(`SELECT ?p ?partyLabel ?start ?end WHERE {
+      VALUES ?p { ${values} }
+      ?p p:P102 ?st . ?st ps:P102 ?party .
+      OPTIONAL { ?st pq:P580 ?start }
+      OPTIONAL { ?st pq:P582 ?end }
+      SERVICE wikibase:label { bd:serviceParam wikibase:language "es,en". }
+    }`);
+    for (const row of rows) {
+      const person = row.p.value.split('/').pop();
+      if (!row.partyLabel?.value) continue;
+      if (!candidates.has(person)) candidates.set(person, []);
+      candidates.get(person).push({
+        label: row.partyLabel.value,
+        start: row.start?.value?.slice(0, 10) ?? '',
+        end: row.end?.value?.slice(0, 10) ?? null,
+      });
+    }
+    await sleep(700);
+  }
+  // Only a current membership is trustworthy: no end date, latest start first.
+  const map = new Map();
+  for (const [person, list] of candidates) {
+    const current = list.filter((party) => !party.end).sort((a, b) => (a.start < b.start ? 1 : -1));
+    if (current.length) map.set(person, current[0].label);
+  }
+  return map;
+}
+
 async function main() {
   const html = htmlPath
     ? await readFile(htmlPath, 'utf8')
@@ -380,6 +418,7 @@ async function main() {
   ];
   const info = await countryInfo(cQids);
   const statements = await countryStatements(cQids);
+  const parties = await partiesFor(uniquePersonQids);
 
   const geo = JSON.parse(await readFile(GEOJSON, 'utf8'));
   const en = JSON.parse(await readFile(EN, 'utf8'));
@@ -427,8 +466,7 @@ async function main() {
       const forCountry = candidates.filter((p) => p.country === countryQid);
       const withStart = (forCountry.length ? forCountry : candidates).filter((p) => p.start);
       const best = withStart.sort((a, b) => (a.start < b.start ? 1 : -1))[0];
-      let start = best?.start ?? null;
-      if (!start) start = START_OVERRIDES.get(`${countryKey}|${norm(officeRow.person)}`) ?? null;
+      let start = START_OVERRIDES.get(`${countryKey}|${norm(officeRow.person)}`) ?? best?.start ?? null;
       if (!start && countryQid) {
         const countryRows = statements.get(countryQid) ?? [];
         start = countryRows.find((s) => s.prop === prop && s.person === personQid && s.start)?.start ?? null;
@@ -453,6 +491,12 @@ async function main() {
       }
       if (!start) {
         pending.push({ ...base, reason: 'no start' });
+        continue;
+      }
+      // A January 1 start usually means the statement only carries a year;
+      // try the article intro for a day-precision date before accepting it.
+      if (start.endsWith('-01-01') && !officeRow.redlink) {
+        pending.push({ ...base, reason: 'year precision' });
         continue;
       }
       addRow(base);
@@ -490,6 +534,9 @@ async function main() {
         temporal: { range: { from: start } },
         bio: `Es ${role.charAt(0).toLowerCase()}${role.slice(1)} de ${country} desde ${monthEs} de ${year}.`,
         wikiUrl: `https://es.wikipedia.org/wiki/${encodeURI(officeRow.article.replace(/ /g, '_'))}`,
+        wikiTitle: officeRow.article.replace(/_/g, ' '),
+        ...(base.personQid ? { wikidata: base.personQid } : {}),
+        ...(parties.get(base.personQid) ? { party: parties.get(base.personQid) } : {}),
         source: `https://es.wikipedia.org/wiki/${encodeURI(ROSTER_PAGE.replace(/ /g, '_'))}`,
       },
       geometry: { type: 'Point', coordinates: coords },
@@ -505,8 +552,11 @@ async function main() {
     added.push(`${country} / ${group} / ${officeRow.person} (${start})`);
   }
 
-  // Last resort for people with no dated statement: the article intro.
-  const needDate = pending.filter((item) => item.reason === 'no start' && !item.officeRow.redlink);
+  // Last resort for people with no dated statement (or only a year): the
+  // article intro.
+  const needDate = pending.filter(
+    (item) => (item.reason === 'no start' || item.reason === 'year precision') && !item.officeRow.redlink,
+  );
   const titles = [...new Set(needDate.map((item) => item.officeRow.article.replace(/_/g, ' ')))];
   const extracts = new Map();
   for (let i = 0; i < titles.length; i += 20) {
@@ -525,7 +575,8 @@ async function main() {
       continue;
     }
     const text = extracts.get(norm(item.officeRow.article.replace(/_/g, ' '))) ?? '';
-    const start = parseStart(text, MONTH_NUMBER_ES);
+    const parsed = parseStart(text, MONTH_NUMBER_ES);
+    const start = parsed ?? item.start ?? null;
     if (start) addRow({ ...item, start });
     else unresolved.push(`${item.country} / ${item.officeRow.person} (${item.officeRow.article}): no start`);
   }

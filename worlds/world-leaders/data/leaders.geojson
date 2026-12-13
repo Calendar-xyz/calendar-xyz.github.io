@@ -5628,6 +5628,9 @@
         },
         "bio": "Es líder supremo de Afganistán desde agosto de 2021.",
         "wikiUrl": "https://es.wikipedia.org/wiki/Haibatul%C3%A1_Ajundzad%C3%A1",
+        "wikiTitle": "Haibatulá Ajundzadá",
+        "wikidata": "Q24237654",
+        "party": "talibán",
         "source": "https://es.wikipedia.org/wiki/Anexo:Jefes_de_Estado_y_de_Gobierno_actuales"
       },
       "geometry": {
@@ -5657,6 +5660,9 @@
         },
         "bio": "Es primer ministro interino de Afganistán desde julio de 2023.",
         "wikiUrl": "https://es.wikipedia.org/wiki/Mohammad_Hasan_Akhund",
+        "wikiTitle": "Mohammad Hasan Akhund",
+        "wikidata": "Q108444479",
+        "party": "talibán",
         "source": "https://es.wikipedia.org/wiki/Anexo:Jefes_de_Estado_y_de_Gobierno_actuales"
       },
       "geometry": {
@@ -5686,6 +5692,9 @@
         },
         "bio": "Es presidente de Albania desde julio de 2022.",
         "wikiUrl": "https://es.wikipedia.org/wiki/Bajram_Begaj",
+        "wikiTitle": "Bajram Begaj",
+        "wikidata": "Q107422711",
+        "party": "político independiente",
         "source": "https://es.wikipedia.org/wiki/Anexo:Jefes_de_Estado_y_de_Gobierno_actuales"
       },
       "geometry": {
@@ -5715,6 +5724,9 @@
         },
         "bio": "Es primer ministro de Albania desde septiembre de 2013.",
         "wikiUrl": "https://es.wikipedia.org/wiki/Edi_Rama",
+        "wikiTitle": "Edi Rama",
+        "wikidata": "Q316901",
+        "party": "Partido Socialista de Albania",
         "source": "https://es.wikipedia.org/wiki/Anexo:Jefes_de_Estado_y_de_Gobierno_actuales"
       },
       "geometry": {
@@ -5744,6 +5756,9 @@
         },
         "bio": "Es presidente de Alemania desde marzo de 2017.",
         "wikiUrl": "https://es.wikipedia.org/wiki/Frank-Walter_Steinmeier",
+        "wikiTitle": "Frank-Walter Steinmeier",
+        "wikidata": "Q76658",
+        "party": "Partido Socialdemócrata de Alemania",
         "source": "https://es.wikipedia.org/wiki/Anexo:Jefes_de_Estado_y_de_Gobierno_actuales"
       },
       "geometry": {
@@ -5773,6 +5788,8 @@
         },
         "bio": "Es copríncipe episcopal de Andorra desde mayo de 2025.",
         "wikiUrl": "https://es.wikipedia.org/wiki/Josep-Llu%C3%ADs_Serrano_Pentinat",
+        "wikiTitle": "Josep-Lluís Serrano Pentinat",
+        "wikidata": "Q93244592",
         "source": "https://es.wikipedia.org/wiki/Anexo:Jefes_de_Estado_y_de_Gobierno_actuales"
       },
       "geometry": {
@@ -5802,6 +5819,9 @@
         },
         "bio": "Es presidente del Gobierno de Andorra desde mayo de 2019.",
         "wikiUrl": "https://es.wikipedia.org/wiki/Xavier_Espot_Zamora",
+        "wikiTitle": "Xavier Espot Zamora",
+        "wikidata": "Q21001195",
+        "party": "Demócratas por Andorra",
         "source": "https://es.wikipedia.org/wiki/Anexo:Jefes_de_Estado_y_de_Gobierno_actuales"
       },
       "geometry": {
@@ -5831,6 +5851,9 @@
         },
         "bio": "Es presidente de Angola desde septiembre de 2017.",
         "wikiUrl": "https://es.wikipedia.org/wiki/Jo%C3%A3o_Louren%C3%A7o_(pol%C3%ADtico)",
+        "wikiTitle": "João Lourenço (político)",
+        "wikidata": "Q28650390",
+        "party": "Movimiento Popular de Liberación de Angola",
         "source": "https://es.wikipedia.org/wiki/Anexo:Jefes_de_Estado_y_de_Gobierno_actuales"
       },
       "geometry": {
@@ -5860,6 +5883,8 @@
         },
         "bio": "Es rey de Antigua y Barbuda desde septiembre de 2022.",
         "wikiUrl": "https://es.wikipedia.org/wiki/Carlos_del_Reino_Unido",
+        "wikiTitle": "Carlos del Reino Unido",
+        "wikidata": "Q43274",
         "source": "https://es.wikipedia.org/wiki/Anexo:Jefes_de_Estado_y_de_Gobierno_actuales"
       },
       "geometry": {
@@ -5889,6 +5914,9 @@
         },
         "bio": "Es primer ministro de Antigua y Barbuda desde junio de 2014.",
         "wikiUrl": "https://es.wikipedia.org/wiki/Gaston_Browne",
+        "wikiTitle": "Gaston Browne",
+        "wikidata": "Q17177542",
+        "party": "Partido Laborista de Antigua",
         "source": "https://es.wikipedia.org/wiki/Anexo:Jefes_de_Estado_y_de_Gobierno_actuales"
       },
       "geometry": {
@@ -5918,6 +5946,8 @@
         },
         "bio": "Es rey de Arabia Saudita desde enero de 2015.",
         "wikiUrl": "https://es.wikipedia.org/wiki/Salm%C3%A1n_bin_Abdulaziz",
+        "wikiTitle": "Salmán bin Abdulaziz",
+        "wikidata": "Q367825",
         "source": "https://es.wikipedia.org/wiki/Anexo:Jefes_de_Estado_y_de_Gobierno_actuales"
       },
       "geometry": {
@@ -5947,6 +5977,8 @@
         },
         "bio": "Es primer ministro de Arabia Saudita desde septiembre de 2022.",
         "wikiUrl": "https://es.wikipedia.org/wiki/Mohamed_bin_Salm%C3%A1n",
+        "wikiTitle": "Mohamed bin Salmán",
+        "wikidata": "Q6892571",
         "source": "https://es.wikipedia.org/wiki/Anexo:Jefes_de_Estado_y_de_Gobierno_actuales"
       },
       "geometry": {
@@ -5976,6 +6008,8 @@
         },
         "bio": "Es primer ministro de Argelia desde agosto de 2025.",
         "wikiUrl": "https://es.wikipedia.org/wiki/Sifi_Ghrieb",
+        "wikiTitle": "Sifi Ghrieb",
+        "wikidata": "Q133540883",
         "source": "https://es.wikipedia.org/wiki/Anexo:Jefes_de_Estado_y_de_Gobierno_actuales"
       },
       "geometry": {
@@ -6005,6 +6039,9 @@
         },
         "bio": "Es presidente de Armenia desde marzo de 2022.",
         "wikiUrl": "https://es.wikipedia.org/wiki/Vahagn_Jachaturi%C3%A1n",
+        "wikiTitle": "Vahagn Jachaturián",
+        "wikidata": "Q3553274",
+        "party": "sin afiliación política",
         "source": "https://es.wikipedia.org/wiki/Anexo:Jefes_de_Estado_y_de_Gobierno_actuales"
       },
       "geometry": {
@@ -6034,6 +6071,9 @@
         },
         "bio": "Es primer ministro de Armenia desde junio de 2021.",
         "wikiUrl": "https://es.wikipedia.org/wiki/Nikol_Pashini%C3%A1n",
+        "wikiTitle": "Nikol Pashinián",
+        "wikidata": "Q7035479",
+        "party": "Contrato Civil",
         "source": "https://es.wikipedia.org/wiki/Anexo:Jefes_de_Estado_y_de_Gobierno_actuales"
       },
       "geometry": {
@@ -6063,6 +6103,8 @@
         },
         "bio": "Es rey de Australia desde septiembre de 2022.",
         "wikiUrl": "https://es.wikipedia.org/wiki/Carlos_del_Reino_Unido",
+        "wikiTitle": "Carlos del Reino Unido",
+        "wikidata": "Q43274",
         "source": "https://es.wikipedia.org/wiki/Anexo:Jefes_de_Estado_y_de_Gobierno_actuales"
       },
       "geometry": {
@@ -6092,6 +6134,9 @@
         },
         "bio": "Es canciller de Austria desde marzo de 2025.",
         "wikiUrl": "https://es.wikipedia.org/wiki/Christian_Stocker",
+        "wikiTitle": "Christian Stocker",
+        "wikidata": "Q64576653",
+        "party": "Partido Popular Austríaco",
         "source": "https://es.wikipedia.org/wiki/Anexo:Jefes_de_Estado_y_de_Gobierno_actuales"
       },
       "geometry": {
@@ -6121,6 +6166,9 @@
         },
         "bio": "Es presidente de Azerbaiyán desde octubre de 2003.",
         "wikiUrl": "https://es.wikipedia.org/wiki/Ilham_Al%C3%ADyev",
+        "wikiTitle": "Ilham Alíyev",
+        "wikidata": "Q57371",
+        "party": "Nuevo Azerbaiyán",
         "source": "https://es.wikipedia.org/wiki/Anexo:Jefes_de_Estado_y_de_Gobierno_actuales"
       },
       "geometry": {
@@ -6150,6 +6198,9 @@
         },
         "bio": "Es primer ministro de Azerbaiyán desde octubre de 2019.",
         "wikiUrl": "https://es.wikipedia.org/wiki/Ali_Asadov",
+        "wikiTitle": "Ali Asadov",
+        "wikidata": "Q12850075",
+        "party": "Nuevo Azerbaiyán",
         "source": "https://es.wikipedia.org/wiki/Anexo:Jefes_de_Estado_y_de_Gobierno_actuales"
       },
       "geometry": {
@@ -6179,6 +6230,8 @@
         },
         "bio": "Es rey de Bahamas desde septiembre de 2022.",
         "wikiUrl": "https://es.wikipedia.org/wiki/Carlos_del_Reino_Unido",
+        "wikiTitle": "Carlos del Reino Unido",
+        "wikidata": "Q43274",
         "source": "https://es.wikipedia.org/wiki/Anexo:Jefes_de_Estado_y_de_Gobierno_actuales"
       },
       "geometry": {
@@ -6208,6 +6261,9 @@
         },
         "bio": "Es primer ministro de Bahamas desde septiembre de 2021.",
         "wikiUrl": "https://es.wikipedia.org/wiki/Philip_Davis_(pol%C3%ADtico)",
+        "wikiTitle": "Philip Davis (político)",
+        "wikidata": "Q7183082",
+        "party": "Partido Liberal Progresista",
         "source": "https://es.wikipedia.org/wiki/Anexo:Jefes_de_Estado_y_de_Gobierno_actuales"
       },
       "geometry": {
@@ -6237,6 +6293,8 @@
         },
         "bio": "Es rey jeque de Baréin desde marzo de 1999.",
         "wikiUrl": "https://es.wikipedia.org/wiki/Hamad_bin_Isa_Al_Jalifa",
+        "wikiTitle": "Hamad bin Isa Al Jalifa",
+        "wikidata": "Q57352",
         "source": "https://es.wikipedia.org/wiki/Anexo:Jefes_de_Estado_y_de_Gobierno_actuales"
       },
       "geometry": {
@@ -6266,6 +6324,8 @@
         },
         "bio": "Es primer ministro jeque de Baréin desde noviembre de 2020.",
         "wikiUrl": "https://es.wikipedia.org/wiki/Salman_bin_Hamad_bin_Isa_Al_Jalifa",
+        "wikiTitle": "Salman bin Hamad bin Isa Al Jalifa",
+        "wikidata": "Q58140",
         "source": "https://es.wikipedia.org/wiki/Anexo:Jefes_de_Estado_y_de_Gobierno_actuales"
       },
       "geometry": {
@@ -6295,6 +6355,9 @@
         },
         "bio": "Es presidente de Bangladés desde agosto de 2026.",
         "wikiUrl": "https://es.wikipedia.org/wiki/Mirza_Fakhrul_Islam_Alamgir",
+        "wikiTitle": "Mirza Fakhrul Islam Alamgir",
+        "wikidata": "Q6874839",
+        "party": "Partido Nacionalista de Bangladés",
         "source": "https://es.wikipedia.org/wiki/Anexo:Jefes_de_Estado_y_de_Gobierno_actuales"
       },
       "geometry": {
@@ -6324,6 +6387,9 @@
         },
         "bio": "Es primer ministro de Bangladés desde febrero de 2026.",
         "wikiUrl": "https://es.wikipedia.org/wiki/Tarique_Rahman",
+        "wikiTitle": "Tarique Rahman",
+        "wikidata": "Q7686199",
+        "party": "Partido Nacionalista de Bangladés",
         "source": "https://es.wikipedia.org/wiki/Anexo:Jefes_de_Estado_y_de_Gobierno_actuales"
       },
       "geometry": {
@@ -6353,6 +6419,9 @@
         },
         "bio": "Es presidente de Barbados desde noviembre de 2025.",
         "wikiUrl": "https://es.wikipedia.org/wiki/Jeffrey_Bostic",
+        "wikiTitle": "Jeffrey Bostic",
+        "wikidata": "Q107718230",
+        "party": "Partido Laborista de Barbados",
         "source": "https://es.wikipedia.org/wiki/Anexo:Jefes_de_Estado_y_de_Gobierno_actuales"
       },
       "geometry": {
@@ -6382,6 +6451,9 @@
         },
         "bio": "Es primera ministra de Barbados desde mayo de 2018.",
         "wikiUrl": "https://es.wikipedia.org/wiki/Mia_Mottley",
+        "wikiTitle": "Mia Mottley",
+        "wikidata": "Q6827147",
+        "party": "Partido Laborista de Barbados",
         "source": "https://es.wikipedia.org/wiki/Anexo:Jefes_de_Estado_y_de_Gobierno_actuales"
       },
       "geometry": {
@@ -6411,6 +6483,9 @@
         },
         "bio": "Es primer ministro de Bélgica desde febrero de 2025.",
         "wikiUrl": "https://es.wikipedia.org/wiki/Bart_De_Wever",
+        "wikiTitle": "Bart De Wever",
+        "wikidata": "Q336599",
+        "party": "Unión Popular",
         "source": "https://es.wikipedia.org/wiki/Anexo:Jefes_de_Estado_y_de_Gobierno_actuales"
       },
       "geometry": {
@@ -6440,6 +6515,8 @@
         },
         "bio": "Es rey de Belice desde septiembre de 2022.",
         "wikiUrl": "https://es.wikipedia.org/wiki/Carlos_del_Reino_Unido",
+        "wikiTitle": "Carlos del Reino Unido",
+        "wikidata": "Q43274",
         "source": "https://es.wikipedia.org/wiki/Anexo:Jefes_de_Estado_y_de_Gobierno_actuales"
       },
       "geometry": {
@@ -6469,6 +6546,9 @@
         },
         "bio": "Es primer ministro de Belice desde noviembre de 2020.",
         "wikiUrl": "https://es.wikipedia.org/wiki/Johnny_Brice%C3%B1o",
+        "wikiTitle": "Johnny Briceño",
+        "wikidata": "Q6266369",
+        "party": "Partido Unido del Pueblo",
         "source": "https://es.wikipedia.org/wiki/Anexo:Jefes_de_Estado_y_de_Gobierno_actuales"
       },
       "geometry": {
@@ -6498,6 +6578,8 @@
         },
         "bio": "Es presidente de Benín desde mayo de 2026.",
         "wikiUrl": "https://es.wikipedia.org/wiki/Romuald_Wadagni",
+        "wikiTitle": "Romuald Wadagni",
+        "wikidata": "Q24951128",
         "source": "https://es.wikipedia.org/wiki/Anexo:Jefes_de_Estado_y_de_Gobierno_actuales"
       },
       "geometry": {
@@ -6527,6 +6609,8 @@
         },
         "bio": "Es primer ministro de Bielorrusia desde marzo de 2025.",
         "wikiUrl": "https://es.wikipedia.org/wiki/Aleksandr_Turchin",
+        "wikiTitle": "Aleksandr Turchin",
+        "wikidata": "Q56235580",
         "source": "https://es.wikipedia.org/wiki/Anexo:Jefes_de_Estado_y_de_Gobierno_actuales"
       },
       "geometry": {
@@ -6556,6 +6640,9 @@
         },
         "bio": "Es presidente de Birmania desde julio de 2024.",
         "wikiUrl": "https://es.wikipedia.org/wiki/Min_Aung_Hlaing",
+        "wikiTitle": "Min Aung Hlaing",
+        "wikidata": "Q3462649",
+        "party": "Partido de la Unión, la Solidaridad y el Desarrollo",
         "source": "https://es.wikipedia.org/wiki/Anexo:Jefes_de_Estado_y_de_Gobierno_actuales"
       },
       "geometry": {
@@ -6585,6 +6672,9 @@
         },
         "bio": "Es presidente de Botsuana desde noviembre de 2024.",
         "wikiUrl": "https://es.wikipedia.org/wiki/Duma_Boko",
+        "wikiTitle": "Duma Boko",
+        "wikidata": "Q18618881",
+        "party": "Paraguas para el Cambio Democrático",
         "source": "https://es.wikipedia.org/wiki/Anexo:Jefes_de_Estado_y_de_Gobierno_actuales"
       },
       "geometry": {
@@ -6592,35 +6682,6 @@
         "coordinates": [
           25.908611111,
           -24.656944444
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "leader-bn-hassanal-bolkiah",
-      "properties": {
-        "name": "Hassanal Bolkiah",
-        "leader": "Hassanal Bolkiah",
-        "country": "Brunéi",
-        "role": "Sultán y primer ministro",
-        "roleGroup": "Monarquía",
-        "continent": "Asia",
-        "flag": "🇧🇳",
-        "inOfficeSince": "1984-01-01",
-        "temporal": {
-          "range": {
-            "from": "1984-01-01"
-          }
-        },
-        "bio": "Es sultán y primer ministro de Brunéi desde enero de 1984.",
-        "wikiUrl": "https://es.wikipedia.org/wiki/Hassanal_Bolkiah",
-        "source": "https://es.wikipedia.org/wiki/Anexo:Jefes_de_Estado_y_de_Gobierno_actuales"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          114.916666666,
-          4.916666666
         ]
       }
     },
@@ -6643,6 +6704,8 @@
         },
         "bio": "Es presidente del Movimiento Patriótico de Salvaguarda y Restauración de Burkina Faso desde septiembre de 2022.",
         "wikiUrl": "https://es.wikipedia.org/wiki/Ibrahim_Traore",
+        "wikiTitle": "Ibrahim Traore",
+        "wikidata": "Q114341246",
         "source": "https://es.wikipedia.org/wiki/Anexo:Jefes_de_Estado_y_de_Gobierno_actuales"
       },
       "geometry": {
@@ -6672,6 +6735,8 @@
         },
         "bio": "Es primer ministro interino de Burkina Faso desde diciembre de 2024.",
         "wikiUrl": "https://es.wikipedia.org/wiki/Jean_Emmanuel_Ou%C3%A9draogo",
+        "wikiTitle": "Jean Emmanuel Ouédraogo",
+        "wikidata": "Q116056730",
         "source": "https://es.wikipedia.org/wiki/Anexo:Jefes_de_Estado_y_de_Gobierno_actuales"
       },
       "geometry": {
@@ -6701,6 +6766,9 @@
         },
         "bio": "Es presidente de Burundi desde junio de 2020.",
         "wikiUrl": "https://es.wikipedia.org/wiki/%C3%89variste_Ndayishimiye",
+        "wikiTitle": "Évariste Ndayishimiye",
+        "wikidata": "Q27329764",
+        "party": "Consejo Nacional para la Defensa de la Democracia - Fuerzas para la Defensa de la Democracia",
         "source": "https://es.wikipedia.org/wiki/Anexo:Jefes_de_Estado_y_de_Gobierno_actuales"
       },
       "geometry": {
@@ -6730,6 +6798,8 @@
         },
         "bio": "Es primer ministro de Burundi desde agosto de 2025.",
         "wikiUrl": "https://es.wikipedia.org/wiki/Nestor_Ntahontuye",
+        "wikiTitle": "Nestor Ntahontuye",
+        "wikidata": "Q135650664",
         "source": "https://es.wikipedia.org/wiki/Anexo:Jefes_de_Estado_y_de_Gobierno_actuales"
       },
       "geometry": {
@@ -6759,6 +6829,8 @@
         },
         "bio": "Es rey de Bután desde noviembre de 2008.",
         "wikiUrl": "https://es.wikipedia.org/wiki/Jigme_Khesar_Namgyel_Wangchuck",
+        "wikiTitle": "Jigme Khesar Namgyel Wangchuck",
+        "wikidata": "Q57376",
         "source": "https://es.wikipedia.org/wiki/Anexo:Jefes_de_Estado_y_de_Gobierno_actuales"
       },
       "geometry": {
@@ -6788,6 +6860,9 @@
         },
         "bio": "Es primer ministro de Bután desde enero de 2024.",
         "wikiUrl": "https://es.wikipedia.org/wiki/Tshering_Tobgay",
+        "wikiTitle": "Tshering Tobgay",
+        "wikidata": "Q7849613",
+        "party": "Partido Democrático del Pueblo",
         "source": "https://es.wikipedia.org/wiki/Anexo:Jefes_de_Estado_y_de_Gobierno_actuales"
       },
       "geometry": {
@@ -6817,6 +6892,9 @@
         },
         "bio": "Es presidente de Cabo Verde desde noviembre de 2021.",
         "wikiUrl": "https://es.wikipedia.org/wiki/Jos%C3%A9_Maria_Neves",
+        "wikiTitle": "José Maria Neves",
+        "wikidata": "Q57649",
+        "party": "Partido Africano de la Independencia de Cabo Verde",
         "source": "https://es.wikipedia.org/wiki/Anexo:Jefes_de_Estado_y_de_Gobierno_actuales"
       },
       "geometry": {
@@ -6846,6 +6924,9 @@
         },
         "bio": "Es primer ministro de Cabo Verde desde junio de 2026.",
         "wikiUrl": "https://es.wikipedia.org/wiki/Francisco_Carvalho",
+        "wikiTitle": "Francisco Carvalho",
+        "wikidata": "Q139594211",
+        "party": "Partido Africano de la Independencia de Cabo Verde",
         "source": "https://es.wikipedia.org/wiki/Anexo:Jefes_de_Estado_y_de_Gobierno_actuales"
       },
       "geometry": {
@@ -6875,6 +6956,8 @@
         },
         "bio": "Es rey de Camboya desde octubre de 2004.",
         "wikiUrl": "https://es.wikipedia.org/wiki/Norodom_Sihamon%C3%AD",
+        "wikiTitle": "Norodom Sihamoní",
+        "wikidata": "Q57319",
         "source": "https://es.wikipedia.org/wiki/Anexo:Jefes_de_Estado_y_de_Gobierno_actuales"
       },
       "geometry": {
@@ -6904,6 +6987,9 @@
         },
         "bio": "Es primer ministro de Camboya desde agosto de 2023.",
         "wikiUrl": "https://es.wikipedia.org/wiki/Hun_Manet",
+        "wikiTitle": "Hun Manet",
+        "wikidata": "Q13024351",
+        "party": "Partido Popular de Camboya",
         "source": "https://es.wikipedia.org/wiki/Anexo:Jefes_de_Estado_y_de_Gobierno_actuales"
       },
       "geometry": {
@@ -6933,6 +7019,9 @@
         },
         "bio": "Es presidente de Camerún desde noviembre de 1982.",
         "wikiUrl": "https://es.wikipedia.org/wiki/Paul_Biya",
+        "wikiTitle": "Paul Biya",
+        "wikidata": "Q57272",
+        "party": "Movimiento Democrático del Pueblo Camerunés",
         "source": "https://es.wikipedia.org/wiki/Anexo:Jefes_de_Estado_y_de_Gobierno_actuales"
       },
       "geometry": {
@@ -6962,6 +7051,9 @@
         },
         "bio": "Es primer ministro de Camerún desde enero de 2019.",
         "wikiUrl": "https://es.wikipedia.org/wiki/Joseph_Dion_Ngute",
+        "wikiTitle": "Joseph Dion Ngute",
+        "wikidata": "Q60441515",
+        "party": "Movimiento Democrático del Pueblo Camerunés",
         "source": "https://es.wikipedia.org/wiki/Anexo:Jefes_de_Estado_y_de_Gobierno_actuales"
       },
       "geometry": {
@@ -6991,6 +7083,8 @@
         },
         "bio": "Es rey de Canadá desde septiembre de 2022.",
         "wikiUrl": "https://es.wikipedia.org/wiki/Carlos_del_Reino_Unido",
+        "wikiTitle": "Carlos del Reino Unido",
+        "wikidata": "Q43274",
         "source": "https://es.wikipedia.org/wiki/Anexo:Jefes_de_Estado_y_de_Gobierno_actuales"
       },
       "geometry": {
@@ -7020,6 +7114,9 @@
         },
         "bio": "Es primer ministro de Catar desde marzo de 2023.",
         "wikiUrl": "https://es.wikipedia.org/wiki/Mohammed_bin_Abdulrahman_Al_Thani",
+        "wikiTitle": "Mohammed bin Abdulrahman Al Thani",
+        "wikidata": "Q23020336",
+        "party": "político independiente",
         "source": "https://es.wikipedia.org/wiki/Anexo:Jefes_de_Estado_y_de_Gobierno_actuales"
       },
       "geometry": {
@@ -7049,6 +7146,9 @@
         },
         "bio": "Es presidente de Chad desde abril de 2021.",
         "wikiUrl": "https://es.wikipedia.org/wiki/Mahamat_D%C3%A9by",
+        "wikiTitle": "Mahamat Déby",
+        "wikidata": "Q16206405",
+        "party": "Movimiento de Salvación Patriótica",
         "source": "https://es.wikipedia.org/wiki/Anexo:Jefes_de_Estado_y_de_Gobierno_actuales"
       },
       "geometry": {
@@ -7078,6 +7178,9 @@
         },
         "bio": "Es primer ministro de Chad desde mayo de 2024.",
         "wikiUrl": "https://es.wikipedia.org/wiki/Allamaye_Halina",
+        "wikiTitle": "Allamaye Halina",
+        "wikidata": "Q126086566",
+        "party": "político independiente",
         "source": "https://es.wikipedia.org/wiki/Anexo:Jefes_de_Estado_y_de_Gobierno_actuales"
       },
       "geometry": {
@@ -7107,6 +7210,9 @@
         },
         "bio": "Es primer ministro de China desde marzo de 2023.",
         "wikiUrl": "https://es.wikipedia.org/wiki/Li_Qiang",
+        "wikiTitle": "Li Qiang",
+        "wikidata": "Q4414390",
+        "party": "Partido Comunista de China",
         "source": "https://es.wikipedia.org/wiki/Anexo:Jefes_de_Estado_y_de_Gobierno_actuales"
       },
       "geometry": {
@@ -7136,6 +7242,8 @@
         },
         "bio": "Es presidente de Chipre desde febrero de 2023.",
         "wikiUrl": "https://es.wikipedia.org/wiki/N%C3%ADkos_Christodoul%C3%ADdis",
+        "wikiTitle": "Níkos Christodoulídis",
+        "wikidata": "Q48905549",
         "source": "https://es.wikipedia.org/wiki/Anexo:Jefes_de_Estado_y_de_Gobierno_actuales"
       },
       "geometry": {
@@ -7165,6 +7273,9 @@
         },
         "bio": "Es presidente de Comoras desde mayo de 2019.",
         "wikiUrl": "https://es.wikipedia.org/wiki/Azali_Assoumani",
+        "wikiTitle": "Azali Assoumani",
+        "wikidata": "Q515602",
+        "party": "Convention for the Renewal of the Comoros",
         "source": "https://es.wikipedia.org/wiki/Anexo:Jefes_de_Estado_y_de_Gobierno_actuales"
       },
       "geometry": {
@@ -7194,6 +7305,9 @@
         },
         "bio": "Es primer ministro de Corea del Norte desde diciembre de 2024.",
         "wikiUrl": "https://es.wikipedia.org/wiki/Pak_Thae-song",
+        "wikiTitle": "Pak Thae-song",
+        "wikidata": "Q16905281",
+        "party": "Partido del Trabajo de Corea",
         "source": "https://es.wikipedia.org/wiki/Anexo:Jefes_de_Estado_y_de_Gobierno_actuales"
       },
       "geometry": {
@@ -7223,6 +7337,9 @@
         },
         "bio": "Es primera ministra de Corea del Sur desde julio de 2026.",
         "wikiUrl": "https://es.wikipedia.org/wiki/Han_Seong-sook",
+        "wikiTitle": "Han Seong-sook",
+        "wikidata": "Q55082182",
+        "party": "político independiente",
         "source": "https://es.wikipedia.org/wiki/Anexo:Jefes_de_Estado_y_de_Gobierno_actuales"
       },
       "geometry": {
@@ -7252,6 +7369,9 @@
         },
         "bio": "Es presidente de Costa de Marfil desde diciembre de 2010.",
         "wikiUrl": "https://es.wikipedia.org/wiki/Alassane_Ouattara",
+        "wikiTitle": "Alassane Ouattara",
+        "wikidata": "Q57413",
+        "party": "Partido Demócrata de Costa de Marfil",
         "source": "https://es.wikipedia.org/wiki/Anexo:Jefes_de_Estado_y_de_Gobierno_actuales"
       },
       "geometry": {
@@ -7281,6 +7401,8 @@
         },
         "bio": "Es primer ministro de Costa de Marfil desde octubre de 2023.",
         "wikiUrl": "https://es.wikipedia.org/wiki/Robert_Beugr%C3%A9_Mamb%C3%A9",
+        "wikiTitle": "Robert Beugré Mambé",
+        "wikidata": "Q3434569",
         "source": "https://es.wikipedia.org/wiki/Anexo:Jefes_de_Estado_y_de_Gobierno_actuales"
       },
       "geometry": {
@@ -7310,6 +7432,9 @@
         },
         "bio": "Es presidente de Costa Rica desde mayo de 2026.",
         "wikiUrl": "https://es.wikipedia.org/wiki/Laura_Fern%C3%A1ndez_Delgado",
+        "wikiTitle": "Laura Fernández Delgado",
+        "wikidata": "Q114705150",
+        "party": "Partido Pueblo Soberano",
         "source": "https://es.wikipedia.org/wiki/Anexo:Jefes_de_Estado_y_de_Gobierno_actuales"
       },
       "geometry": {
@@ -7339,6 +7464,9 @@
         },
         "bio": "Es primer ministro de Croacia desde octubre de 2016.",
         "wikiUrl": "https://es.wikipedia.org/wiki/Andrej_Plenkovi%C4%87",
+        "wikiTitle": "Andrej Plenković",
+        "wikidata": "Q11685764",
+        "party": "Unión Democrática Croata",
         "source": "https://es.wikipedia.org/wiki/Anexo:Jefes_de_Estado_y_de_Gobierno_actuales"
       },
       "geometry": {
@@ -7368,6 +7496,9 @@
         },
         "bio": "Es primer ministro de Cuba desde diciembre de 2019.",
         "wikiUrl": "https://es.wikipedia.org/wiki/Manuel_Marrero",
+        "wikiTitle": "Manuel Marrero",
+        "wikidata": "Q79358625",
+        "party": "Partido Comunista de Cuba",
         "source": "https://es.wikipedia.org/wiki/Anexo:Jefes_de_Estado_y_de_Gobierno_actuales"
       },
       "geometry": {
@@ -7397,6 +7528,9 @@
         },
         "bio": "Es primera ministra de Dinamarca desde junio de 2019.",
         "wikiUrl": "https://es.wikipedia.org/wiki/Mette_Frederiksen",
+        "wikiTitle": "Mette Frederiksen",
+        "wikidata": "Q5015",
+        "party": "Socialdemócratas",
         "source": "https://es.wikipedia.org/wiki/Anexo:Jefes_de_Estado_y_de_Gobierno_actuales"
       },
       "geometry": {
@@ -7426,6 +7560,9 @@
         },
         "bio": "Es presidente de Dominica desde octubre de 2023.",
         "wikiUrl": "https://es.wikipedia.org/wiki/Sylvanie_Burton",
+        "wikiTitle": "Sylvanie Burton",
+        "wikidata": "Q122208779",
+        "party": "Partido Laborista de Dominica",
         "source": "https://es.wikipedia.org/wiki/Anexo:Jefes_de_Estado_y_de_Gobierno_actuales"
       },
       "geometry": {
@@ -7455,6 +7592,9 @@
         },
         "bio": "Es primer ministro de Dominica desde enero de 2004.",
         "wikiUrl": "https://es.wikipedia.org/wiki/Roosevelt_Skerrit",
+        "wikiTitle": "Roosevelt Skerrit",
+        "wikidata": "Q57823",
+        "party": "Partido Laborista de Dominica",
         "source": "https://es.wikipedia.org/wiki/Anexo:Jefes_de_Estado_y_de_Gobierno_actuales"
       },
       "geometry": {
@@ -7484,6 +7624,9 @@
         },
         "bio": "Es primer ministro de Egipto desde junio de 2018.",
         "wikiUrl": "https://es.wikipedia.org/wiki/Mostaf%C3%A1_Madbuli",
+        "wikiTitle": "Mostafá Madbuli",
+        "wikidata": "Q54901515",
+        "party": "político independiente",
         "source": "https://es.wikipedia.org/wiki/Anexo:Jefes_de_Estado_y_de_Gobierno_actuales"
       },
       "geometry": {
@@ -7513,6 +7656,8 @@
         },
         "bio": "Es primer ministro jeque de Emiratos Árabes Unidos desde febrero de 2006.",
         "wikiUrl": "https://es.wikipedia.org/wiki/Mohamed_bin_Rashid_Al_Maktum",
+        "wikiTitle": "Mohamed bin Rashid Al Maktum",
+        "wikidata": "Q57655",
         "source": "https://es.wikipedia.org/wiki/Anexo:Jefes_de_Estado_y_de_Gobierno_actuales"
       },
       "geometry": {
@@ -7542,6 +7687,9 @@
         },
         "bio": "Es presidente de Eritrea desde mayo de 1993.",
         "wikiUrl": "https://es.wikipedia.org/wiki/Isaias_Afwerki",
+        "wikiTitle": "Isaias Afwerki",
+        "wikidata": "Q57348",
+        "party": "Frente Popular por la Democracia y la Justicia",
         "source": "https://es.wikipedia.org/wiki/Anexo:Jefes_de_Estado_y_de_Gobierno_actuales"
       },
       "geometry": {
@@ -7571,6 +7719,9 @@
         },
         "bio": "Es presidente de Eslovaquia desde junio de 2024.",
         "wikiUrl": "https://es.wikipedia.org/wiki/Peter_Pellegrini",
+        "wikiTitle": "Peter Pellegrini",
+        "wikidata": "Q17330556",
+        "party": "Voz - Socialdemocracia",
         "source": "https://es.wikipedia.org/wiki/Anexo:Jefes_de_Estado_y_de_Gobierno_actuales"
       },
       "geometry": {
@@ -7600,6 +7751,9 @@
         },
         "bio": "Es primer ministro de Eslovaquia desde octubre de 2023.",
         "wikiUrl": "https://es.wikipedia.org/wiki/Robert_Fico",
+        "wikiTitle": "Robert Fico",
+        "wikidata": "Q57606",
+        "party": "Dirección-Socialdemocracia",
         "source": "https://es.wikipedia.org/wiki/Anexo:Jefes_de_Estado_y_de_Gobierno_actuales"
       },
       "geometry": {
@@ -7629,6 +7783,9 @@
         },
         "bio": "Es presidenta de Eslovenia desde diciembre de 2022.",
         "wikiUrl": "https://es.wikipedia.org/wiki/Nata%C5%A1a_Pirc_Musar",
+        "wikiTitle": "Nataša Pirc Musar",
+        "wikidata": "Q12797332",
+        "party": "político independiente",
         "source": "https://es.wikipedia.org/wiki/Anexo:Jefes_de_Estado_y_de_Gobierno_actuales"
       },
       "geometry": {
@@ -7658,6 +7815,9 @@
         },
         "bio": "Es primer ministro de Eslovenia desde mayo de 2026.",
         "wikiUrl": "https://es.wikipedia.org/wiki/Janez_Jan%C5%A1a",
+        "wikiTitle": "Janez Janša",
+        "wikidata": "Q57627",
+        "party": "Partido Demócrata Esloveno",
         "source": "https://es.wikipedia.org/wiki/Anexo:Jefes_de_Estado_y_de_Gobierno_actuales"
       },
       "geometry": {
@@ -7687,6 +7847,8 @@
         },
         "bio": "Es presidenta de Estonia desde octubre de 2026.",
         "wikiUrl": "https://es.wikipedia.org/wiki/%C3%9Clle_Madise",
+        "wikiTitle": "Ülle Madise",
+        "wikidata": "Q16407395",
         "source": "https://es.wikipedia.org/wiki/Anexo:Jefes_de_Estado_y_de_Gobierno_actuales"
       },
       "geometry": {
@@ -7716,6 +7878,9 @@
         },
         "bio": "Es primer ministro de Estonia desde julio de 2024.",
         "wikiUrl": "https://es.wikipedia.org/wiki/Kristen_Michal",
+        "wikiTitle": "Kristen Michal",
+        "wikidata": "Q1789192",
+        "party": "Partido Reformista Estonio",
         "source": "https://es.wikipedia.org/wiki/Anexo:Jefes_de_Estado_y_de_Gobierno_actuales"
       },
       "geometry": {
@@ -7745,6 +7910,8 @@
         },
         "bio": "Es presidente de Etiopía desde octubre de 2024.",
         "wikiUrl": "https://es.wikipedia.org/wiki/Taye_Atske_Selassie",
+        "wikiTitle": "Taye Atske Selassie",
+        "wikidata": "Q124831090",
         "source": "https://es.wikipedia.org/wiki/Anexo:Jefes_de_Estado_y_de_Gobierno_actuales"
       },
       "geometry": {
@@ -7774,6 +7941,9 @@
         },
         "bio": "Es primer ministro de Finlandia desde junio de 2023.",
         "wikiUrl": "https://es.wikipedia.org/wiki/Petteri_Orpo",
+        "wikiTitle": "Petteri Orpo",
+        "wikidata": "Q6029546",
+        "party": "Coalición Nacional",
         "source": "https://es.wikipedia.org/wiki/Anexo:Jefes_de_Estado_y_de_Gobierno_actuales"
       },
       "geometry": {
@@ -7803,6 +7973,9 @@
         },
         "bio": "Es presidente de Fiyi desde noviembre de 2024.",
         "wikiUrl": "https://es.wikipedia.org/wiki/Naiqama_Lalabalavu",
+        "wikiTitle": "Naiqama Lalabalavu",
+        "wikidata": "Q6959729",
+        "party": "Partido Liberal Socialdemócrata",
         "source": "https://es.wikipedia.org/wiki/Anexo:Jefes_de_Estado_y_de_Gobierno_actuales"
       },
       "geometry": {
@@ -7832,6 +8005,9 @@
         },
         "bio": "Es primer ministro de Francia desde septiembre de 2025.",
         "wikiUrl": "https://es.wikipedia.org/wiki/S%C3%A9bastien_Lecornu",
+        "wikiTitle": "Sébastien Lecornu",
+        "wikidata": "Q20089181",
+        "party": "Renacimiento",
         "source": "https://es.wikipedia.org/wiki/Anexo:Jefes_de_Estado_y_de_Gobierno_actuales"
       },
       "geometry": {
@@ -7861,6 +8037,9 @@
         },
         "bio": "Es presidente de Gabón desde agosto de 2023.",
         "wikiUrl": "https://es.wikipedia.org/wiki/Brice_Clotaire_Oligui_Nguema",
+        "wikiTitle": "Brice Clotaire Oligui Nguema",
+        "wikidata": "Q122067521",
+        "party": "Unión Democrática de Constructores",
         "source": "https://es.wikipedia.org/wiki/Anexo:Jefes_de_Estado_y_de_Gobierno_actuales"
       },
       "geometry": {
@@ -7890,6 +8069,9 @@
         },
         "bio": "Es presidente de Gambia desde enero de 2017.",
         "wikiUrl": "https://es.wikipedia.org/wiki/Adama_Barrow",
+        "wikiTitle": "Adama Barrow",
+        "wikidata": "Q27917049",
+        "party": "Partido Nacional del Pueblo (Gambia)",
         "source": "https://es.wikipedia.org/wiki/Anexo:Jefes_de_Estado_y_de_Gobierno_actuales"
       },
       "geometry": {
@@ -7919,6 +8101,9 @@
         },
         "bio": "Es presidente de Georgia desde diciembre de 2024.",
         "wikiUrl": "https://es.wikipedia.org/wiki/M%C3%ADjeil_Kavelashvili",
+        "wikiTitle": "Míjeil Kavelashvili",
+        "wikidata": "Q711893",
+        "party": "Poder Popular (Georgia)",
         "source": "https://es.wikipedia.org/wiki/Anexo:Jefes_de_Estado_y_de_Gobierno_actuales"
       },
       "geometry": {
@@ -7948,6 +8133,9 @@
         },
         "bio": "Es primer ministro de Georgia desde febrero de 2024.",
         "wikiUrl": "https://es.wikipedia.org/wiki/Irakli_Kobajidze",
+        "wikiTitle": "Irakli Kobajidze",
+        "wikidata": "Q27885302",
+        "party": "Sueño Georgiano",
         "source": "https://es.wikipedia.org/wiki/Anexo:Jefes_de_Estado_y_de_Gobierno_actuales"
       },
       "geometry": {
@@ -7977,6 +8165,9 @@
         },
         "bio": "Es presidente de Ghana desde enero de 2025.",
         "wikiUrl": "https://es.wikipedia.org/wiki/John_Mahama",
+        "wikiTitle": "John Mahama",
+        "wikidata": "Q50678",
+        "party": "Congreso Nacional Democrático",
         "source": "https://es.wikipedia.org/wiki/Anexo:Jefes_de_Estado_y_de_Gobierno_actuales"
       },
       "geometry": {
@@ -8006,6 +8197,9 @@
         },
         "bio": "Es presidente de Grecia desde marzo de 2025.",
         "wikiUrl": "https://es.wikipedia.org/wiki/Konstant%C3%ADnos_Taso%C3%BAlas",
+        "wikiTitle": "Konstantínos Tasoúlas",
+        "wikidata": "Q20995518",
+        "party": "Nueva Democracia",
         "source": "https://es.wikipedia.org/wiki/Anexo:Jefes_de_Estado_y_de_Gobierno_actuales"
       },
       "geometry": {
@@ -8035,6 +8229,8 @@
         },
         "bio": "Es rey de Granada desde septiembre de 2022.",
         "wikiUrl": "https://es.wikipedia.org/wiki/Carlos_del_Reino_Unido",
+        "wikiTitle": "Carlos del Reino Unido",
+        "wikidata": "Q43274",
         "source": "https://es.wikipedia.org/wiki/Anexo:Jefes_de_Estado_y_de_Gobierno_actuales"
       },
       "geometry": {
@@ -8064,6 +8260,9 @@
         },
         "bio": "Es primer ministro de Granada desde junio de 2022.",
         "wikiUrl": "https://es.wikipedia.org/wiki/Dickon_Mitchell",
+        "wikiTitle": "Dickon Mitchell",
+        "wikidata": "Q112679881",
+        "party": "Congreso Nacional Democrático",
         "source": "https://es.wikipedia.org/wiki/Anexo:Jefes_de_Estado_y_de_Gobierno_actuales"
       },
       "geometry": {
@@ -8093,6 +8292,8 @@
         },
         "bio": "Es presidente del Comité Nacional de Reconciliación y Desarrollo de Guinea desde octubre de 2021.",
         "wikiUrl": "https://es.wikipedia.org/wiki/Mamady_Doumbouya",
+        "wikiTitle": "Mamady Doumbouya",
+        "wikidata": "Q108418519",
         "source": "https://es.wikipedia.org/wiki/Anexo:Jefes_de_Estado_y_de_Gobierno_actuales"
       },
       "geometry": {
@@ -8122,6 +8323,9 @@
         },
         "bio": "Es primer ministro de Guinea desde febrero de 2024.",
         "wikiUrl": "https://es.wikipedia.org/wiki/Bah_Oury",
+        "wikiTitle": "Bah Oury",
+        "wikidata": "Q22209348",
+        "party": "Q124254489",
         "source": "https://es.wikipedia.org/wiki/Anexo:Jefes_de_Estado_y_de_Gobierno_actuales"
       },
       "geometry": {
@@ -8151,6 +8355,8 @@
         },
         "bio": "Es presidente de Transición del Alto Mando Militar para el Restablecimiento de la Seguridad Nacional y el Orden Público de Guinea-Bisáu desde noviembre de 2025.",
         "wikiUrl": "https://es.wikipedia.org/wiki/Horta_Inta-A_Na_Man",
+        "wikiTitle": "Horta Inta-A Na Man",
+        "wikidata": "Q137049690",
         "source": "https://es.wikipedia.org/wiki/Anexo:Jefes_de_Estado_y_de_Gobierno_actuales"
       },
       "geometry": {
@@ -8180,6 +8386,9 @@
         },
         "bio": "Es presidente de Guinea Ecuatorial desde agosto de 1979.",
         "wikiUrl": "https://es.wikipedia.org/wiki/Teodoro_Obiang_Nguema",
+        "wikiTitle": "Teodoro Obiang Nguema",
+        "wikidata": "Q57385",
+        "party": "Partido Único Nacional de los Trabajadores",
         "source": "https://es.wikipedia.org/wiki/Anexo:Jefes_de_Estado_y_de_Gobierno_actuales"
       },
       "geometry": {
@@ -8209,6 +8418,8 @@
         },
         "bio": "Es primer ministro de Guinea Ecuatorial desde agosto de 2024.",
         "wikiUrl": "https://es.wikipedia.org/wiki/Manuel_Osa_Nsue_Nsua",
+        "wikiTitle": "Manuel Osa Nsue Nsua",
+        "wikidata": "Q129263796",
         "source": "https://es.wikipedia.org/wiki/Anexo:Jefes_de_Estado_y_de_Gobierno_actuales"
       },
       "geometry": {
@@ -8238,6 +8449,9 @@
         },
         "bio": "Es presidente de Guyana desde agosto de 2020.",
         "wikiUrl": "https://es.wikipedia.org/wiki/Irfaan_Ali",
+        "wikiTitle": "Irfaan Ali",
+        "wikidata": "Q64840184",
+        "party": "Partido Progresista del Pueblo",
         "source": "https://es.wikipedia.org/wiki/Anexo:Jefes_de_Estado_y_de_Gobierno_actuales"
       },
       "geometry": {
@@ -8267,6 +8481,9 @@
         },
         "bio": "Es primer ministro de Guyana desde agosto de 2020.",
         "wikiUrl": "https://es.wikipedia.org/wiki/Mark_Phillips_(pol%C3%ADtico)",
+        "wikiTitle": "Mark Phillips (político)",
+        "wikidata": "Q98053664",
+        "party": "Partido Progresista del Pueblo",
         "source": "https://es.wikipedia.org/wiki/Anexo:Jefes_de_Estado_y_de_Gobierno_actuales"
       },
       "geometry": {
@@ -8296,6 +8513,8 @@
         },
         "bio": "Es primer ministro interino de Haití desde noviembre de 2024.",
         "wikiUrl": "https://es.wikipedia.org/wiki/Alix_Didier_Fils-Aim%C3%A9",
+        "wikiTitle": "Alix Didier Fils-Aimé",
+        "wikidata": "Q131140314",
         "source": "https://es.wikipedia.org/wiki/Anexo:Jefes_de_Estado_y_de_Gobierno_actuales"
       },
       "geometry": {
@@ -8325,6 +8544,9 @@
         },
         "bio": "Es presidente de Honduras desde enero de 2026.",
         "wikiUrl": "https://es.wikipedia.org/wiki/Nasry_Asfura",
+        "wikiTitle": "Nasry Asfura",
+        "wikidata": "Q16146159",
+        "party": "Partido Nacional de Honduras",
         "source": "https://es.wikipedia.org/wiki/Anexo:Jefes_de_Estado_y_de_Gobierno_actuales"
       },
       "geometry": {
@@ -8354,6 +8576,9 @@
         },
         "bio": "Es presidente de Hungría desde agosto de 2026.",
         "wikiUrl": "https://es.wikipedia.org/wiki/Andr%C3%A1s_Baka",
+        "wikiTitle": "András Baka",
+        "wikidata": "Q788903",
+        "party": "Foro Democrático de Hungría",
         "source": "https://es.wikipedia.org/wiki/Anexo:Jefes_de_Estado_y_de_Gobierno_actuales"
       },
       "geometry": {
@@ -8383,6 +8608,9 @@
         },
         "bio": "Es presidenta de India desde julio de 2022.",
         "wikiUrl": "https://es.wikipedia.org/wiki/Draupadi_Murmu",
+        "wikiTitle": "Draupadi Murmu",
+        "wikidata": "Q19901232",
+        "party": "Partido Popular Indio",
         "source": "https://es.wikipedia.org/wiki/Anexo:Jefes_de_Estado_y_de_Gobierno_actuales"
       },
       "geometry": {
@@ -8412,6 +8640,9 @@
         },
         "bio": "Es presidente de Irak desde abril de 2026.",
         "wikiUrl": "https://es.wikipedia.org/wiki/Nizar_Amidi",
+        "wikiTitle": "Nizar Amidi",
+        "wikidata": "Q115579547",
+        "party": "Unión Patriótica del Kurdistán",
         "source": "https://es.wikipedia.org/wiki/Anexo:Jefes_de_Estado_y_de_Gobierno_actuales"
       },
       "geometry": {
@@ -8441,6 +8672,9 @@
         },
         "bio": "Es primer ministro de Irak desde octubre de 2022.",
         "wikiUrl": "https://es.wikipedia.org/wiki/Mohammed_Shia'_Al_Sudani",
+        "wikiTitle": "Mohammed Shia' Al Sudani",
+        "wikidata": "Q3700793",
+        "party": "Partido Islámico Dawa",
         "source": "https://es.wikipedia.org/wiki/Anexo:Jefes_de_Estado_y_de_Gobierno_actuales"
       },
       "geometry": {
@@ -8470,6 +8704,9 @@
         },
         "bio": "Es taoiseach de Irlanda desde enero de 2025.",
         "wikiUrl": "https://es.wikipedia.org/wiki/Miche%C3%A1l_Martin",
+        "wikiTitle": "Micheál Martin",
+        "wikidata": "Q920403",
+        "party": "Fianna Fáil",
         "source": "https://es.wikipedia.org/wiki/Anexo:Jefes_de_Estado_y_de_Gobierno_actuales"
       },
       "geometry": {
@@ -8499,6 +8736,9 @@
         },
         "bio": "Es primera ministra de Islandia desde diciembre de 2024.",
         "wikiUrl": "https://es.wikipedia.org/wiki/Kristr%C3%BAn_Frostad%C3%B3ttir",
+        "wikiTitle": "Kristrún Frostadóttir",
+        "wikidata": "Q108856371",
+        "party": "Alianza Socialdemócrata",
         "source": "https://es.wikipedia.org/wiki/Anexo:Jefes_de_Estado_y_de_Gobierno_actuales"
       },
       "geometry": {
@@ -8528,6 +8768,9 @@
         },
         "bio": "Es presidenta de Islas Marshall desde enero de 2024.",
         "wikiUrl": "https://es.wikipedia.org/wiki/Hilda_Heine",
+        "wikiTitle": "Hilda Heine",
+        "wikidata": "Q20090884",
+        "party": "político independiente",
         "source": "https://es.wikipedia.org/wiki/Anexo:Jefes_de_Estado_y_de_Gobierno_actuales"
       },
       "geometry": {
@@ -8557,6 +8800,8 @@
         },
         "bio": "Es rey de Islas Salomón desde septiembre de 2022.",
         "wikiUrl": "https://es.wikipedia.org/wiki/Carlos_del_Reino_Unido",
+        "wikiTitle": "Carlos del Reino Unido",
+        "wikidata": "Q43274",
         "source": "https://es.wikipedia.org/wiki/Anexo:Jefes_de_Estado_y_de_Gobierno_actuales"
       },
       "geometry": {
@@ -8586,6 +8831,8 @@
         },
         "bio": "Es primer ministro de Islas Salomón desde mayo de 2024.",
         "wikiUrl": "https://es.wikipedia.org/wiki/Jeremiah_Manele",
+        "wikiTitle": "Jeremiah Manele",
+        "wikidata": "Q6180897",
         "source": "https://es.wikipedia.org/wiki/Anexo:Jefes_de_Estado_y_de_Gobierno_actuales"
       },
       "geometry": {
@@ -8615,6 +8862,9 @@
         },
         "bio": "Es presidente de Israel desde junio de 2021.",
         "wikiUrl": "https://es.wikipedia.org/wiki/Isaac_Herzog",
+        "wikiTitle": "Isaac Herzog",
+        "wikidata": "Q983258",
+        "party": "Los Demócratas",
         "source": "https://es.wikipedia.org/wiki/Anexo:Jefes_de_Estado_y_de_Gobierno_actuales"
       },
       "geometry": {
@@ -8644,6 +8894,9 @@
         },
         "bio": "Es presidente de Italia desde febrero de 2015.",
         "wikiUrl": "https://es.wikipedia.org/wiki/Sergio_Mattarella",
+        "wikiTitle": "Sergio Mattarella",
+        "wikidata": "Q3956186",
+        "party": "político independiente",
         "source": "https://es.wikipedia.org/wiki/Anexo:Jefes_de_Estado_y_de_Gobierno_actuales"
       },
       "geometry": {
@@ -8673,6 +8926,8 @@
         },
         "bio": "Es rey de Jamaica desde septiembre de 2022.",
         "wikiUrl": "https://es.wikipedia.org/wiki/Carlos_del_Reino_Unido",
+        "wikiTitle": "Carlos del Reino Unido",
+        "wikidata": "Q43274",
         "source": "https://es.wikipedia.org/wiki/Anexo:Jefes_de_Estado_y_de_Gobierno_actuales"
       },
       "geometry": {
@@ -8702,6 +8957,9 @@
         },
         "bio": "Es primer ministro de Jamaica desde marzo de 2016.",
         "wikiUrl": "https://es.wikipedia.org/wiki/Andrew_Holness",
+        "wikiTitle": "Andrew Holness",
+        "wikidata": "Q505200",
+        "party": "Partido Laborista de Jamaica",
         "source": "https://es.wikipedia.org/wiki/Anexo:Jefes_de_Estado_y_de_Gobierno_actuales"
       },
       "geometry": {
@@ -8731,6 +8989,8 @@
         },
         "bio": "Es primer ministro de Jordania desde septiembre de 2024.",
         "wikiUrl": "https://es.wikipedia.org/wiki/Jafar_Hassan",
+        "wikiTitle": "Jafar Hassan",
+        "wikidata": "Q97011032",
         "source": "https://es.wikipedia.org/wiki/Anexo:Jefes_de_Estado_y_de_Gobierno_actuales"
       },
       "geometry": {
@@ -8760,6 +9020,9 @@
         },
         "bio": "Es presidente de Kazajistán desde marzo de 2019.",
         "wikiUrl": "https://es.wikipedia.org/wiki/Kassym-Jomart_Tokayev",
+        "wikiTitle": "Kassym-Jomart Tokayev",
+        "wikidata": "Q200881",
+        "party": "Amanat",
         "source": "https://es.wikipedia.org/wiki/Anexo:Jefes_de_Estado_y_de_Gobierno_actuales"
       },
       "geometry": {
@@ -8789,6 +9052,9 @@
         },
         "bio": "Es primer ministro de Kazajistán desde febrero de 2024.",
         "wikiUrl": "https://es.wikipedia.org/wiki/Olzhas_Bektenov",
+        "wikiTitle": "Olzhas Bektenov",
+        "wikidata": "Q124436646",
+        "party": "Amanat",
         "source": "https://es.wikipedia.org/wiki/Anexo:Jefes_de_Estado_y_de_Gobierno_actuales"
       },
       "geometry": {
@@ -8818,6 +9084,9 @@
         },
         "bio": "Es presidente de Kirguistán desde enero de 2021.",
         "wikiUrl": "https://es.wikipedia.org/wiki/Sadyr_Zhaparov",
+        "wikiTitle": "Sadyr Zhaparov",
+        "wikidata": "Q25597826",
+        "party": "Patriótico (partido político)",
         "source": "https://es.wikipedia.org/wiki/Anexo:Jefes_de_Estado_y_de_Gobierno_actuales"
       },
       "geometry": {
@@ -8847,6 +9116,8 @@
         },
         "bio": "Es presidente del Gabinete de Ministros de Kirguistán desde diciembre de 2024.",
         "wikiUrl": "https://es.wikipedia.org/wiki/Adylbek_Kasymaliev",
+        "wikiTitle": "Adylbek Kasymaliev",
+        "wikidata": "Q112703041",
         "source": "https://es.wikipedia.org/wiki/Anexo:Jefes_de_Estado_y_de_Gobierno_actuales"
       },
       "geometry": {
@@ -8876,6 +9147,9 @@
         },
         "bio": "Es presidente de Kiribati desde marzo de 2016.",
         "wikiUrl": "https://es.wikipedia.org/wiki/Taneti_Mamau",
+        "wikiTitle": "Taneti Mamau",
+        "wikidata": "Q23034482",
+        "party": "Tobwaan Kiribati Party",
         "source": "https://es.wikipedia.org/wiki/Anexo:Jefes_de_Estado_y_de_Gobierno_actuales"
       },
       "geometry": {
@@ -8905,6 +9179,8 @@
         },
         "bio": "Es emir jeque de Kuwait desde diciembre de 2023.",
         "wikiUrl": "https://es.wikipedia.org/wiki/Mishal_Al-Ahmad_Al-Jaber_Al-Sabah",
+        "wikiTitle": "Mishal Al-Ahmad Al-Jaber Al-Sabah",
+        "wikidata": "Q12243161",
         "source": "https://es.wikipedia.org/wiki/Anexo:Jefes_de_Estado_y_de_Gobierno_actuales"
       },
       "geometry": {
@@ -8934,6 +9210,8 @@
         },
         "bio": "Es primer ministro de Kuwait desde mayo de 2024.",
         "wikiUrl": "https://es.wikipedia.org/wiki/Ahmad_Al-Abdullah_Al-Sabah",
+        "wikiTitle": "Ahmad Al-Abdullah Al-Sabah",
+        "wikidata": "Q16151955",
         "source": "https://es.wikipedia.org/wiki/Anexo:Jefes_de_Estado_y_de_Gobierno_actuales"
       },
       "geometry": {
@@ -8963,6 +9241,9 @@
         },
         "bio": "Es presidente de Laos desde marzo de 2021.",
         "wikiUrl": "https://es.wikipedia.org/wiki/Thongloun_Sisoulith",
+        "wikiTitle": "Thongloun Sisoulith",
+        "wikidata": "Q58323",
+        "party": "Partido Popular Revolucionario de Laos",
         "source": "https://es.wikipedia.org/wiki/Anexo:Jefes_de_Estado_y_de_Gobierno_actuales"
       },
       "geometry": {
@@ -8992,6 +9273,8 @@
         },
         "bio": "Es primer ministro de Laos desde diciembre de 2022.",
         "wikiUrl": "https://es.wikipedia.org/wiki/Sonexay_Siphandone",
+        "wikiTitle": "Sonexay Siphandone",
+        "wikidata": "Q104914585",
         "source": "https://es.wikipedia.org/wiki/Anexo:Jefes_de_Estado_y_de_Gobierno_actuales"
       },
       "geometry": {
@@ -9021,6 +9304,8 @@
         },
         "bio": "Es rey de Lesoto desde enero de 1996.",
         "wikiUrl": "https://es.wikipedia.org/wiki/Letsie_III",
+        "wikiTitle": "Letsie III",
+        "wikidata": "Q57537",
         "source": "https://es.wikipedia.org/wiki/Anexo:Jefes_de_Estado_y_de_Gobierno_actuales"
       },
       "geometry": {
@@ -9050,6 +9335,9 @@
         },
         "bio": "Es primer ministro de Lesoto desde octubre de 2022.",
         "wikiUrl": "https://es.wikipedia.org/wiki/Sam_Matekane",
+        "wikiTitle": "Sam Matekane",
+        "wikidata": "Q114588964",
+        "party": "Revolution for Prosperity",
         "source": "https://es.wikipedia.org/wiki/Anexo:Jefes_de_Estado_y_de_Gobierno_actuales"
       },
       "geometry": {
@@ -9079,6 +9367,8 @@
         },
         "bio": "Es presidente de Letonia desde julio de 2023.",
         "wikiUrl": "https://es.wikipedia.org/wiki/Edgars_Rink%C4%93vi%C4%8Ds",
+        "wikiTitle": "Edgars Rinkēvičs",
+        "wikidata": "Q3047551",
         "source": "https://es.wikipedia.org/wiki/Anexo:Jefes_de_Estado_y_de_Gobierno_actuales"
       },
       "geometry": {
@@ -9108,6 +9398,9 @@
         },
         "bio": "Es primer ministro de Letonia desde mayo de 2026.",
         "wikiUrl": "https://es.wikipedia.org/wiki/Andris_Kulbergs",
+        "wikiTitle": "Andris Kulbergs",
+        "wikidata": "Q115604300",
+        "party": "político independiente",
         "source": "https://es.wikipedia.org/wiki/Anexo:Jefes_de_Estado_y_de_Gobierno_actuales"
       },
       "geometry": {
@@ -9137,6 +9430,8 @@
         },
         "bio": "Es presidente de Líbano desde enero de 2025.",
         "wikiUrl": "https://es.wikipedia.org/wiki/Joseph_Aoun",
+        "wikiTitle": "Joseph Aoun",
+        "wikidata": "Q29033962",
         "source": "https://es.wikipedia.org/wiki/Anexo:Jefes_de_Estado_y_de_Gobierno_actuales"
       },
       "geometry": {
@@ -9166,6 +9461,8 @@
         },
         "bio": "Es primer ministro de Líbano desde febrero de 2025.",
         "wikiUrl": "https://es.wikipedia.org/wiki/Nawaf_Salam",
+        "wikiTitle": "Nawaf Salam",
+        "wikidata": "Q638463",
         "source": "https://es.wikipedia.org/wiki/Anexo:Jefes_de_Estado_y_de_Gobierno_actuales"
       },
       "geometry": {
@@ -9195,6 +9492,9 @@
         },
         "bio": "Es presidente de Liberia desde enero de 2024.",
         "wikiUrl": "https://es.wikipedia.org/wiki/Joseph_Boakai",
+        "wikiTitle": "Joseph Boakai",
+        "wikidata": "Q2630483",
+        "party": "Partido de la Unidad",
         "source": "https://es.wikipedia.org/wiki/Anexo:Jefes_de_Estado_y_de_Gobierno_actuales"
       },
       "geometry": {
@@ -9224,6 +9524,9 @@
         },
         "bio": "Es presidente del Consejo Presidencial de Libia desde marzo de 2021.",
         "wikiUrl": "https://es.wikipedia.org/wiki/Mohamed_al-Menfi",
+        "wikiTitle": "Mohamed al-Menfi",
+        "wikidata": "Q105319610",
+        "party": "político independiente",
         "source": "https://es.wikipedia.org/wiki/Anexo:Jefes_de_Estado_y_de_Gobierno_actuales"
       },
       "geometry": {
@@ -9253,6 +9556,9 @@
         },
         "bio": "Es primer ministro de Libia desde marzo de 2021.",
         "wikiUrl": "https://es.wikipedia.org/wiki/Abdul_Hamid_Dbeibah",
+        "wikiTitle": "Abdul Hamid Dbeibah",
+        "wikidata": "Q105319569",
+        "party": "político independiente",
         "source": "https://es.wikipedia.org/wiki/Anexo:Jefes_de_Estado_y_de_Gobierno_actuales"
       },
       "geometry": {
@@ -9282,6 +9588,8 @@
         },
         "bio": "Es príncipe de Liechtenstein desde noviembre de 1989.",
         "wikiUrl": "https://es.wikipedia.org/wiki/Juan_Ad%C3%A1n_II_de_Liechtenstein",
+        "wikiTitle": "Juan Adán II de Liechtenstein",
+        "wikidata": "Q57454",
         "source": "https://es.wikipedia.org/wiki/Anexo:Jefes_de_Estado_y_de_Gobierno_actuales"
       },
       "geometry": {
@@ -9311,6 +9619,9 @@
         },
         "bio": "Es primera ministra de Liechtenstein desde abril de 2025.",
         "wikiUrl": "https://es.wikipedia.org/wiki/Brigitte_Haas",
+        "wikiTitle": "Brigitte Haas",
+        "wikidata": "Q129676165",
+        "party": "Unión Patriótica (Liechtenstein)",
         "source": "https://es.wikipedia.org/wiki/Anexo:Jefes_de_Estado_y_de_Gobierno_actuales"
       },
       "geometry": {
@@ -9340,6 +9651,9 @@
         },
         "bio": "Es presidente de Lituania desde julio de 2019.",
         "wikiUrl": "https://es.wikipedia.org/wiki/Gitanas_Naus%C4%97da",
+        "wikiTitle": "Gitanas Nausėda",
+        "wikidata": "Q9268379",
+        "party": "político independiente",
         "source": "https://es.wikipedia.org/wiki/Anexo:Jefes_de_Estado_y_de_Gobierno_actuales"
       },
       "geometry": {
@@ -9369,6 +9683,9 @@
         },
         "bio": "Es primer ministro de Lituania desde julio de 2026.",
         "wikiUrl": "https://es.wikipedia.org/wiki/Mindaugas_Sinkevi%C4%8Dius",
+        "wikiTitle": "Mindaugas Sinkevičius",
+        "wikidata": "Q1936326",
+        "party": "Partido Socialdemócrata Lituano",
         "source": "https://es.wikipedia.org/wiki/Anexo:Jefes_de_Estado_y_de_Gobierno_actuales"
       },
       "geometry": {
@@ -9398,6 +9715,8 @@
         },
         "bio": "Es gran duque de Luxemburgo desde octubre de 2025.",
         "wikiUrl": "https://es.wikipedia.org/wiki/Guillermo_V_de_Luxemburgo",
+        "wikiTitle": "Guillermo V de Luxemburgo",
+        "wikidata": "Q161319",
         "source": "https://es.wikipedia.org/wiki/Anexo:Jefes_de_Estado_y_de_Gobierno_actuales"
       },
       "geometry": {
@@ -9427,6 +9746,9 @@
         },
         "bio": "Es primer ministro de Luxemburgo desde noviembre de 2023.",
         "wikiUrl": "https://es.wikipedia.org/wiki/Luc_Frieden",
+        "wikiTitle": "Luc Frieden",
+        "wikidata": "Q592101",
+        "party": "Partido Popular Social Cristiano",
         "source": "https://es.wikipedia.org/wiki/Anexo:Jefes_de_Estado_y_de_Gobierno_actuales"
       },
       "geometry": {
@@ -9456,6 +9778,9 @@
         },
         "bio": "Es presidenta de Macedonia del Norte desde mayo de 2024.",
         "wikiUrl": "https://es.wikipedia.org/wiki/Gordana_Silianovska-Davkova",
+        "wikiTitle": "Gordana Silianovska-Davkova",
+        "wikidata": "Q12277168",
+        "party": "Organización Revolucionaria Interna de Macedonia - Partido Democrático para la Unidad Nacional Macedonia",
         "source": "https://es.wikipedia.org/wiki/Anexo:Jefes_de_Estado_y_de_Gobierno_actuales"
       },
       "geometry": {
@@ -9485,6 +9810,9 @@
         },
         "bio": "Es primer ministro de Macedonia del Norte desde junio de 2024.",
         "wikiUrl": "https://es.wikipedia.org/wiki/Hristijan_Mickoski",
+        "wikiTitle": "Hristijan Mickoski",
+        "wikidata": "Q46675558",
+        "party": "Organización Revolucionaria Interna de Macedonia - Partido Democrático para la Unidad Nacional Macedonia",
         "source": "https://es.wikipedia.org/wiki/Anexo:Jefes_de_Estado_y_de_Gobierno_actuales"
       },
       "geometry": {
@@ -9514,6 +9842,8 @@
         },
         "bio": "Es presidente del Consejo para la Refundación de la República de Madagascar desde octubre de 2025.",
         "wikiUrl": "https://es.wikipedia.org/wiki/Michael_Randrianirina",
+        "wikiTitle": "Michael Randrianirina",
+        "wikidata": "Q136500275",
         "source": "https://es.wikipedia.org/wiki/Anexo:Jefes_de_Estado_y_de_Gobierno_actuales"
       },
       "geometry": {
@@ -9543,6 +9873,8 @@
         },
         "bio": "Es primer ministro de Madagascar desde marzo de 2026.",
         "wikiUrl": "https://es.wikipedia.org/wiki/Mamitiana_Rajaonarison",
+        "wikiTitle": "Mamitiana Rajaonarison",
+        "wikidata": "Q138678989",
         "source": "https://es.wikipedia.org/wiki/Anexo:Jefes_de_Estado_y_de_Gobierno_actuales"
       },
       "geometry": {
@@ -9572,6 +9904,8 @@
         },
         "bio": "Es rey de Malasia desde enero de 2010.",
         "wikiUrl": "https://es.wikipedia.org/wiki/Ibrahim_Ismail_de_Johor",
+        "wikiTitle": "Ibrahim Ismail de Johor",
+        "wikidata": "Q2657043",
         "source": "https://es.wikipedia.org/wiki/Anexo:Jefes_de_Estado_y_de_Gobierno_actuales"
       },
       "geometry": {
@@ -9601,6 +9935,9 @@
         },
         "bio": "Es presidente de Malaui desde octubre de 2025.",
         "wikiUrl": "https://es.wikipedia.org/wiki/Peter_Mutharika",
+        "wikiTitle": "Peter Mutharika",
+        "wikidata": "Q7176020",
+        "party": "Partido Demócrata Progresista (Malaui)",
         "source": "https://es.wikipedia.org/wiki/Anexo:Jefes_de_Estado_y_de_Gobierno_actuales"
       },
       "geometry": {
@@ -9630,6 +9967,9 @@
         },
         "bio": "Es presidente de Maldivas desde noviembre de 2023.",
         "wikiUrl": "https://es.wikipedia.org/wiki/Mohamed_Muizzu",
+        "wikiTitle": "Mohamed Muizzu",
+        "wikidata": "Q116293030",
+        "party": "Congreso Nacional del Pueblo (Maldivas)",
         "source": "https://es.wikipedia.org/wiki/Anexo:Jefes_de_Estado_y_de_Gobierno_actuales"
       },
       "geometry": {
@@ -9659,6 +9999,8 @@
         },
         "bio": "Es presidente interino de Mali desde mayo de 2021.",
         "wikiUrl": "https://es.wikipedia.org/wiki/Assimi_Goita",
+        "wikiTitle": "Assimi Goita",
+        "wikidata": "Q98497406",
         "source": "https://es.wikipedia.org/wiki/Anexo:Jefes_de_Estado_y_de_Gobierno_actuales"
       },
       "geometry": {
@@ -9688,6 +10030,8 @@
         },
         "bio": "Es primer ministro de Mali desde noviembre de 2024.",
         "wikiUrl": "https://es.wikipedia.org/wiki/Abdoulaye_Ma%C3%AFga",
+        "wikiTitle": "Abdoulaye Maïga",
+        "wikidata": "Q113577661",
         "source": "https://es.wikipedia.org/wiki/Anexo:Jefes_de_Estado_y_de_Gobierno_actuales"
       },
       "geometry": {
@@ -9717,6 +10061,9 @@
         },
         "bio": "Es presidenta de Malta desde abril de 2024.",
         "wikiUrl": "https://es.wikipedia.org/wiki/Myriam_Spiteri_Debono",
+        "wikiTitle": "Myriam Spiteri Debono",
+        "wikidata": "Q1647394",
+        "party": "Partido Laborista",
         "source": "https://es.wikipedia.org/wiki/Anexo:Jefes_de_Estado_y_de_Gobierno_actuales"
       },
       "geometry": {
@@ -9746,6 +10093,9 @@
         },
         "bio": "Es primer ministro de Malta desde enero de 2020.",
         "wikiUrl": "https://es.wikipedia.org/wiki/Robert_Abela",
+        "wikiTitle": "Robert Abela",
+        "wikidata": "Q37860840",
+        "party": "Partido Laborista",
         "source": "https://es.wikipedia.org/wiki/Anexo:Jefes_de_Estado_y_de_Gobierno_actuales"
       },
       "geometry": {
@@ -9775,6 +10125,9 @@
         },
         "bio": "Es presidente de Mauricio desde diciembre de 2024.",
         "wikiUrl": "https://es.wikipedia.org/wiki/Dharam_Gokhool",
+        "wikiTitle": "Dharam Gokhool",
+        "wikidata": "Q131403499",
+        "party": "Partido Laborista de Mauricio",
         "source": "https://es.wikipedia.org/wiki/Anexo:Jefes_de_Estado_y_de_Gobierno_actuales"
       },
       "geometry": {
@@ -9804,6 +10157,9 @@
         },
         "bio": "Es presidente de Mauritania desde agosto de 2019.",
         "wikiUrl": "https://es.wikipedia.org/wiki/Mohamed_Ould_Ghazouani",
+        "wikiTitle": "Mohamed Ould Ghazouani",
+        "wikidata": "Q12241106",
+        "party": "Partido de la Equidad",
         "source": "https://es.wikipedia.org/wiki/Anexo:Jefes_de_Estado_y_de_Gobierno_actuales"
       },
       "geometry": {
@@ -9833,6 +10189,9 @@
         },
         "bio": "Es primer ministro de Mauritania desde agosto de 2024.",
         "wikiUrl": "https://es.wikipedia.org/wiki/Moctar_Ould_Diay",
+        "wikiTitle": "Moctar Ould Diay",
+        "wikidata": "Q66793577",
+        "party": "Partido de la Equidad",
         "source": "https://es.wikipedia.org/wiki/Anexo:Jefes_de_Estado_y_de_Gobierno_actuales"
       },
       "geometry": {
@@ -9862,6 +10221,8 @@
         },
         "bio": "Es presidente de Micronesia desde mayo de 2023.",
         "wikiUrl": "https://es.wikipedia.org/wiki/Wesly_Simina",
+        "wikiTitle": "Wesly Simina",
+        "wikidata": "Q7984081",
         "source": "https://es.wikipedia.org/wiki/Anexo:Jefes_de_Estado_y_de_Gobierno_actuales"
       },
       "geometry": {
@@ -9891,6 +10252,9 @@
         },
         "bio": "Es presidenta de Moldavia desde diciembre de 2020.",
         "wikiUrl": "https://es.wikipedia.org/wiki/Maia_Sandu",
+        "wikiTitle": "Maia Sandu",
+        "wikidata": "Q15071069",
+        "party": "Liberal Democratic Party of Moldova",
         "source": "https://es.wikipedia.org/wiki/Anexo:Jefes_de_Estado_y_de_Gobierno_actuales"
       },
       "geometry": {
@@ -9920,6 +10284,8 @@
         },
         "bio": "Es príncipe de Mónaco desde abril de 2005.",
         "wikiUrl": "https://es.wikipedia.org/wiki/Alberto_II_de_M%C3%B3naco",
+        "wikiTitle": "Alberto II de Mónaco",
+        "wikidata": "Q3910",
         "source": "https://es.wikipedia.org/wiki/Anexo:Jefes_de_Estado_y_de_Gobierno_actuales"
       },
       "geometry": {
@@ -9949,6 +10315,8 @@
         },
         "bio": "Es ministro de Estado de Mónaco desde julio de 2025.",
         "wikiUrl": "https://es.wikipedia.org/wiki/Christophe_Mirmand",
+        "wikiTitle": "Christophe Mirmand",
+        "wikidata": "Q29934395",
         "source": "https://es.wikipedia.org/wiki/Anexo:Jefes_de_Estado_y_de_Gobierno_actuales"
       },
       "geometry": {
@@ -9978,6 +10346,9 @@
         },
         "bio": "Es presidente de Mongolia desde junio de 2021.",
         "wikiUrl": "https://es.wikipedia.org/wiki/Ukhnaagiin_Kh%C3%BCrels%C3%BCkh",
+        "wikiTitle": "Ukhnaagiin Khürelsükh",
+        "wikidata": "Q27058418",
+        "party": "Partido del Pueblo de Mongolia",
         "source": "https://es.wikipedia.org/wiki/Anexo:Jefes_de_Estado_y_de_Gobierno_actuales"
       },
       "geometry": {
@@ -10007,6 +10378,8 @@
         },
         "bio": "Es primer ministro de Mongolia desde marzo de 2026.",
         "wikiUrl": "https://es.wikipedia.org/wiki/Nyam-Osoryn_Uchral",
+        "wikiTitle": "Nyam-Osoryn Uchral",
+        "wikidata": "Q110962738",
         "source": "https://es.wikipedia.org/wiki/Anexo:Jefes_de_Estado_y_de_Gobierno_actuales"
       },
       "geometry": {
@@ -10036,6 +10409,8 @@
         },
         "bio": "Es presidente de Montenegro desde mayo de 2023.",
         "wikiUrl": "https://es.wikipedia.org/wiki/Jakov_Milatovi%C4%87",
+        "wikiTitle": "Jakov Milatović",
+        "wikidata": "Q104417661",
         "source": "https://es.wikipedia.org/wiki/Anexo:Jefes_de_Estado_y_de_Gobierno_actuales"
       },
       "geometry": {
@@ -10065,6 +10440,9 @@
         },
         "bio": "Es primer ministro de Montenegro desde octubre de 2023.",
         "wikiUrl": "https://es.wikipedia.org/wiki/Milojko_Spaji%C4%87",
+        "wikiTitle": "Milojko Spajić",
+        "wikidata": "Q101225458",
+        "party": "¡Europa Ahora!",
         "source": "https://es.wikipedia.org/wiki/Anexo:Jefes_de_Estado_y_de_Gobierno_actuales"
       },
       "geometry": {
@@ -10094,35 +10472,9 @@
         },
         "bio": "Es presidente de Mozambique desde enero de 2025.",
         "wikiUrl": "https://es.wikipedia.org/wiki/Daniel_Chapo",
-        "source": "https://es.wikipedia.org/wiki/Anexo:Jefes_de_Estado_y_de_Gobierno_actuales"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          32.573333333,
-          -25.968888888
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "leader-mz-maria-benvinda-levy",
-      "properties": {
-        "name": "Maria Benvinda Levy",
-        "leader": "Maria Benvinda Levy",
-        "country": "Mozambique",
-        "role": "Primera ministra",
-        "roleGroup": "Jefatura de Gobierno",
-        "continent": "África",
-        "flag": "🇲🇿",
-        "inOfficeSince": "2025-01-01",
-        "temporal": {
-          "range": {
-            "from": "2025-01-01"
-          }
-        },
-        "bio": "Es primera ministra de Mozambique desde enero de 2025.",
-        "wikiUrl": "https://es.wikipedia.org/wiki/Maria_Benvinda_Levy",
+        "wikiTitle": "Daniel Chapo",
+        "wikidata": "Q97058466",
+        "party": "Frente de Liberación de Mozambique",
         "source": "https://es.wikipedia.org/wiki/Anexo:Jefes_de_Estado_y_de_Gobierno_actuales"
       },
       "geometry": {
@@ -10152,6 +10504,9 @@
         },
         "bio": "Es presidenta de Namibia desde marzo de 2025.",
         "wikiUrl": "https://es.wikipedia.org/wiki/Netumbo_Nandi-Ndaitwah",
+        "wikiTitle": "Netumbo Nandi-Ndaitwah",
+        "wikidata": "Q527020",
+        "party": "Organización del pueblo de África del Sudoeste",
         "source": "https://es.wikipedia.org/wiki/Anexo:Jefes_de_Estado_y_de_Gobierno_actuales"
       },
       "geometry": {
@@ -10181,6 +10536,9 @@
         },
         "bio": "Es primer ministro de Namibia desde marzo de 2025.",
         "wikiUrl": "https://es.wikipedia.org/wiki/Elijah_Ngurare",
+        "wikiTitle": "Elijah Ngurare",
+        "wikidata": "Q5360975",
+        "party": "Organización del pueblo de África del Sudoeste",
         "source": "https://es.wikipedia.org/wiki/Anexo:Jefes_de_Estado_y_de_Gobierno_actuales"
       },
       "geometry": {
@@ -10210,6 +10568,9 @@
         },
         "bio": "Es presidente de Nauru desde octubre de 2023.",
         "wikiUrl": "https://es.wikipedia.org/wiki/David_Adeang",
+        "wikiTitle": "David Adeang",
+        "wikidata": "Q58096",
+        "party": "Nauru First",
         "source": "https://es.wikipedia.org/wiki/Anexo:Jefes_de_Estado_y_de_Gobierno_actuales"
       },
       "geometry": {
@@ -10239,6 +10600,9 @@
         },
         "bio": "Es presidente de Nepal desde marzo de 2023.",
         "wikiUrl": "https://es.wikipedia.org/wiki/Ram_Chandra_Poudel",
+        "wikiTitle": "Ram Chandra Poudel",
+        "wikidata": "Q3183124",
+        "party": "político independiente",
         "source": "https://es.wikipedia.org/wiki/Anexo:Jefes_de_Estado_y_de_Gobierno_actuales"
       },
       "geometry": {
@@ -10268,6 +10632,9 @@
         },
         "bio": "Es primer ministro de Nepal desde marzo de 2026.",
         "wikiUrl": "https://es.wikipedia.org/wiki/Balendra_Shah",
+        "wikiTitle": "Balendra Shah",
+        "wikidata": "Q111772343",
+        "party": "Partido Nacional Independiente (Nepal)",
         "source": "https://es.wikipedia.org/wiki/Anexo:Jefes_de_Estado_y_de_Gobierno_actuales"
       },
       "geometry": {
@@ -10297,6 +10664,9 @@
         },
         "bio": "Es copresidentes de Nicaragua desde enero de 2007.",
         "wikiUrl": "https://es.wikipedia.org/wiki/Daniel_Ortega",
+        "wikiTitle": "Daniel Ortega",
+        "wikidata": "Q57402",
+        "party": "Frente Sandinista de Liberación Nacional",
         "source": "https://es.wikipedia.org/wiki/Anexo:Jefes_de_Estado_y_de_Gobierno_actuales"
       },
       "geometry": {
@@ -10326,6 +10696,8 @@
         },
         "bio": "Es presidente del Consejo Nacional para la Salvaguardia de la Patria de Níger desde julio de 2023.",
         "wikiUrl": "https://es.wikipedia.org/wiki/Abdourahamane_Tchiani",
+        "wikiTitle": "Abdourahamane Tchiani",
+        "wikidata": "Q120965176",
         "source": "https://es.wikipedia.org/wiki/Anexo:Jefes_de_Estado_y_de_Gobierno_actuales"
       },
       "geometry": {
@@ -10355,6 +10727,9 @@
         },
         "bio": "Es primer ministro de Níger desde agosto de 2023.",
         "wikiUrl": "https://es.wikipedia.org/wiki/Ali_Lamine_Zeine",
+        "wikiTitle": "Ali Lamine Zeine",
+        "wikidata": "Q2646711",
+        "party": "Movimiento Nacional para la Sociedad del Desarrollo",
         "source": "https://es.wikipedia.org/wiki/Anexo:Jefes_de_Estado_y_de_Gobierno_actuales"
       },
       "geometry": {
@@ -10384,6 +10759,8 @@
         },
         "bio": "Es rey de Nueva Zelanda desde septiembre de 2022.",
         "wikiUrl": "https://es.wikipedia.org/wiki/Carlos_del_Reino_Unido",
+        "wikiTitle": "Carlos del Reino Unido",
+        "wikidata": "Q43274",
         "source": "https://es.wikipedia.org/wiki/Anexo:Jefes_de_Estado_y_de_Gobierno_actuales"
       },
       "geometry": {
@@ -10413,6 +10790,8 @@
         },
         "bio": "Es sultán y Primer ministro de Omán desde enero de 2020.",
         "wikiUrl": "https://es.wikipedia.org/wiki/Haitham_bin_Tariq_Al_Said",
+        "wikiTitle": "Haitham bin Tariq Al Said",
+        "wikidata": "Q12250314",
         "source": "https://es.wikipedia.org/wiki/Anexo:Jefes_de_Estado_y_de_Gobierno_actuales"
       },
       "geometry": {
@@ -10442,6 +10821,9 @@
         },
         "bio": "Es primer ministro de Países Bajos desde febrero de 2026.",
         "wikiUrl": "https://es.wikipedia.org/wiki/Rob_Jetten",
+        "wikiTitle": "Rob Jetten",
+        "wikidata": "Q28860866",
+        "party": "Democrats 66",
         "source": "https://es.wikipedia.org/wiki/Anexo:Jefes_de_Estado_y_de_Gobierno_actuales"
       },
       "geometry": {
@@ -10471,6 +10853,9 @@
         },
         "bio": "Es presidente de Pakistán desde marzo de 2024.",
         "wikiUrl": "https://es.wikipedia.org/wiki/Asif_Ali_Zardari",
+        "wikiTitle": "Asif Ali Zardari",
+        "wikidata": "Q57373",
+        "party": "Partido del Pueblo Pakistaní",
         "source": "https://es.wikipedia.org/wiki/Anexo:Jefes_de_Estado_y_de_Gobierno_actuales"
       },
       "geometry": {
@@ -10500,6 +10885,9 @@
         },
         "bio": "Es presidente de Palaos desde enero de 2021.",
         "wikiUrl": "https://es.wikipedia.org/wiki/Surangel_Whipps_Jr.",
+        "wikiTitle": "Surangel Whipps Jr.",
+        "wikidata": "Q26703072",
+        "party": "político independiente",
         "source": "https://es.wikipedia.org/wiki/Anexo:Jefes_de_Estado_y_de_Gobierno_actuales"
       },
       "geometry": {
@@ -10529,6 +10917,9 @@
         },
         "bio": "Es presidente de Palestina desde octubre de 2008.",
         "wikiUrl": "https://es.wikipedia.org/wiki/Mahmud_Abbas",
+        "wikiTitle": "Mahmud Abbas",
+        "wikidata": "Q127998",
+        "party": "Fatah",
         "source": "https://es.wikipedia.org/wiki/Anexo:Jefes_de_Estado_y_de_Gobierno_actuales"
       },
       "geometry": {
@@ -10558,6 +10949,9 @@
         },
         "bio": "Es primer ministro de Palestina desde marzo de 2024.",
         "wikiUrl": "https://es.wikipedia.org/wiki/Mohammad_Mustafa",
+        "wikiTitle": "Mohammad Mustafa",
+        "wikidata": "Q20423278",
+        "party": "político independiente",
         "source": "https://es.wikipedia.org/wiki/Anexo:Jefes_de_Estado_y_de_Gobierno_actuales"
       },
       "geometry": {
@@ -10587,6 +10981,9 @@
         },
         "bio": "Es presidente de Panamá desde julio de 2024.",
         "wikiUrl": "https://es.wikipedia.org/wiki/Jos%C3%A9_Ra%C3%BAl_Mulino",
+        "wikiTitle": "José Raúl Mulino",
+        "wikidata": "Q108454869",
+        "party": "Realizando Metas",
         "source": "https://es.wikipedia.org/wiki/Anexo:Jefes_de_Estado_y_de_Gobierno_actuales"
       },
       "geometry": {
@@ -10616,6 +11013,8 @@
         },
         "bio": "Es rey de Papúa Nueva Guinea desde septiembre de 2022.",
         "wikiUrl": "https://es.wikipedia.org/wiki/Carlos_del_Reino_Unido",
+        "wikiTitle": "Carlos del Reino Unido",
+        "wikidata": "Q43274",
         "source": "https://es.wikipedia.org/wiki/Anexo:Jefes_de_Estado_y_de_Gobierno_actuales"
       },
       "geometry": {
@@ -10645,6 +11044,9 @@
         },
         "bio": "Es presidente de Polonia desde agosto de 2025.",
         "wikiUrl": "https://es.wikipedia.org/wiki/Karol_Nawrocki",
+        "wikiTitle": "Karol Nawrocki",
+        "wikidata": "Q17704749",
+        "party": "político independiente",
         "source": "https://es.wikipedia.org/wiki/Anexo:Jefes_de_Estado_y_de_Gobierno_actuales"
       },
       "geometry": {
@@ -10674,6 +11076,9 @@
         },
         "bio": "Es presidente de Portugal desde marzo de 2026.",
         "wikiUrl": "https://es.wikipedia.org/wiki/Ant%C3%B3nio_Jos%C3%A9_Seguro",
+        "wikiTitle": "António José Seguro",
+        "wikidata": "Q1580316",
+        "party": "Partido Socialista",
         "source": "https://es.wikipedia.org/wiki/Anexo:Jefes_de_Estado_y_de_Gobierno_actuales"
       },
       "geometry": {
@@ -10703,6 +11108,9 @@
         },
         "bio": "Es presidente de República Centroafricana desde marzo de 2016.",
         "wikiUrl": "https://es.wikipedia.org/wiki/Faustin-Archange_Touad%C3%A9ra",
+        "wikiTitle": "Faustin-Archange Touadéra",
+        "wikidata": "Q57758",
+        "party": "Movimiento Corazones Unidos",
         "source": "https://es.wikipedia.org/wiki/Anexo:Jefes_de_Estado_y_de_Gobierno_actuales"
       },
       "geometry": {
@@ -10732,6 +11140,8 @@
         },
         "bio": "Es primer ministro de República Centroafricana desde febrero de 2022.",
         "wikiUrl": "https://es.wikipedia.org/wiki/F%C3%A9lix_Moloua",
+        "wikiTitle": "Félix Moloua",
+        "wikidata": "Q88310768",
         "source": "https://es.wikipedia.org/wiki/Anexo:Jefes_de_Estado_y_de_Gobierno_actuales"
       },
       "geometry": {
@@ -10761,6 +11171,9 @@
         },
         "bio": "Es primer ministro de República Checa desde diciembre de 2025.",
         "wikiUrl": "https://es.wikipedia.org/wiki/Andrej_Babi%C5%A1",
+        "wikiTitle": "Andrej Babiš",
+        "wikidata": "Q10819807",
+        "party": "ANO 2011",
         "source": "https://es.wikipedia.org/wiki/Anexo:Jefes_de_Estado_y_de_Gobierno_actuales"
       },
       "geometry": {
@@ -10790,6 +11203,9 @@
         },
         "bio": "Es presidente de República del Congo desde octubre de 1997.",
         "wikiUrl": "https://es.wikipedia.org/wiki/Denis_Sassou-Nguesso",
+        "wikiTitle": "Denis Sassou-Nguesso",
+        "wikidata": "Q57418",
+        "party": "Partido Congoleño del Trabajo",
         "source": "https://es.wikipedia.org/wiki/Anexo:Jefes_de_Estado_y_de_Gobierno_actuales"
       },
       "geometry": {
@@ -10819,6 +11235,9 @@
         },
         "bio": "Es primer ministro de República del Congo desde mayo de 2021.",
         "wikiUrl": "https://es.wikipedia.org/wiki/Anatole_Collinet_Makosso",
+        "wikiTitle": "Anatole Collinet Makosso",
+        "wikidata": "Q4752077",
+        "party": "Partido Congoleño del Trabajo",
         "source": "https://es.wikipedia.org/wiki/Anexo:Jefes_de_Estado_y_de_Gobierno_actuales"
       },
       "geometry": {
@@ -10848,6 +11267,9 @@
         },
         "bio": "Es presidente de República Democrática del Congo desde enero de 2019.",
         "wikiUrl": "https://es.wikipedia.org/wiki/F%C3%A9lix_Tshisekedi",
+        "wikiTitle": "Félix Tshisekedi",
+        "wikidata": "Q29032770",
+        "party": "Unión para la Democracia y el Progreso Social",
         "source": "https://es.wikipedia.org/wiki/Anexo:Jefes_de_Estado_y_de_Gobierno_actuales"
       },
       "geometry": {
@@ -10877,6 +11299,9 @@
         },
         "bio": "Es primera ministra de República Democrática del Congo desde junio de 2024.",
         "wikiUrl": "https://es.wikipedia.org/wiki/Judith_Suminwa",
+        "wikiTitle": "Judith Suminwa",
+        "wikidata": "Q117472023",
+        "party": "Unión para la Democracia y el Progreso Social",
         "source": "https://es.wikipedia.org/wiki/Anexo:Jefes_de_Estado_y_de_Gobierno_actuales"
       },
       "geometry": {
@@ -10906,6 +11331,9 @@
         },
         "bio": "Es presidente de República Dominicana desde agosto de 2020.",
         "wikiUrl": "https://es.wikipedia.org/wiki/Luis_Abinader",
+        "wikiTitle": "Luis Abinader",
+        "wikidata": "Q16594097",
+        "party": "Partido Revolucionario Moderno",
         "source": "https://es.wikipedia.org/wiki/Anexo:Jefes_de_Estado_y_de_Gobierno_actuales"
       },
       "geometry": {
@@ -10935,6 +11363,9 @@
         },
         "bio": "Es presidente de Ruanda desde abril de 2000.",
         "wikiUrl": "https://es.wikipedia.org/wiki/Paul_Kagame",
+        "wikiTitle": "Paul Kagame",
+        "wikidata": "Q1231345",
+        "party": "Frente Patriótico Ruandés",
         "source": "https://es.wikipedia.org/wiki/Anexo:Jefes_de_Estado_y_de_Gobierno_actuales"
       },
       "geometry": {
@@ -10964,6 +11395,8 @@
         },
         "bio": "Es primer ministro de Ruanda desde julio de 2025.",
         "wikiUrl": "https://es.wikipedia.org/wiki/Justin_Nsengiyumva",
+        "wikiTitle": "Justin Nsengiyumva",
+        "wikidata": "Q135454730",
         "source": "https://es.wikipedia.org/wiki/Anexo:Jefes_de_Estado_y_de_Gobierno_actuales"
       },
       "geometry": {
@@ -10993,6 +11426,9 @@
         },
         "bio": "Es primer ministro de Rumanía desde octubre de 2026.",
         "wikiUrl": "https://es.wikipedia.org/wiki/Luca_Niculescu",
+        "wikiTitle": "Luca Niculescu",
+        "wikidata": "Q121140873",
+        "party": "político independiente",
         "source": "https://es.wikipedia.org/wiki/Anexo:Jefes_de_Estado_y_de_Gobierno_actuales"
       },
       "geometry": {
@@ -11022,6 +11458,8 @@
         },
         "bio": "Es primer ministro de Rusia desde enero de 2020.",
         "wikiUrl": "https://es.wikipedia.org/wiki/Mija%C3%ADl_Mishustin",
+        "wikiTitle": "Mijaíl Mishustin",
+        "wikidata": "Q4298520",
         "source": "https://es.wikipedia.org/wiki/Anexo:Jefes_de_Estado_y_de_Gobierno_actuales"
       },
       "geometry": {
@@ -11051,6 +11489,9 @@
         },
         "bio": "Es o le Ao o le Malo de Samoa desde julio de 2017.",
         "wikiUrl": "https://es.wikipedia.org/wiki/Vaaletoa_Sualauvi_II",
+        "wikiTitle": "Vaaletoa Sualauvi II",
+        "wikidata": "Q32014514",
+        "party": "político independiente",
         "source": "https://es.wikipedia.org/wiki/Anexo:Jefes_de_Estado_y_de_Gobierno_actuales"
       },
       "geometry": {
@@ -11080,6 +11521,9 @@
         },
         "bio": "Es primer ministro de Samoa desde septiembre de 2025.",
         "wikiUrl": "https://es.wikipedia.org/wiki/La'auli_Leuatea_Schmidt",
+        "wikiTitle": "La'auli Leuatea Schmidt",
+        "wikidata": "Q16734600",
+        "party": "Fa'atuatua i le Atua Samoa ua Tasi",
         "source": "https://es.wikipedia.org/wiki/Anexo:Jefes_de_Estado_y_de_Gobierno_actuales"
       },
       "geometry": {
@@ -11109,6 +11553,8 @@
         },
         "bio": "Es rey de San Cristóbal y Nieves desde septiembre de 2022.",
         "wikiUrl": "https://es.wikipedia.org/wiki/Carlos_del_Reino_Unido",
+        "wikiTitle": "Carlos del Reino Unido",
+        "wikidata": "Q43274",
         "source": "https://es.wikipedia.org/wiki/Anexo:Jefes_de_Estado_y_de_Gobierno_actuales"
       },
       "geometry": {
@@ -11138,6 +11584,9 @@
         },
         "bio": "Es primer ministro de San Cristóbal y Nieves desde agosto de 2022.",
         "wikiUrl": "https://es.wikipedia.org/wiki/Terrance_Drew",
+        "wikiTitle": "Terrance Drew",
+        "wikidata": "Q113443525",
+        "party": "Partido Laborista de San Cristóbal y Nieves",
         "source": "https://es.wikipedia.org/wiki/Anexo:Jefes_de_Estado_y_de_Gobierno_actuales"
       },
       "geometry": {
@@ -11167,6 +11616,8 @@
         },
         "bio": "Es rey de San Vicente y las Granadinas desde septiembre de 2022.",
         "wikiUrl": "https://es.wikipedia.org/wiki/Carlos_del_Reino_Unido",
+        "wikiTitle": "Carlos del Reino Unido",
+        "wikidata": "Q43274",
         "source": "https://es.wikipedia.org/wiki/Anexo:Jefes_de_Estado_y_de_Gobierno_actuales"
       },
       "geometry": {
@@ -11196,6 +11647,8 @@
         },
         "bio": "Es rey de Santa Lucía desde septiembre de 2022.",
         "wikiUrl": "https://es.wikipedia.org/wiki/Carlos_del_Reino_Unido",
+        "wikiTitle": "Carlos del Reino Unido",
+        "wikidata": "Q43274",
         "source": "https://es.wikipedia.org/wiki/Anexo:Jefes_de_Estado_y_de_Gobierno_actuales"
       },
       "geometry": {
@@ -11225,6 +11678,9 @@
         },
         "bio": "Es primer ministro de Santa Lucía desde julio de 2021.",
         "wikiUrl": "https://es.wikipedia.org/wiki/Philip_J._Pierre",
+        "wikiTitle": "Philip J. Pierre",
+        "wikidata": "Q7184214",
+        "party": "Partido Laborista de Santa Lucía",
         "source": "https://es.wikipedia.org/wiki/Anexo:Jefes_de_Estado_y_de_Gobierno_actuales"
       },
       "geometry": {
@@ -11254,6 +11710,9 @@
         },
         "bio": "Es presidente de Santo Tomé y Príncipe desde octubre de 2021.",
         "wikiUrl": "https://es.wikipedia.org/wiki/Carlos_Vila_Nova",
+        "wikiTitle": "Carlos Vila Nova",
+        "wikidata": "Q27982047",
+        "party": "Acción Democrática Independiente",
         "source": "https://es.wikipedia.org/wiki/Anexo:Jefes_de_Estado_y_de_Gobierno_actuales"
       },
       "geometry": {
@@ -11283,6 +11742,8 @@
         },
         "bio": "Es primer ministro de Santo Tomé y Príncipe desde enero de 2025.",
         "wikiUrl": "https://es.wikipedia.org/wiki/Am%C3%A9rico_Ramos",
+        "wikiTitle": "Américo Ramos",
+        "wikidata": "Q131749390",
         "source": "https://es.wikipedia.org/wiki/Anexo:Jefes_de_Estado_y_de_Gobierno_actuales"
       },
       "geometry": {
@@ -11312,6 +11773,9 @@
         },
         "bio": "Es primer ministro de Serbia desde abril de 2025.",
         "wikiUrl": "https://es.wikipedia.org/wiki/%C4%90uro_Macut",
+        "wikiTitle": "Đuro Macut",
+        "wikidata": "Q42478807",
+        "party": "político independiente",
         "source": "https://es.wikipedia.org/wiki/Anexo:Jefes_de_Estado_y_de_Gobierno_actuales"
       },
       "geometry": {
@@ -11341,6 +11805,9 @@
         },
         "bio": "Es presidente de Seychelles desde octubre de 2025.",
         "wikiUrl": "https://es.wikipedia.org/wiki/Patrick_Herminie",
+        "wikiTitle": "Patrick Herminie",
+        "wikidata": "Q16190544",
+        "party": "Partido Seychelles Unidas",
         "source": "https://es.wikipedia.org/wiki/Anexo:Jefes_de_Estado_y_de_Gobierno_actuales"
       },
       "geometry": {
@@ -11370,6 +11837,9 @@
         },
         "bio": "Es presidente de Sierra Leona desde abril de 2018.",
         "wikiUrl": "https://es.wikipedia.org/wiki/Julius_Maada_Bio",
+        "wikiTitle": "Julius Maada Bio",
+        "wikidata": "Q283829",
+        "party": "Partido Popular de Sierra Leona",
         "source": "https://es.wikipedia.org/wiki/Anexo:Jefes_de_Estado_y_de_Gobierno_actuales"
       },
       "geometry": {
@@ -11399,6 +11869,9 @@
         },
         "bio": "Es presidente de Singapur desde septiembre de 2023.",
         "wikiUrl": "https://es.wikipedia.org/wiki/Tharman_Shanmugaratnam",
+        "wikiTitle": "Tharman Shanmugaratnam",
+        "wikidata": "Q983752",
+        "party": "Partido de Acción Popular",
         "source": "https://es.wikipedia.org/wiki/Anexo:Jefes_de_Estado_y_de_Gobierno_actuales"
       },
       "geometry": {
@@ -11428,6 +11901,8 @@
         },
         "bio": "Es presidente de Siria desde enero de 2025.",
         "wikiUrl": "https://es.wikipedia.org/wiki/Ahmed_al-Charaa",
+        "wikiTitle": "Ahmed al-Charaa",
+        "wikidata": "Q7934206",
         "source": "https://es.wikipedia.org/wiki/Anexo:Jefes_de_Estado_y_de_Gobierno_actuales"
       },
       "geometry": {
@@ -11457,6 +11932,9 @@
         },
         "bio": "Es presidente de Somalia desde mayo de 2022.",
         "wikiUrl": "https://es.wikipedia.org/wiki/Hassan_Sheikh_Mohamud",
+        "wikiTitle": "Hassan Sheikh Mohamud",
+        "wikidata": "Q319153",
+        "party": "Union for Peace and Development Party",
         "source": "https://es.wikipedia.org/wiki/Anexo:Jefes_de_Estado_y_de_Gobierno_actuales"
       },
       "geometry": {
@@ -11486,6 +11964,9 @@
         },
         "bio": "Es primer ministro de Somalia desde junio de 2022.",
         "wikiUrl": "https://es.wikipedia.org/wiki/Hamza_Abdi_Barre",
+        "wikiTitle": "Hamza Abdi Barre",
+        "wikidata": "Q112598575",
+        "party": "Union for Peace and Development Party",
         "source": "https://es.wikipedia.org/wiki/Anexo:Jefes_de_Estado_y_de_Gobierno_actuales"
       },
       "geometry": {
@@ -11515,6 +11996,9 @@
         },
         "bio": "Es presidente de Sri Lanka desde septiembre de 2024.",
         "wikiUrl": "https://es.wikipedia.org/wiki/Anura_Kumara_Dissanayaka",
+        "wikiTitle": "Anura Kumara Dissanayaka",
+        "wikidata": "Q4777855",
+        "party": "Poder Popular Nacional",
         "source": "https://es.wikipedia.org/wiki/Anexo:Jefes_de_Estado_y_de_Gobierno_actuales"
       },
       "geometry": {
@@ -11544,6 +12028,8 @@
         },
         "bio": "Es primera ministra de Sri Lanka desde septiembre de 2024.",
         "wikiUrl": "https://es.wikipedia.org/wiki/Harini_Amarasuriya",
+        "wikiTitle": "Harini Amarasuriya",
+        "wikidata": "Q98298397",
         "source": "https://es.wikipedia.org/wiki/Anexo:Jefes_de_Estado_y_de_Gobierno_actuales"
       },
       "geometry": {
@@ -11573,6 +12059,8 @@
         },
         "bio": "Es rey de Suazilandia desde abril de 1986.",
         "wikiUrl": "https://es.wikipedia.org/wiki/Mswati_III",
+        "wikiTitle": "Mswati III",
+        "wikidata": "Q57340",
         "source": "https://es.wikipedia.org/wiki/Anexo:Jefes_de_Estado_y_de_Gobierno_actuales"
       },
       "geometry": {
@@ -11602,6 +12090,8 @@
         },
         "bio": "Es primer ministro de Suazilandia desde noviembre de 2023.",
         "wikiUrl": "https://es.wikipedia.org/wiki/Russell_Dlamini",
+        "wikiTitle": "Russell Dlamini",
+        "wikidata": "Q123342092",
         "source": "https://es.wikipedia.org/wiki/Anexo:Jefes_de_Estado_y_de_Gobierno_actuales"
       },
       "geometry": {
@@ -11631,6 +12121,8 @@
         },
         "bio": "Es presidente del Consejo de Soberanía de Sudán desde octubre de 2021.",
         "wikiUrl": "https://es.wikipedia.org/wiki/Abdel_Fattah_Abdelrahman_Burhan",
+        "wikiTitle": "Abdel Fattah Abdelrahman Burhan",
+        "wikidata": "Q63111184",
         "source": "https://es.wikipedia.org/wiki/Anexo:Jefes_de_Estado_y_de_Gobierno_actuales"
       },
       "geometry": {
@@ -11660,6 +12152,8 @@
         },
         "bio": "Es primer ministro de Sudán desde mayo de 2025.",
         "wikiUrl": "https://es.wikipedia.org/wiki/Kamil_Idris",
+        "wikiTitle": "Kamil Idris",
+        "wikidata": "Q6357939",
         "source": "https://es.wikipedia.org/wiki/Anexo:Jefes_de_Estado_y_de_Gobierno_actuales"
       },
       "geometry": {
@@ -11689,6 +12183,9 @@
         },
         "bio": "Es presidente de Sudán del Sur desde julio de 2005.",
         "wikiUrl": "https://es.wikipedia.org/wiki/Salva_Kiir_Mayardit",
+        "wikiTitle": "Salva Kiir Mayardit",
+        "wikidata": "Q57315",
+        "party": "Ejército de Liberación del Pueblo de Sudán",
         "source": "https://es.wikipedia.org/wiki/Anexo:Jefes_de_Estado_y_de_Gobierno_actuales"
       },
       "geometry": {
@@ -11718,6 +12215,9 @@
         },
         "bio": "Es presidenta de Surinam desde julio de 2025.",
         "wikiUrl": "https://es.wikipedia.org/wiki/Jennifer_Simons",
+        "wikiTitle": "Jennifer Simons",
+        "wikidata": "Q440403",
+        "party": "Partido Nacional Democrático",
         "source": "https://es.wikipedia.org/wiki/Anexo:Jefes_de_Estado_y_de_Gobierno_actuales"
       },
       "geometry": {
@@ -11747,6 +12247,9 @@
         },
         "bio": "Es primer ministro de Tailandia desde septiembre de 2025.",
         "wikiUrl": "https://es.wikipedia.org/wiki/Anutin_Charnvirakul",
+        "wikiTitle": "Anutin Charnvirakul",
+        "wikidata": "Q16139757",
+        "party": "Bhum Jai Thai",
         "source": "https://es.wikipedia.org/wiki/Anexo:Jefes_de_Estado_y_de_Gobierno_actuales"
       },
       "geometry": {
@@ -11776,6 +12279,9 @@
         },
         "bio": "Es presidenta de Tanzania desde marzo de 2021.",
         "wikiUrl": "https://es.wikipedia.org/wiki/Samia_Suluhu",
+        "wikiTitle": "Samia Suluhu",
+        "wikidata": "Q16193885",
+        "party": "Partido de la Revolución",
         "source": "https://es.wikipedia.org/wiki/Anexo:Jefes_de_Estado_y_de_Gobierno_actuales"
       },
       "geometry": {
@@ -11805,6 +12311,9 @@
         },
         "bio": "Es primer ministro de Tanzania desde noviembre de 2025.",
         "wikiUrl": "https://es.wikipedia.org/wiki/Mwigulu_Nchemba",
+        "wikiTitle": "Mwigulu Nchemba",
+        "wikidata": "Q31752753",
+        "party": "Partido de la Revolución",
         "source": "https://es.wikipedia.org/wiki/Anexo:Jefes_de_Estado_y_de_Gobierno_actuales"
       },
       "geometry": {
@@ -11834,6 +12343,9 @@
         },
         "bio": "Es presidente de Tayikistán desde noviembre de 1994.",
         "wikiUrl": "https://es.wikipedia.org/wiki/Emomali_Rajmonov",
+        "wikiTitle": "Emomali Rajmonov",
+        "wikidata": "Q57366",
+        "party": "Partido Democrático Popular de Tayikistán",
         "source": "https://es.wikipedia.org/wiki/Anexo:Jefes_de_Estado_y_de_Gobierno_actuales"
       },
       "geometry": {
@@ -11863,6 +12375,9 @@
         },
         "bio": "Es primer ministro de Tayikistán desde noviembre de 2013.",
         "wikiUrl": "https://es.wikipedia.org/wiki/Kokhir_Rasulzoda",
+        "wikiTitle": "Kokhir Rasulzoda",
+        "wikidata": "Q15222839",
+        "party": "Partido Democrático Popular de Tayikistán",
         "source": "https://es.wikipedia.org/wiki/Anexo:Jefes_de_Estado_y_de_Gobierno_actuales"
       },
       "geometry": {
@@ -11892,6 +12407,9 @@
         },
         "bio": "Es presidente de Timor Oriental desde mayo de 2022.",
         "wikiUrl": "https://es.wikipedia.org/wiki/Jos%C3%A9_Ramos-Horta",
+        "wikiTitle": "José Ramos-Horta",
+        "wikidata": "Q11665",
+        "party": "Fretilin",
         "source": "https://es.wikipedia.org/wiki/Anexo:Jefes_de_Estado_y_de_Gobierno_actuales"
       },
       "geometry": {
@@ -11921,6 +12439,9 @@
         },
         "bio": "Es primer ministro de Timor Oriental desde julio de 2023.",
         "wikiUrl": "https://es.wikipedia.org/wiki/Xanana_Gusm%C3%A3o",
+        "wikiTitle": "Xanana Gusmão",
+        "wikidata": "Q11509",
+        "party": "Fretilin",
         "source": "https://es.wikipedia.org/wiki/Anexo:Jefes_de_Estado_y_de_Gobierno_actuales"
       },
       "geometry": {
@@ -11950,6 +12471,9 @@
         },
         "bio": "Es presidente de Togo desde mayo de 2025.",
         "wikiUrl": "https://es.wikipedia.org/wiki/Jean-Lucien_Savi_de_Tov%C3%A9",
+        "wikiTitle": "Jean-Lucien Savi de Tové",
+        "wikidata": "Q6169516",
+        "party": "Convergencia Patriótica Panafricana",
         "source": "https://es.wikipedia.org/wiki/Anexo:Jefes_de_Estado_y_de_Gobierno_actuales"
       },
       "geometry": {
@@ -11979,6 +12503,9 @@
         },
         "bio": "Es primer ministro de Togo desde mayo de 2025.",
         "wikiUrl": "https://es.wikipedia.org/wiki/Faure_Gnassingb%C3%A9",
+        "wikiTitle": "Faure Gnassingbé",
+        "wikidata": "Q4414",
+        "party": "Union for the Republic",
         "source": "https://es.wikipedia.org/wiki/Anexo:Jefes_de_Estado_y_de_Gobierno_actuales"
       },
       "geometry": {
@@ -12008,6 +12535,8 @@
         },
         "bio": "Es rey de Tonga desde marzo de 2012.",
         "wikiUrl": "https://es.wikipedia.org/wiki/Tupou_VI_de_Tonga",
+        "wikiTitle": "Tupou VI de Tonga",
+        "wikidata": "Q208497",
         "source": "https://es.wikipedia.org/wiki/Anexo:Jefes_de_Estado_y_de_Gobierno_actuales"
       },
       "geometry": {
@@ -12037,6 +12566,9 @@
         },
         "bio": "Es primer ministro de Tonga desde diciembre de 2025.",
         "wikiUrl": "https://es.wikipedia.org/wiki/Fatafehi_Fakaf%C4%81nua",
+        "wikiTitle": "Fatafehi Fakafānua",
+        "wikidata": "Q5437258",
+        "party": "político independiente",
         "source": "https://es.wikipedia.org/wiki/Anexo:Jefes_de_Estado_y_de_Gobierno_actuales"
       },
       "geometry": {
@@ -12066,6 +12598,9 @@
         },
         "bio": "Es presidenta de Trinidad y Tobago desde marzo de 2023.",
         "wikiUrl": "https://es.wikipedia.org/wiki/Christine_Kangaloo",
+        "wikiTitle": "Christine Kangaloo",
+        "wikidata": "Q97400315",
+        "party": "Movimiento Nacional del Pueblo",
         "source": "https://es.wikipedia.org/wiki/Anexo:Jefes_de_Estado_y_de_Gobierno_actuales"
       },
       "geometry": {
@@ -12095,6 +12630,9 @@
         },
         "bio": "Es primera ministra de Trinidad y Tobago desde mayo de 2025.",
         "wikiUrl": "https://es.wikipedia.org/wiki/Kamla_Persad-Bissessar",
+        "wikiTitle": "Kamla Persad-Bissessar",
+        "wikidata": "Q57712",
+        "party": "Congreso Nacional Unido",
         "source": "https://es.wikipedia.org/wiki/Anexo:Jefes_de_Estado_y_de_Gobierno_actuales"
       },
       "geometry": {
@@ -12124,6 +12662,8 @@
         },
         "bio": "Es presidente de Túnez desde octubre de 2019.",
         "wikiUrl": "https://es.wikipedia.org/wiki/Ka%C3%AFs_Saied",
+        "wikiTitle": "Kaïs Saied",
+        "wikidata": "Q16120878",
         "source": "https://es.wikipedia.org/wiki/Anexo:Jefes_de_Estado_y_de_Gobierno_actuales"
       },
       "geometry": {
@@ -12153,6 +12693,8 @@
         },
         "bio": "Es primera ministra de Túnez desde marzo de 2025.",
         "wikiUrl": "https://es.wikipedia.org/wiki/Sara_Zaafarani",
+        "wikiTitle": "Sara Zaafarani",
+        "wikidata": "Q108892374",
         "source": "https://es.wikipedia.org/wiki/Anexo:Jefes_de_Estado_y_de_Gobierno_actuales"
       },
       "geometry": {
@@ -12182,6 +12724,9 @@
         },
         "bio": "Es presidente de Turkmenistán desde marzo de 2022.",
         "wikiUrl": "https://es.wikipedia.org/wiki/Serdar_Berdimuhamedow",
+        "wikiTitle": "Serdar Berdimuhamedow",
+        "wikidata": "Q51874548",
+        "party": "Partido Democrático de Turkmenistán",
         "source": "https://es.wikipedia.org/wiki/Anexo:Jefes_de_Estado_y_de_Gobierno_actuales"
       },
       "geometry": {
@@ -12211,6 +12756,8 @@
         },
         "bio": "Es rey de Tuvalu desde septiembre de 2022.",
         "wikiUrl": "https://es.wikipedia.org/wiki/Carlos_del_Reino_Unido",
+        "wikiTitle": "Carlos del Reino Unido",
+        "wikidata": "Q43274",
         "source": "https://es.wikipedia.org/wiki/Anexo:Jefes_de_Estado_y_de_Gobierno_actuales"
       },
       "geometry": {
@@ -12240,6 +12787,8 @@
         },
         "bio": "Es primer ministro de Tuvalu desde febrero de 2024.",
         "wikiUrl": "https://es.wikipedia.org/wiki/Feleti_Teo",
+        "wikiTitle": "Feleti Teo",
+        "wikidata": "Q5441662",
         "source": "https://es.wikipedia.org/wiki/Anexo:Jefes_de_Estado_y_de_Gobierno_actuales"
       },
       "geometry": {
@@ -12269,6 +12818,8 @@
         },
         "bio": "Es primer ministro de Ucrania desde julio de 2026.",
         "wikiUrl": "https://es.wikipedia.org/wiki/Serhii_Koretskyi",
+        "wikiTitle": "Serhii Koretskyi",
+        "wikidata": "Q124101558",
         "source": "https://es.wikipedia.org/wiki/Anexo:Jefes_de_Estado_y_de_Gobierno_actuales"
       },
       "geometry": {
@@ -12298,6 +12849,9 @@
         },
         "bio": "Es presidente de Uganda desde enero de 1986.",
         "wikiUrl": "https://es.wikipedia.org/wiki/Yoweri_Museveni",
+        "wikiTitle": "Yoweri Museveni",
+        "wikidata": "Q57274",
+        "party": "Movimiento de Resistencia Nacional",
         "source": "https://es.wikipedia.org/wiki/Anexo:Jefes_de_Estado_y_de_Gobierno_actuales"
       },
       "geometry": {
@@ -12327,6 +12881,9 @@
         },
         "bio": "Es primer ministro de Uganda desde junio de 2021.",
         "wikiUrl": "https://es.wikipedia.org/wiki/Robinah_Nabbanja",
+        "wikiTitle": "Robinah Nabbanja",
+        "wikidata": "Q62481397",
+        "party": "Movimiento de Resistencia Nacional",
         "source": "https://es.wikipedia.org/wiki/Anexo:Jefes_de_Estado_y_de_Gobierno_actuales"
       },
       "geometry": {
@@ -12356,6 +12913,9 @@
         },
         "bio": "Es presidente de Uzbekistán desde diciembre de 2016.",
         "wikiUrl": "https://es.wikipedia.org/wiki/Shavkat_Mirziyayev",
+        "wikiTitle": "Shavkat Mirziyayev",
+        "wikidata": "Q57808",
+        "party": "Partido Liberal Democrático de Uzbekistán",
         "source": "https://es.wikipedia.org/wiki/Anexo:Jefes_de_Estado_y_de_Gobierno_actuales"
       },
       "geometry": {
@@ -12385,6 +12945,9 @@
         },
         "bio": "Es primer ministro de Uzbekistán desde diciembre de 2016.",
         "wikiUrl": "https://es.wikipedia.org/wiki/Abdulla_Aripov",
+        "wikiTitle": "Abdulla Aripov",
+        "wikidata": "Q28002959",
+        "party": "Partido Liberal Democrático de Uzbekistán",
         "source": "https://es.wikipedia.org/wiki/Anexo:Jefes_de_Estado_y_de_Gobierno_actuales"
       },
       "geometry": {
@@ -12414,6 +12977,40 @@
         },
         "bio": "Es presidente de Vanuatu desde julio de 2022.",
         "wikiUrl": "https://es.wikipedia.org/wiki/Nikenike_Vurobaravu",
+        "wikiTitle": "Nikenike Vurobaravu",
+        "wikidata": "Q113239716",
+        "party": "Vanua'aku Pati",
+        "source": "https://es.wikipedia.org/wiki/Anexo:Jefes_de_Estado_y_de_Gobierno_actuales"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          168.316667,
+          -17.73333
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "leader-vu-jotham-napat",
+      "properties": {
+        "name": "Jotham Napat",
+        "leader": "Jotham Napat",
+        "country": "Vanuatu",
+        "role": "Primer ministro",
+        "roleGroup": "Jefatura de Gobierno",
+        "continent": "Oceanía",
+        "flag": "🇻🇺",
+        "inOfficeSince": "2025-02-11",
+        "temporal": {
+          "range": {
+            "from": "2025-02-11"
+          }
+        },
+        "bio": "Es primer ministro de Vanuatu desde febrero de 2025.",
+        "wikiUrl": "https://es.wikipedia.org/wiki/Jotham_Napat",
+        "wikiTitle": "Jotham Napat",
+        "wikidata": "Q115252004",
         "source": "https://es.wikipedia.org/wiki/Anexo:Jefes_de_Estado_y_de_Gobierno_actuales"
       },
       "geometry": {
@@ -12443,6 +13040,8 @@
         },
         "bio": "Es papa de Ciudad del Vaticano desde mayo de 2025.",
         "wikiUrl": "https://es.wikipedia.org/wiki/Le%C3%B3n_XIV",
+        "wikiTitle": "León XIV",
+        "wikidata": "Q6109517",
         "source": "https://es.wikipedia.org/wiki/Anexo:Jefes_de_Estado_y_de_Gobierno_actuales"
       },
       "geometry": {
@@ -12472,6 +13071,8 @@
         },
         "bio": "Es primer ministro de Vietnam desde abril de 2026.",
         "wikiUrl": "https://es.wikipedia.org/wiki/L%C3%AA_Minh_H%C6%B0ng",
+        "wikiTitle": "Lê Minh Hưng",
+        "wikidata": "Q24254499",
         "source": "https://es.wikipedia.org/wiki/Anexo:Jefes_de_Estado_y_de_Gobierno_actuales"
       },
       "geometry": {
@@ -12501,6 +13102,9 @@
         },
         "bio": "Es presidente de Yemen desde abril de 2022.",
         "wikiUrl": "https://es.wikipedia.org/wiki/Rashad_al-Alimi",
+        "wikiTitle": "Rashad al-Alimi",
+        "wikidata": "Q12213376",
+        "party": "Congreso General del Pueblo",
         "source": "https://es.wikipedia.org/wiki/Anexo:Jefes_de_Estado_y_de_Gobierno_actuales"
       },
       "geometry": {
@@ -12530,6 +13134,8 @@
         },
         "bio": "Es primer ministro de Yemen desde febrero de 2026.",
         "wikiUrl": "https://es.wikipedia.org/wiki/Shaya_Al_Zindani",
+        "wikiTitle": "Shaya Al Zindani",
+        "wikidata": "Q7460973",
         "source": "https://es.wikipedia.org/wiki/Anexo:Jefes_de_Estado_y_de_Gobierno_actuales"
       },
       "geometry": {
@@ -12559,6 +13165,9 @@
         },
         "bio": "Es presidente de Yibuti desde mayo de 1999.",
         "wikiUrl": "https://es.wikipedia.org/wiki/Ismail_Omar_Guelleh",
+        "wikiTitle": "Ismail Omar Guelleh",
+        "wikidata": "Q57390",
+        "party": "Concentración Popular por el Progreso",
         "source": "https://es.wikipedia.org/wiki/Anexo:Jefes_de_Estado_y_de_Gobierno_actuales"
       },
       "geometry": {
@@ -12588,6 +13197,9 @@
         },
         "bio": "Es primer ministro de Yibuti desde abril de 2013.",
         "wikiUrl": "https://es.wikipedia.org/wiki/Abdoulkader_Kamil_Mohamed",
+        "wikiTitle": "Abdoulkader Kamil Mohamed",
+        "wikidata": "Q10522744",
+        "party": "Concentración Popular por el Progreso",
         "source": "https://es.wikipedia.org/wiki/Anexo:Jefes_de_Estado_y_de_Gobierno_actuales"
       },
       "geometry": {
@@ -12617,6 +13229,9 @@
         },
         "bio": "Es presidente de Zambia desde agosto de 2021.",
         "wikiUrl": "https://es.wikipedia.org/wiki/Hakainde_Hichilema",
+        "wikiTitle": "Hakainde Hichilema",
+        "wikidata": "Q717185",
+        "party": "Partido Unido para el Desarrollo Nacional",
         "source": "https://es.wikipedia.org/wiki/Anexo:Jefes_de_Estado_y_de_Gobierno_actuales"
       },
       "geometry": {
@@ -12646,6 +13261,9 @@
         },
         "bio": "Es presidente de Zimbabue desde noviembre de 2017.",
         "wikiUrl": "https://es.wikipedia.org/wiki/Emmerson_Mnangagwa",
+        "wikiTitle": "Emmerson Mnangagwa",
+        "wikidata": "Q510523",
+        "party": "Unión Nacional Africana de Zimbabue - Frente Patriótico",
         "source": "https://es.wikipedia.org/wiki/Anexo:Jefes_de_Estado_y_de_Gobierno_actuales"
       },
       "geometry": {
@@ -12675,6 +13293,8 @@
         },
         "bio": "Es rey de Islas Cook desde septiembre de 2022.",
         "wikiUrl": "https://es.wikipedia.org/wiki/Carlos_del_Reino_Unido",
+        "wikiTitle": "Carlos del Reino Unido",
+        "wikidata": "Q43274",
         "source": "https://es.wikipedia.org/wiki/Anexo:Jefes_de_Estado_y_de_Gobierno_actuales"
       },
       "geometry": {
@@ -12704,6 +13324,9 @@
         },
         "bio": "Es primer ministro de Islas Cook desde octubre de 2020.",
         "wikiUrl": "https://es.wikipedia.org/wiki/Mark_Brown_(Islas_Cook)",
+        "wikiTitle": "Mark Brown (Islas Cook)",
+        "wikidata": "Q6766871",
+        "party": "Partido de las Islas Cook",
         "source": "https://es.wikipedia.org/wiki/Anexo:Jefes_de_Estado_y_de_Gobierno_actuales"
       },
       "geometry": {
@@ -12733,6 +13356,8 @@
         },
         "bio": "Es rey de Niue desde septiembre de 2022.",
         "wikiUrl": "https://es.wikipedia.org/wiki/Carlos_del_Reino_Unido",
+        "wikiTitle": "Carlos del Reino Unido",
+        "wikidata": "Q43274",
         "source": "https://es.wikipedia.org/wiki/Anexo:Jefes_de_Estado_y_de_Gobierno_actuales"
       },
       "geometry": {
@@ -12762,6 +13387,9 @@
         },
         "bio": "Es premier de Niue desde junio de 2020.",
         "wikiUrl": "https://es.wikipedia.org/wiki/Dalton_Tagelagi",
+        "wikiTitle": "Dalton Tagelagi",
+        "wikidata": "Q19876617",
+        "party": "político independiente",
         "source": "https://es.wikipedia.org/wiki/Anexo:Jefes_de_Estado_y_de_Gobierno_actuales"
       },
       "geometry": {
@@ -12791,6 +13419,8 @@
         },
         "bio": "Es primer ministro de Chipre del Norte desde mayo de 2022.",
         "wikiUrl": "https://es.wikipedia.org/wiki/%C3%9Cnal_%C3%9Cstel",
+        "wikiTitle": "Ünal Üstel",
+        "wikidata": "Q12812869",
         "source": "https://es.wikipedia.org/wiki/Anexo:Jefes_de_Estado_y_de_Gobierno_actuales"
       },
       "geometry": {
@@ -12820,6 +13450,9 @@
         },
         "bio": "Es primer ministro de Kosovo desde marzo de 2021.",
         "wikiUrl": "https://es.wikipedia.org/wiki/Albin_Kurti",
+        "wikiTitle": "Albin Kurti",
+        "wikidata": "Q441633",
+        "party": "Vetëvendosje!",
         "source": "https://es.wikipedia.org/wiki/Anexo:Jefes_de_Estado_y_de_Gobierno_actuales"
       },
       "geometry": {
@@ -12849,6 +13482,9 @@
         },
         "bio": "Es primer ministro de República Saharaui desde enero de 2020.",
         "wikiUrl": "https://es.wikipedia.org/wiki/Bucharaya_Hamudi_Beyun",
+        "wikiTitle": "Bucharaya Hamudi Beyun",
+        "wikidata": "Q4949324",
+        "party": "Frente Polisario",
         "source": "https://es.wikipedia.org/wiki/Anexo:Jefes_de_Estado_y_de_Gobierno_actuales"
       },
       "geometry": {
@@ -12878,6 +13514,9 @@
         },
         "bio": "Es primer ministro de República de China desde mayo de 2024.",
         "wikiUrl": "https://es.wikipedia.org/wiki/Cho_Jung-tai",
+        "wikiTitle": "Cho Jung-tai",
+        "wikidata": "Q5116472",
+        "party": "Partido Democrático Progresista",
         "source": "https://es.wikipedia.org/wiki/Anexo:Jefes_de_Estado_y_de_Gobierno_actuales"
       },
       "geometry": {
@@ -12907,6 +13546,9 @@
         },
         "bio": "Es primer ministro de Transnistria desde mayo de 2022.",
         "wikiUrl": "https://es.wikipedia.org/wiki/Aleksandr_Rozenberg",
+        "wikiTitle": "Aleksandr Rozenberg",
+        "wikidata": "Q110644463",
+        "party": "político independiente",
         "source": "https://es.wikipedia.org/wiki/Anexo:Jefes_de_Estado_y_de_Gobierno_actuales"
       },
       "geometry": {
@@ -12936,6 +13578,9 @@
         },
         "bio": "Es presidenta de la Comisión Europea de Unión Europea desde diciembre de 2019.",
         "wikiUrl": "https://es.wikipedia.org/wiki/Ursula_von_der_Leyen",
+        "wikiTitle": "Ursula von der Leyen",
+        "wikidata": "Q60772",
+        "party": "Unión Demócrata Cristiana",
         "source": "https://es.wikipedia.org/wiki/Anexo:Jefes_de_Estado_y_de_Gobierno_actuales"
       },
       "geometry": {
@@ -12943,6 +13588,37 @@
         "coordinates": [
           7.752222222,
           48.573333333
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "leader-bn-hassanal-bolkiah",
+      "properties": {
+        "name": "Hassanal Bolkiah",
+        "leader": "Hassanal Bolkiah",
+        "country": "Brunéi",
+        "role": "Sultán y primer ministro",
+        "roleGroup": "Monarquía",
+        "continent": "Asia",
+        "flag": "🇧🇳",
+        "inOfficeSince": "1984-01-01",
+        "temporal": {
+          "range": {
+            "from": "1984-01-01"
+          }
+        },
+        "bio": "Es sultán y primer ministro de Brunéi desde enero de 1984.",
+        "wikiUrl": "https://es.wikipedia.org/wiki/Hassanal_Bolkiah",
+        "wikiTitle": "Hassanal Bolkiah",
+        "wikidata": "Q57327",
+        "source": "https://es.wikipedia.org/wiki/Anexo:Jefes_de_Estado_y_de_Gobierno_actuales"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.916666666,
+          4.916666666
         ]
       }
     },
@@ -12965,6 +13641,8 @@
         },
         "bio": "Es primer ministro de Guinea-Bisáu desde noviembre de 2025.",
         "wikiUrl": "https://es.wikipedia.org/wiki/Il%C3%ADdio_Vieira_T%C3%A9",
+        "wikiTitle": "Ilídio Vieira Té",
+        "wikidata": "Q96966766",
         "source": "https://es.wikipedia.org/wiki/Anexo:Jefes_de_Estado_y_de_Gobierno_actuales"
       },
       "geometry": {
@@ -12994,6 +13672,9 @@
         },
         "bio": "Es primer ministro de Mauricio desde noviembre de 2024.",
         "wikiUrl": "https://es.wikipedia.org/wiki/Navinchandra_Ramgoolam",
+        "wikiTitle": "Navinchandra Ramgoolam",
+        "wikidata": "Q57836",
+        "party": "Partido Laborista de Mauricio",
         "source": "https://es.wikipedia.org/wiki/Anexo:Jefes_de_Estado_y_de_Gobierno_actuales"
       },
       "geometry": {
@@ -13023,6 +13704,8 @@
         },
         "bio": "Es primer ministro de Moldavia desde noviembre de 2025.",
         "wikiUrl": "https://es.wikipedia.org/wiki/Eugen_Osmochescu",
+        "wikiTitle": "Eugen Osmochescu",
+        "wikidata": "Q136687355",
         "source": "https://es.wikipedia.org/wiki/Anexo:Jefes_de_Estado_y_de_Gobierno_actuales"
       },
       "geometry": {
@@ -13030,6 +13713,37 @@
         "coordinates": [
           28.835277777,
           47.022777777
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "leader-mz-maria-benvinda-levy",
+      "properties": {
+        "name": "Maria Benvinda Levy",
+        "leader": "Maria Benvinda Levy",
+        "country": "Mozambique",
+        "role": "Primera ministra",
+        "roleGroup": "Jefatura de Gobierno",
+        "continent": "África",
+        "flag": "🇲🇿",
+        "inOfficeSince": "2025-01-01",
+        "temporal": {
+          "range": {
+            "from": "2025-01-01"
+          }
+        },
+        "bio": "Es primera ministra de Mozambique desde enero de 2025.",
+        "wikiUrl": "https://es.wikipedia.org/wiki/Maria_Benvinda_Levy",
+        "wikiTitle": "Maria Benvinda Levy",
+        "wikidata": "Q6761049",
+        "source": "https://es.wikipedia.org/wiki/Anexo:Jefes_de_Estado_y_de_Gobierno_actuales"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.573333333,
+          -25.968888888
         ]
       }
     },
@@ -13052,6 +13766,9 @@
         },
         "bio": "Es primer ministro de San Vicente y las Granadinas desde noviembre de 2025.",
         "wikiUrl": "https://es.wikipedia.org/wiki/Godwin_Friday",
+        "wikiTitle": "Godwin Friday",
+        "wikidata": "Q28319076",
+        "party": "Nuevo Partido Democrático",
         "source": "https://es.wikipedia.org/wiki/Anexo:Jefes_de_Estado_y_de_Gobierno_actuales"
       },
       "geometry": {
@@ -13081,6 +13798,9 @@
         },
         "bio": "Es primer ministro de Senegal desde enero de 2024.",
         "wikiUrl": "https://es.wikipedia.org/wiki/Ousmane_Sonko",
+        "wikiTitle": "Ousmane Sonko",
+        "wikidata": "Q56312650",
+        "party": "Patriotas Africanos de Senegal por el Trabajo, la Ética y la Fraternidad",
         "source": "https://es.wikipedia.org/wiki/Anexo:Jefes_de_Estado_y_de_Gobierno_actuales"
       },
       "geometry": {
@@ -13088,35 +13808,6 @@
         "coordinates": [
           -17.4677,
           14.7167
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "leader-vu-jotham-napat",
-      "properties": {
-        "name": "Jotham Napat",
-        "leader": "Jotham Napat",
-        "country": "Vanuatu",
-        "role": "Primer ministro",
-        "roleGroup": "Jefatura de Gobierno",
-        "continent": "Oceanía",
-        "flag": "🇻🇺",
-        "inOfficeSince": "2016-01-01",
-        "temporal": {
-          "range": {
-            "from": "2016-01-01"
-          }
-        },
-        "bio": "Es primer ministro de Vanuatu desde enero de 2016.",
-        "wikiUrl": "https://es.wikipedia.org/wiki/Jotham_Napat",
-        "source": "https://es.wikipedia.org/wiki/Anexo:Jefes_de_Estado_y_de_Gobierno_actuales"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          168.316667,
-          -17.73333
         ]
       }
     }

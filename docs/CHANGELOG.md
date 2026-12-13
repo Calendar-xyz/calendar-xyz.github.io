@@ -7,7 +7,8 @@ Record of shipped changes. Open work lives in `ROADMAP.md`.
 - **Generated from the API, not hand-written.** `scripts/fetch-world-leaders.mjs` (also `pnpm fetch:leaders`) reads the current-leaders roster through the Wikipedia API, resolves every country and person to a Wikidata QID (pageprops, following redirects) and takes the office start date, capital coordinates, ISO code, continent and English labels from Wikidata. People whose Wikidata statement has no date fall back to their article intro. One row per office: head of state and head of government when they are different people.
 - **267 new mandates** (443 features; 340 open offices across ~205 states, including associated and partially recognised states). Parallel or alternative governments on the page (Libya, Sudan, Belarus opposition, Myanmar NUG, Sovereign Order of Malta…) are excluded by name. Hand-curated history for Spain, France, Germany, Italy and Portugal is untouched: a country that already has an open mandate for an office is skipped, never replaced.
 - **Coverage guard:** the world-leaders test now also requires at least 190 countries with an open mandate, on top of unique ids, no overlaps, one open per country and role, and ranges inside the calendar.
-- Known gaps: 7 dates are year-precision (stored as January 1), the generated rows have no portrait (role icon), and `party` is not filled for them.
+- **Party** comes from Wikidata's current membership (no end date; 173 of 259 generated rows — blank when the person has none or only historical ones). Each generated feature also carries `wikidata` (QID) and `wikiTitle`, ready for portraits.
+- Known gaps: 6 dates are year-precision (the sources only give the year, stored as January 1), and the generated rows have no portrait yet (role icon).
 
 ## Data coverage strip
 
