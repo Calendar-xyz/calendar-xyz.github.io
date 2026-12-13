@@ -4,6 +4,7 @@ import 'leaflet.heat';
 import type { GeoFeature } from '../../time/temporal-types';
 import type { LayerManifest } from '../../manifests/layer-manifest';
 import { filterActiveFeatures, readField } from '../../taxonomy/compute-dimensions';
+import { markerOffsets } from '../marker-collision';
 import {
   resolveMarkerBadge,
   resolveMarkerColor,
@@ -94,6 +95,31 @@ export function renderDataLayer(
   const escapeAttr = (val: string): string =>
     val.replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[c] || c);
 
+  // Several active point features can share one coordinate (a king and a head
+  // of government both on the capital). Count them per coordinate and give each
+  // one the next offset of `markerOffsets`, so no marker is hidden under
+  // another. Layers that set `style.dedupeMarkers` never get here twice.
+  const coordinateCounts = new Map<string, number>();
+  const coordinateIndexes = new Map<string, number>();
+  if (manifest.kind === 'point') {
+    for (const feature of rendered) {
+      if (feature.geometry.type !== 'Point') continue;
+      const key = feature.geometry.coordinates.join(',');
+      coordinateCounts.set(key, (coordinateCounts.get(key) ?? 0) + 1);
+    }
+  }
+
+  function positionFor(feature: GeoJSON.Feature, latlng: L.LatLng): L.LatLng {
+    if (feature.geometry.type !== 'Point') return latlng;
+    const key = feature.geometry.coordinates.join(',');
+    const total = coordinateCounts.get(key) ?? 1;
+    if (total <= 1) return latlng;
+    const index = coordinateIndexes.get(key) ?? 0;
+    coordinateIndexes.set(key, index + 1);
+    const offset = markerOffsets(total)[index] ?? { lng: 0, lat: 0 };
+    return L.latLng(latlng.lat + offset.lat, latlng.lng + offset.lng);
+  }
+
   const pointToLayer =
     manifest.kind === 'point' && (iconDimension || colorField || badgeField || imageField)
       ? (feature: GeoJSON.Feature, latlng: L.LatLng) => {
@@ -137,7 +163,7 @@ export function renderDataLayer(
             `<span class="category-marker-icon__circle"${circleStyle}>${content}</span>` +
             (badge ? `<span class="category-marker-icon__badge">${badge}</span>` : '');
 
-          return L.marker(latlng, {
+          return L.marker(positionFor(feature, latlng), {
             icon: L.divIcon({ html, className: markerClass, iconSize }),
           });
         }

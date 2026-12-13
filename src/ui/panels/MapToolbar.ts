@@ -75,6 +75,10 @@ export function mountMapToolbar(
     calendarOpen = open;
     popover.hidden = !open;
     chip.setAttribute('aria-expanded', String(open));
+    // While open it behaves as a dialog: assistive tech treats the page behind
+    // as unavailable, and Tab is kept inside (see the keydown listener below).
+    if (open) popover.setAttribute('aria-modal', 'true');
+    else popover.removeAttribute('aria-modal');
     // Opening always starts at the days view of the current selection; a
     // level left over from the last visit is a dead end for a jump.
     if (open) calendarBar?.reset();
@@ -237,6 +241,25 @@ export function mountMapToolbar(
   });
 
   // ---- dismissal --------------------------------------------------------
+
+  // The date popover is marked aria-modal, so Tab must not escape it to the
+  // map controls behind. Cycle through the popover's own enabled controls.
+  popover.addEventListener('keydown', (event) => {
+    if (!calendarOpen || event.key !== 'Tab') return;
+    const focusable = Array.from(popover.querySelectorAll<HTMLElement>('button, input')).filter(
+      (element) => !element.hasAttribute('disabled') && element.tabIndex >= 0 && element.getClientRects().length > 0,
+    );
+    if (focusable.length === 0) return;
+    const first = focusable[0];
+    const last = focusable[focusable.length - 1];
+    if (event.shiftKey && document.activeElement === first) {
+      event.preventDefault();
+      last.focus();
+    } else if (!event.shiftKey && document.activeElement === last) {
+      event.preventDefault();
+      first.focus();
+    }
+  });
 
   document.addEventListener('pointerdown', (event) => {
     if (container.contains(event.target as Node)) return;

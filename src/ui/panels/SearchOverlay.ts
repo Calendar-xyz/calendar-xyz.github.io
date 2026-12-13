@@ -15,6 +15,7 @@ import { escapeHtml } from '../escape-html';
 import { icons } from '../icons';
 import { formatCoordinates, formatInfoFieldHtml, isAllowedUrl } from './info-field-format';
 import type { LightboxApi } from './Lightbox';
+import type { Language } from '../language';
 
 export function featureLabel(feature: GeoFeature, strings: Record<string, string>): string {
   const props = feature.properties;
@@ -27,6 +28,7 @@ export function mountSearchOverlay(
   layers: LoadedLayer[],
   strings: Record<string, string>,
   lightbox: LightboxApi,
+  locale: Language = 'en',
 ): void {
   container.innerHTML = `
     <button type="button" class="control-btn control-btn--search" aria-controls="map-search-panel" aria-expanded="false" aria-label="${t('search.openLabel', strings)}">${icons.search}</button>
@@ -169,7 +171,7 @@ export function mountSearchOverlay(
       .map((def) => formatInfoFieldHtml(def, readField(feature, def.field)))
       .join('');
 
-    infoEl.innerHTML = `<p>${describeTemporalStatus(feature, date, strings, state.calendarSystem)}</p>${regionLine}${coordinatesLine}${siblingGallery}${infoFieldLines}`;
+    infoEl.innerHTML = `<p>${describeTemporalStatus(feature, date, strings, state.calendarSystem, locale)}</p>${regionLine}${coordinatesLine}${siblingGallery}${infoFieldLines}`;
 
     // Gallery info fields (formatInfoFieldHtml, image type with >1 value)
     // render as plain buttons with the image list stashed in a data
@@ -230,7 +232,7 @@ export function mountSearchOverlay(
     const state = store.get();
     const visibleLayers = layers.filter((layer) => !state.hiddenLayerIds.has(layer.manifest.id));
     const entries = getFeaturesOnDate(visibleLayers, state.activeFilters, state.selectedDate);
-    const dateLabel = formatCalendarDate(state.selectedDate, state.calendarSystem);
+    const dateLabel = formatCalendarDate(state.selectedDate, state.calendarSystem, locale);
 
     const listHtml = entries.length
       ? `<ul class="search-day-agenda__list">${entries

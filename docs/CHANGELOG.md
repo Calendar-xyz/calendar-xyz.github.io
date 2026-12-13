@@ -2,6 +2,12 @@
 
 Record of shipped changes. Open work lives in `ROADMAP.md`.
 
+## Markers, language and focus
+
+- **Markers that share a coordinate no longer stack.** Two active features on the same point (a country's king and its head of government, both mapped to the capital) are drawn with a small deterministic offset (~10 km) so both stay visible and clickable; `src/engine/space/marker-collision.ts` with tests. Layers that use `style.dedupeMarkers` are unaffected.
+- **Dates follow the active language.** The day agenda and the temporal-status line of the detail panel were always formatted in English; they now use the loaded locale (`mountSearchOverlay(..., locale)` and `describeTemporalStatus(..., locale)`), so a Spanish session shows `15 de junio de 1995`.
+- **The date dialog traps focus.** While open it sets `aria-modal="true"` and Tab/Shift+Tab cycle inside it instead of reaching the map controls behind; Escape still closes and returns focus to the chip.
+
 ## Shareable dates (`?date=`)
 
 - **The selected date lives in the URL.** `?date=1995-06-15` opens the world on that day (validated against `calendar.min/max`; malformed or out-of-range values fall back to the manifest default), and the parameter is rewritten as the selection changes, so a date can be linked, reloaded or bookmarked. The helper is `src/engine/time/calendar-url.ts` with its own tests.

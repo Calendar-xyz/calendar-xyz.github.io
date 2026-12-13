@@ -163,7 +163,7 @@ async function bootstrap(): Promise<void> {
   await calendarSystemLoaded;
   mountPanelRight(document.querySelector('#panel-right-filters')!, store, loadedLayers, strings);
   const lightbox = mountLightbox(document.querySelector('#lightbox')!, strings);
-  mountSearchOverlay(document.querySelector('#search-overlay')!, store, loadedLayers, strings, lightbox);
+  mountSearchOverlay(document.querySelector('#search-overlay')!, store, loadedLayers, strings, lightbox, language);
   mountLayerControl(document.querySelector('#layer-control')!, store, strings, {
     mapAdapter,
     baseLayerConfigs: appManifest.baseLayers,

@@ -9,10 +9,11 @@ export function describeTemporalStatus(
   date: Date,
   strings: Record<string, string>,
   system: CalendarSystem = 'gregorian',
+  locale = 'en',
 ): string {
   const temporal = feature.properties.temporal;
   const active = isActiveOn(feature, date);
-  const formatDate = (iso: string) => (system === 'gregorian' ? iso : formatCalendarDate(iso, system));
+  const formatDate = (iso: string) => (system === 'gregorian' ? iso : formatCalendarDate(iso, system, locale));
 
   if (!temporal) return t('temporalStatus.alwaysActive', strings);
 
