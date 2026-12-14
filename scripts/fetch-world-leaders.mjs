@@ -88,6 +88,7 @@ const START_OVERRIDES = new Map([
   ['vanuatu|jotham napat', '2025-02-11'],
   ['senegal|ousmane sonko', '2024-04-02'],
   ['mozambique|maria benvinda levy', '2025-01-15'],
+  ['brunei|hassanal bolkiah', '1967-10-05'],
 ]);
 
 async function fetchJson(url) {
@@ -479,7 +480,7 @@ async function main() {
   // page still lists Serbia's interim Brnabić (the presidency list has Čupić
   // since 2026-11-19) and models Iran's head of state as the Supreme Leader
   // while the data's presidency group holds the president.
-  const KNOWN_CONFLICTS = new Set(['iran|presidencia', 'serbia|presidencia']);
+  const KNOWN_CONFLICTS = new Set(['serbia|presidencia']);
   const seenGroups = new Set();
   for (const row of rows) {
     const rawKey = norm(row.country);

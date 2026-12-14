@@ -75,6 +75,21 @@ async function pageimages(titles, lang = 'es') {
   return map;
 }
 
+async function articleImage(title, lang) {
+  const data = await fetchJson(
+    `https://${lang}.wikipedia.org/w/api.php?action=query&format=json&formatversion=2&redirects=1` +
+      `&prop=images&imlimit=50&titles=${encodeURIComponent(title)}`,
+  );
+  const files = (data.query?.pages?.[0]?.images ?? []).map((image) => image.title.replace(/^(File|Ficheiro):/, ''));
+  return (
+    files.find(
+      (file) =>
+        /\.(jpe?g|png)$/i.test(file) &&
+        !/logo|flag|icon|commons|wikidata|edit|question|ambox|symbol|vote|login/i.test(file),
+    ) ?? null
+  );
+}
+
 async function searchCommons(title) {
   const data = await fetchJson(
     `https://commons.wikimedia.org/w/api.php?action=query&format=json&formatversion=2&list=search` +
@@ -127,14 +142,27 @@ async function main() {
   }
 
   const images = await pageimages([...byTitle.keys()], 'es');
-  const missingTitles = [...byTitle.keys()].filter((title) => !images.has(title));
-  if (missingTitles.length) {
-    const english = await pageimages(missingTitles, 'en');
-    for (const [title, image] of english) images.set(title, image);
+  let missingTitles = [...byTitle.keys()].filter((title) => !images.has(title));
+  for (const lang of ['en', 'pt', 'it']) {
+    if (!missingTitles.length) break;
+    const fallback = await pageimages(missingTitles, lang);
+    for (const [title, image] of fallback) images.set(title, image);
+    missingTitles = missingTitles.filter((title) => !images.has(title));
   }
-  // Last resort for people without a lead image: the first bitmap result on
-  // Commons. The file page and its credit are stored with the portrait, so a
-  // wrong hit is visible and easy to correct.
+  // People without a lead image: first bitmap in the article's own images.
+  for (const title of [...byTitle.keys()].filter((entry) => !images.has(entry))) {
+    for (const lang of ['es', 'en', 'pt', 'it']) {
+      const file = await articleImage(title, lang);
+      if (file) {
+        images.set(title, file);
+        break;
+      }
+      await sleep(250);
+    }
+  }
+  // Last resort: the first bitmap result on Commons. The file page and its
+  // credit are stored with the portrait, so a wrong hit is visible and easy
+  // to correct.
   for (const title of [...byTitle.keys()].filter((entry) => !images.has(entry))) {
     const file = await searchCommons(title);
     if (file) images.set(title, file);

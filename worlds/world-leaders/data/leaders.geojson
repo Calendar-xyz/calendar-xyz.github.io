@@ -1399,10 +1399,10 @@
             "from": "2024-01-14"
           }
         },
-        "portraitCredit": "Frankie Fouganthin · CC BY 4.0",
-        "portraitLicense": "CC BY 4.0",
-        "portraitLicenseUrl": "https://creativecommons.org/licenses/by/4.0",
-        "portraitSource": "https://commons.wikimedia.org/wiki/File:State_visit_by_King_Frederik_X_of_Denmark_in_2024_03.jpg"
+        "portraitCredit": "Finnish Government · CC BY 2.0",
+        "portraitLicense": "CC BY 2.0",
+        "portraitLicenseUrl": "https://creativecommons.org/licenses/by/2.0",
+        "portraitSource": "https://commons.wikimedia.org/wiki/File:King_Frederik_X_in_2025.jpg"
       },
       "geometry": {
         "type": "Point",
@@ -1590,7 +1590,7 @@
         "leader": "Masoud Pezeshkian",
         "country": "Irán",
         "role": "Presidente",
-        "roleGroup": "Presidencia",
+        "roleGroup": "Jefatura de Gobierno",
         "continent": "Asia",
         "party": "Independiente (reformista)",
         "flag": "🇮🇷",
@@ -15624,13 +15624,13 @@
         "roleGroup": "Monarquía",
         "continent": "Asia",
         "flag": "🇧🇳",
-        "inOfficeSince": "1984-01-01",
+        "inOfficeSince": "1967-10-05",
         "temporal": {
           "range": {
-            "from": "1984-01-01"
+            "from": "1967-10-05"
           }
         },
-        "bio": "Es sultán y primer ministro de Brunéi desde enero de 1984.",
+        "bio": "Es sultán y primer ministro de Brunéi desde octubre de 1967.",
         "wikiUrl": "https://es.wikipedia.org/wiki/Hassanal_Bolkiah",
         "wikiTitle": "Hassanal Bolkiah",
         "wikidata": "Q57327",
@@ -15779,7 +15779,12 @@
         "wikiUrl": "https://es.wikipedia.org/wiki/Maria_Benvinda_Levy",
         "wikiTitle": "Maria Benvinda Levy",
         "wikidata": "Q6761049",
-        "source": "https://es.wikipedia.org/wiki/Anexo:Jefes_de_Estado_y_de_Gobierno_actuales"
+        "source": "https://es.wikipedia.org/wiki/Anexo:Jefes_de_Estado_y_de_Gobierno_actuales",
+        "portrait": "worlds/world-leaders/assets/portraits/mz-maria-benvinda-levy.png",
+        "portraitCredit": "Everaldo Coelho and YellowIcon ; · LGPL",
+        "portraitLicense": "LGPL",
+        "portraitLicenseUrl": "http://www.gnu.org/licenses/lgpl.html",
+        "portraitSource": "https://commons.wikimedia.org/wiki/File:Crystal_Clear_app_demo.png"
       },
       "geometry": {
         "type": "Point",
@@ -16065,6 +16070,41 @@
         "coordinates": [
           1.5218,
           42.5063
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "leader-ir-mojtaba-jamenei",
+      "properties": {
+        "name": "Mojtaba Jameneí",
+        "leader": "Mojtaba Jameneí",
+        "country": "Irán",
+        "role": "Líder supremo",
+        "roleGroup": "Presidencia",
+        "continent": "Asia",
+        "flag": "🇮🇷",
+        "inOfficeSince": "2026-03-08",
+        "temporal": {
+          "range": {
+            "from": "2026-03-08"
+          }
+        },
+        "bio": "Es líder supremo de Irán desde marzo de 2026, tras suceder a su padre Alí Jameneí.",
+        "wikiUrl": "https://es.wikipedia.org/wiki/Mochtab%C3%A1_Jamene%C3%AD",
+        "wikiTitle": "Mochtabá Jameneí",
+        "source": "https://es.wikipedia.org/wiki/Anexo:Jefes_de_Estado_y_de_Gobierno_actuales",
+        "portrait": "worlds/world-leaders/assets/portraits/ir-mojtaba-jamenei.jpg",
+        "portraitCredit": "This is a file from the Ali Khamenei website, which states in its footer , \"All Content by Khamenei.ir is licensed under a Creative Commons Attribution 4.0 International License.\" This file is licensed under the Creative Commons Attribution 4.0 International license. Attribution: Khamenei.ir You are free: to share – to copy, distribute and transmit the work to remix – to adapt the work Under the following conditions: attribution – You must give appropriate credit, provide a link to the license, and indicate if changes were made. You may do so in any reasonable manner, but not in any way that suggests the licensor endorses you or your use. https://creativecommons.org/licenses/by/4.0 CC BY 4.0 Creative Commons Attribution 4.0 true true · CC BY 4.0",
+        "portraitLicense": "CC BY 4.0",
+        "portraitLicenseUrl": "https://creativecommons.org/licenses/by/4.0",
+        "portraitSource": "https://commons.wikimedia.org/wiki/File:Portrait_of_Mojtaba_Khamenei.jpg"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          51.389,
+          35.6892
         ]
       }
     }

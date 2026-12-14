@@ -379,7 +379,7 @@
   },
   "leader-ir": {
     "role": "President",
-    "roleGroup": "Presidency",
+    "roleGroup": "Head of Government",
     "country": "Iran",
     "continent": "Asia",
     "bio": "Iranian physician and politician, President of the Islamic Republic of Iran since July 2024.",
@@ -3218,5 +3218,12 @@
     "country": "Andorra",
     "continent": "Europe",
     "bio": "Co-Prince of Andorra since May 2017, as President of France."
+  },
+  "leader-ir-mojtaba-jamenei": {
+    "role": "Supreme Leader",
+    "roleGroup": "Presidency",
+    "country": "Iran",
+    "continent": "Asia",
+    "bio": "Supreme Leader of Iran since March 2026, succeeding his father Ali Khamenei."
   }
 }
