@@ -75,6 +75,18 @@ async function pageimages(titles, lang = 'es') {
   return map;
 }
 
+async function searchCommons(title) {
+  const data = await fetchJson(
+    `https://commons.wikimedia.org/w/api.php?action=query&format=json&formatversion=2&list=search` +
+      `&srnamespace=6&srlimit=3&srsearch=${encodeURIComponent(title)}`,
+  );
+  for (const hit of data.query?.search ?? []) {
+    const file = hit.title.replace(/^File:/, '');
+    if (/\.(jpe?g|png)$/i.test(file)) return file;
+  }
+  return null;
+}
+
 async function imageinfo(files) {
   const map = new Map();
   for (let i = 0; i < files.length; i += 50) {
@@ -119,6 +131,14 @@ async function main() {
   if (missingTitles.length) {
     const english = await pageimages(missingTitles, 'en');
     for (const [title, image] of english) images.set(title, image);
+  }
+  // Last resort for people without a lead image: the first bitmap result on
+  // Commons. The file page and its credit are stored with the portrait, so a
+  // wrong hit is visible and easy to correct.
+  for (const title of [...byTitle.keys()].filter((entry) => !images.has(entry))) {
+    const file = await searchCommons(title);
+    if (file) images.set(title, file);
+    await sleep(300);
   }
   console.log(`pageimages: ${images.size} of ${byTitle.size} titles`);
 

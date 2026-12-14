@@ -22,6 +22,19 @@ const world = read('worlds/world-leaders/world.json') as { calendar: { min: stri
 const geojson = read('worlds/world-leaders/data/leaders.geojson') as { features: LeadershipFeature[] };
 const time = (iso: string) => new Date(`${iso}T00:00:00Z`).getTime();
 
+// Bosnia's tripartite presidency, San Marino's two captains regent and
+// Andorra's two co-princes are collective offices: several people hold the same
+// role at once, so the one-open and no-overlap rules do not apply to them.
+const COLLECTIVE = new Set(['bosnia y herzegovina', 'san marino', 'andorra']);
+const isCollective = (group: string) =>
+  COLLECTIVE.has(
+    group
+      .split(' / ')[0]
+      .normalize('NFD')
+      .replace(/[\u0300-\u036f]/g, '')
+      .toLowerCase(),
+  );
+
 function rangeOf(feature: LeadershipFeature): { from: string; to?: string } {
   const range = feature.properties.temporal?.range;
   expect(range, `missing temporal.range on ${feature.id}`).toBeDefined();
@@ -65,6 +78,7 @@ describe('world-leaders temporal data', () => {
 
   it('never overlaps two mandates of the same country and role', () => {
     for (const [group, features] of groups) {
+      if (isCollective(group)) continue;
       const sorted = [...features].sort((a, b) => time(rangeOf(a).from) - time(rangeOf(b).from));
       for (let i = 1; i < sorted.length; i++) {
         const previous = rangeOf(sorted[i - 1]);
@@ -79,6 +93,7 @@ describe('world-leaders temporal data', () => {
 
   it('has exactly one open mandate per country and role', () => {
     for (const [group, features] of groups) {
+      if (isCollective(group)) continue;
       const open = features.filter((feature) => !rangeOf(feature).to);
       expect(open.length, `${group}: ${open.map((feature) => feature.properties.leader).join(', ')}`).toBe(1);
     }

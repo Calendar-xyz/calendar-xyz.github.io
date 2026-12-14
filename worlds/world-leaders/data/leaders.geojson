@@ -1330,7 +1330,11 @@
           "range": {
             "from": "2013-04-30"
           }
-        }
+        },
+        "portraitCredit": "ぽこ太郎 · CC BY-SA 3.0",
+        "portraitLicense": "CC BY-SA 3.0",
+        "portraitLicenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "portraitSource": "https://commons.wikimedia.org/wiki/File:20140309_Guillermo_Alejandro_Moscoso_pitcher_of_the_Yokohama_DeNA_BayStars,_at_Yokohama_Stadium.JPG"
       },
       "geometry": {
         "type": "Point",
@@ -1394,7 +1398,11 @@
           "range": {
             "from": "2024-01-14"
           }
-        }
+        },
+        "portraitCredit": "Frankie Fouganthin · CC BY 4.0",
+        "portraitLicense": "CC BY 4.0",
+        "portraitLicenseUrl": "https://creativecommons.org/licenses/by/4.0",
+        "portraitSource": "https://commons.wikimedia.org/wiki/File:State_visit_by_King_Frederik_X_of_Denmark_in_2024_03.jpg"
       },
       "geometry": {
         "type": "Point",
@@ -5308,7 +5316,12 @@
         },
         "bio": "Político independiente, primer ministro entre 1978 y 1979.",
         "wikiUrl": "https://es.wikipedia.org/wiki/Carlos_da_Mota_Pinto",
-        "source": "https://es.wikipedia.org/wiki/Primer_ministro_de_Portugal"
+        "source": "https://es.wikipedia.org/wiki/Primer_ministro_de_Portugal",
+        "portrait": "worlds/world-leaders/assets/portraits/pt-carlos-da-mota-pinto.jpg",
+        "portraitCredit": "JnpoJuwan · CC0",
+        "portraitLicense": "CC0",
+        "portraitLicenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "portraitSource": "https://commons.wikimedia.org/wiki/File:Placa_-_Rua_Carlos_Alberto_da_Mota_Pinto,_Lisboa_03.jpg"
       },
       "geometry": {
         "type": "Point",
@@ -6452,7 +6465,12 @@
         "wikiTitle": "Haibatulá Ajundzadá",
         "wikidata": "Q24237654",
         "party": "talibán",
-        "source": "https://es.wikipedia.org/wiki/Anexo:Jefes_de_Estado_y_de_Gobierno_actuales"
+        "source": "https://es.wikipedia.org/wiki/Anexo:Jefes_de_Estado_y_de_Gobierno_actuales",
+        "portrait": "worlds/world-leaders/assets/portraits/af-haibatula-ajundzada.png",
+        "portraitCredit": "Office of the Chief of Staff to the Prime Minister of Afghanistan · Public domain",
+        "portraitLicense": "Public domain",
+        "portraitLicenseUrl": "https://commons.wikimedia.org/wiki/File:Hibatullah_Akhundzada_OCS_wordmark.png",
+        "portraitSource": "https://commons.wikimedia.org/wiki/File:Hibatullah_Akhundzada_OCS_wordmark.png"
       },
       "geometry": {
         "type": "Point",
@@ -6790,78 +6808,6 @@
         "coordinates": [
           -61.844722222,
           17.121111111
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "leader-sa-salman-bin-abdulaziz",
-      "properties": {
-        "name": "Salmán bin Abdulaziz",
-        "leader": "Salmán bin Abdulaziz",
-        "country": "Arabia Saudita",
-        "role": "Rey",
-        "roleGroup": "Monarquía",
-        "continent": "Asia",
-        "flag": "🇸🇦",
-        "inOfficeSince": "2015-01-23",
-        "temporal": {
-          "range": {
-            "from": "2015-01-23"
-          }
-        },
-        "bio": "Es rey de Arabia Saudita desde enero de 2015.",
-        "wikiUrl": "https://es.wikipedia.org/wiki/Salm%C3%A1n_bin_Abdulaziz",
-        "wikiTitle": "Salmán bin Abdulaziz",
-        "wikidata": "Q367825",
-        "source": "https://es.wikipedia.org/wiki/Anexo:Jefes_de_Estado_y_de_Gobierno_actuales",
-        "portrait": "worlds/world-leaders/assets/portraits/sa-salman-bin-abdulaziz.jpg",
-        "portraitCredit": "Ron Przysucha - U.S. Department of State from United States · Public domain",
-        "portraitLicense": "Public domain",
-        "portraitLicenseUrl": "https://commons.wikimedia.org/wiki/File:King_Salman_in_Jeddah_(48119284576)_(cropped).jpg",
-        "portraitSource": "https://commons.wikimedia.org/wiki/File:King_Salman_in_Jeddah_(48119284576)_(cropped).jpg"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          46.715,
-          24.638333333
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "leader-sa-mohamed-bin-salman",
-      "properties": {
-        "name": "Mohamed bin Salmán",
-        "leader": "Mohamed bin Salmán",
-        "country": "Arabia Saudita",
-        "role": "Primer ministro",
-        "roleGroup": "Jefatura de Gobierno",
-        "continent": "Asia",
-        "flag": "🇸🇦",
-        "inOfficeSince": "2022-09-27",
-        "temporal": {
-          "range": {
-            "from": "2022-09-27"
-          }
-        },
-        "bio": "Es primer ministro de Arabia Saudita desde septiembre de 2022.",
-        "wikiUrl": "https://es.wikipedia.org/wiki/Mohamed_bin_Salm%C3%A1n",
-        "wikiTitle": "Mohamed bin Salmán",
-        "wikidata": "Q6892571",
-        "source": "https://es.wikipedia.org/wiki/Anexo:Jefes_de_Estado_y_de_Gobierno_actuales",
-        "portrait": "worlds/world-leaders/assets/portraits/sa-mohamed-bin-salman.jpg",
-        "portraitCredit": "وكالة الأنباء السعودية · CC BY-SA 4.0",
-        "portraitLicense": "CC BY-SA 4.0",
-        "portraitLicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-        "portraitSource": "https://commons.wikimedia.org/wiki/File:%D8%A7%D9%84%D8%B5%D9%88%D8%B1%D8%A9_%D8%A7%D9%84%D8%B1%D8%B3%D9%85%D9%8A%D8%A9_%D9%84%D9%84%D8%A3%D9%85%D9%8A%D8%B1_%D9%85%D8%AD%D9%85%D8%AF_%D8%A8%D9%86_%D8%B3%D9%84%D9%85%D8%A7%D9%86_%D8%A8%D9%86_%D8%B9%D8%A8%D8%AF%D8%A7%D9%84%D8%B9%D8%B2%D9%8A%D8%B2_%D8%A2%D9%84_%D8%B3%D8%B9%D9%88%D8%AF_(%D9%85%D9%82%D8%B5%D9%88%D8%B5%D8%A9).jpg"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          46.715,
-          24.638333333
         ]
       }
     },
@@ -15823,10 +15769,10 @@
         "roleGroup": "Jefatura de Gobierno",
         "continent": "África",
         "flag": "🇲🇿",
-        "inOfficeSince": "2025-01-01",
+        "inOfficeSince": "2025-01-15",
         "temporal": {
           "range": {
-            "from": "2025-01-01"
+            "from": "2025-01-15"
           }
         },
         "bio": "Es primera ministra de Mozambique desde enero de 2025.",
@@ -15891,13 +15837,13 @@
         "roleGroup": "Jefatura de Gobierno",
         "continent": "África",
         "flag": "🇸🇳",
-        "inOfficeSince": "2024-01-01",
+        "inOfficeSince": "2024-04-02",
         "temporal": {
           "range": {
-            "from": "2024-01-01"
+            "from": "2024-04-02"
           }
         },
-        "bio": "Es primer ministro de Senegal desde enero de 2024.",
+        "bio": "Es primer ministro de Senegal desde abril de 2024.",
         "wikiUrl": "https://es.wikipedia.org/wiki/Ousmane_Sonko",
         "wikiTitle": "Ousmane Sonko",
         "wikidata": "Q56312650",
@@ -15914,6 +15860,211 @@
         "coordinates": [
           -17.4677,
           14.7167
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "leader-ba-zeljka-cvijanovic",
+      "properties": {
+        "name": "Željka Cvijanović",
+        "leader": "Željka Cvijanović",
+        "country": "Bosnia y Herzegovina",
+        "role": "Presidencia tripartita",
+        "roleGroup": "Presidencia",
+        "continent": "Europa",
+        "flag": "🇧🇦",
+        "inOfficeSince": "2022-11-16",
+        "temporal": {
+          "range": {
+            "from": "2022-11-16"
+          }
+        },
+        "bio": "Es miembro de la Presidencia tripartita de Bosnia y Herzegovina desde noviembre de 2022.",
+        "wikiUrl": "https://es.wikipedia.org/wiki/%C5%BDeljka_Cvijanovi%C4%87",
+        "wikiTitle": "Željka Cvijanović",
+        "source": "https://es.wikipedia.org/wiki/Presidencia_de_Bosnia_y_Herzegovina",
+        "portrait": "worlds/world-leaders/assets/portraits/ba-zeljka-cvijanovic.jpg",
+        "portraitCredit": "© European Union 2026 · Attribution",
+        "portraitLicense": "Attribution",
+        "portraitLicenseUrl": "https://commons.wikimedia.org/wiki/File:%C5%BDeljka_Cvijanovi%C4%87_(2026-11-25)_(cropped).jpg",
+        "portraitSource": "https://commons.wikimedia.org/wiki/File:%C5%BDeljka_Cvijanovi%C4%87_(2026-11-25)_(cropped).jpg"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          18.4131,
+          43.8563
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "leader-ba-denis-becirovic",
+      "properties": {
+        "name": "Denis Bećirović",
+        "leader": "Denis Bećirović",
+        "country": "Bosnia y Herzegovina",
+        "role": "Presidencia tripartita",
+        "roleGroup": "Presidencia",
+        "continent": "Europa",
+        "flag": "🇧🇦",
+        "inOfficeSince": "2022-11-16",
+        "temporal": {
+          "range": {
+            "from": "2022-11-16"
+          }
+        },
+        "bio": "Es miembro de la Presidencia tripartita de Bosnia y Herzegovina desde noviembre de 2022.",
+        "wikiUrl": "https://es.wikipedia.org/wiki/Denis_Be%C4%87irovi%C4%87",
+        "wikiTitle": "Denis Bećirović",
+        "source": "https://es.wikipedia.org/wiki/Presidencia_de_Bosnia_y_Herzegovina",
+        "portrait": "worlds/world-leaders/assets/portraits/ba-denis-becirovic.jpg",
+        "portraitCredit": "© European Union 2026 · Attribution",
+        "portraitLicense": "Attribution",
+        "portraitLicenseUrl": "https://commons.wikimedia.org/wiki/File:Denis_Be%C4%87irovi%C4%87_-_March_2026.jpg",
+        "portraitSource": "https://commons.wikimedia.org/wiki/File:Denis_Be%C4%87irovi%C4%87_-_March_2026.jpg"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          18.4131,
+          43.8563
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "leader-ba-zeljko-komsic",
+      "properties": {
+        "name": "Željko Komšić",
+        "leader": "Željko Komšić",
+        "country": "Bosnia y Herzegovina",
+        "role": "Presidencia tripartita",
+        "roleGroup": "Presidencia",
+        "continent": "Europa",
+        "flag": "🇧🇦",
+        "inOfficeSince": "2022-11-16",
+        "temporal": {
+          "range": {
+            "from": "2022-11-16"
+          }
+        },
+        "bio": "Es miembro de la Presidencia tripartita de Bosnia y Herzegovina desde noviembre de 2022.",
+        "wikiUrl": "https://es.wikipedia.org/wiki/%C5%BDeljko_Kom%C5%A1i%C4%87",
+        "wikiTitle": "Željko Komšić",
+        "source": "https://es.wikipedia.org/wiki/Presidencia_de_Bosnia_y_Herzegovina",
+        "portrait": "worlds/world-leaders/assets/portraits/ba-zeljko-komsic.jpg",
+        "portraitCredit": "European Union · Attribution",
+        "portraitLicense": "Attribution",
+        "portraitLicenseUrl": "https://commons.wikimedia.org/wiki/File:%C5%BDeljko_Kom%C5%A1i%C4%87_(2025-12-17)_(cropped).jpg",
+        "portraitSource": "https://commons.wikimedia.org/wiki/File:%C5%BDeljko_Kom%C5%A1i%C4%87_(2025-12-17)_(cropped).jpg"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          18.4131,
+          43.8563
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "leader-sm-alice-mina",
+      "properties": {
+        "name": "Alice Mina",
+        "leader": "Alice Mina",
+        "country": "San Marino",
+        "role": "Capitán regente",
+        "roleGroup": "Presidencia",
+        "continent": "Europa",
+        "flag": "🇸🇲",
+        "inOfficeSince": "2026-10-01",
+        "temporal": {
+          "range": {
+            "from": "2026-10-01"
+          }
+        },
+        "bio": "Es capitana regente de San Marino desde octubre de 2026.",
+        "wikiUrl": "https://es.wikipedia.org/wiki/Alice_Mina",
+        "wikiTitle": "Alice Mina",
+        "source": "https://es.wikipedia.org/wiki/Capitanes_Regentes_de_San_Marino",
+        "portrait": "worlds/world-leaders/assets/portraits/sm-alice-mina.jpg",
+        "portraitCredit": "Fotograf unbekannt. Familienarchiv Schulthess, Horgen · Public domain",
+        "portraitLicense": "Public domain",
+        "portraitLicenseUrl": "https://commons.wikimedia.org/wiki/File:Mina_u_Emil_Streuli_mit_Adele_u_Alice_um_1900.jpg",
+        "portraitSource": "https://commons.wikimedia.org/wiki/File:Mina_u_Emil_Streuli_mit_Adele_u_Alice_um_1900.jpg"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.4578,
+          43.9424
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "leader-sm-vladimiro-selva",
+      "properties": {
+        "name": "Vladimiro Selva",
+        "leader": "Vladimiro Selva",
+        "country": "San Marino",
+        "role": "Capitán regente",
+        "roleGroup": "Presidencia",
+        "continent": "Europa",
+        "flag": "🇸🇲",
+        "inOfficeSince": "2026-10-01",
+        "temporal": {
+          "range": {
+            "from": "2026-10-01"
+          }
+        },
+        "bio": "Es capitán regente de San Marino desde octubre de 2026.",
+        "wikiUrl": "https://es.wikipedia.org/wiki/Vladimiro_Selva",
+        "wikiTitle": "Vladimiro Selva",
+        "source": "https://es.wikipedia.org/wiki/Capitanes_Regentes_de_San_Marino"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.4578,
+          43.9424
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "leader-ad-emmanuel-macron",
+      "properties": {
+        "name": "Emmanuel Macron",
+        "leader": "Emmanuel Macron",
+        "country": "Andorra",
+        "role": "Copríncipe",
+        "roleGroup": "Monarquía",
+        "continent": "Europa",
+        "flag": "🇦🇩",
+        "inOfficeSince": "2017-05-14",
+        "temporal": {
+          "range": {
+            "from": "2017-05-14"
+          }
+        },
+        "bio": "Es copríncipe de Andorra desde mayo de 2017, como presidente de Francia.",
+        "wikiUrl": "https://es.wikipedia.org/wiki/Emmanuel_Macron",
+        "wikiTitle": "Emmanuel Macron",
+        "source": "https://es.wikipedia.org/wiki/Copríncipes_de_Andorra",
+        "portrait": "worlds/world-leaders/assets/portraits/ad-emmanuel-macron.jpg",
+        "portraitCredit": "Nebojša Tejić · Public domain",
+        "portraitLicense": "Public domain",
+        "portraitLicenseUrl": "https://commons.wikimedia.org/wiki/File:Emmanuel_Macron_2025_(cropped).jpg",
+        "portraitSource": "https://commons.wikimedia.org/wiki/File:Emmanuel_Macron_2025_(cropped).jpg"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          1.5218,
+          42.5063
         ]
       }
     }

@@ -24,10 +24,12 @@ const ROOT = process.env.LEADERS_ROOT
 const GEOJSON = resolve(ROOT, 'worlds/world-leaders/data/leaders.geojson');
 const EN = resolve(ROOT, 'worlds/world-leaders/data/leaders.en.json');
 const ROSTER_PAGE = 'Anexo:Jefes de Estado y de Gobierno actuales';
+const ROSTER_URL = `https://es.wikipedia.org/wiki/${encodeURI(ROSTER_PAGE.replace(/ /g, '_'))}`;
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 
 const args = process.argv.slice(2);
 const write = args.includes('--write');
+const check = args.includes('--check');
 const htmlPath = args.includes('--html') ? args[args.indexOf('--html') + 1] : null;
 
 const strip = (s) =>
@@ -52,7 +54,26 @@ const norm = (s) =>
 const ROLE_RE =
   /^(presidente|presidenta|primer|primera|canciller|rey|reina|monarca|jefe|jefa|copríncipe|coprincesa|sultán|sultana|emir|líder|taoiseach|gran|príncipe|princesa|ministro|ministra|consejo|presidencia|alto representante|jeque|jequesa|emperador|emperatriz|copresidente|copresidenta|papa|gobernador|gobernadora|capitanes|capitán|premier|o le ao|príncipe|princesa|gran duque|duque|archiduque)/i;
 
-const COUNTRY_ALIASES = new Map([['eau', 'emiratos arabes unidos']]);
+const COUNTRY_ALIASES = new Map([
+  ['eau', 'emiratos arabes unidos'],
+  ['arabia saudita', 'arabia saudi'],
+]);
+
+// Names differ between the roster and the data ("Abdelfatah el-Sisi" vs
+// "Abdel Fattah el-Sisi", "Abdullah II" vs "Abdalá II"). For the staleness
+// check, two names refer to the same person when their first significant
+// token shares at least three letters: enough to spot a real change without
+// flagging transliterations.
+const nameKey = (value) =>
+  norm(value)
+    .replace(/\b(de|del|la|el|al|bin|ben|y|e|da|do|dos|das|jr)\b/g, '')
+    .replace(/\s+/g, ' ')
+    .trim();
+const samePersonName = (a, b) => {
+  const first = (value) => nameKey(value).split(' ').find(Boolean) ?? '';
+  const [fa, fb] = [first(a), first(b)];
+  return Boolean(fa && fb) && (fa === fb || fa.slice(0, 3) === fb.slice(0, 3));
+};
 // Parallel or alternative governments on the page, not states.
 const EXCLUDED_COUNTRIES = new Set([
   'consejo politico supremo',
@@ -65,6 +86,8 @@ const EXCLUDED_COUNTRIES = new Set([
 const START_OVERRIDES = new Map([
   ['chad|allamaye halina', '2024-05-23'],
   ['vanuatu|jotham napat', '2025-02-11'],
+  ['senegal|ousmane sonko', '2024-04-02'],
+  ['mozambique|maria benvinda levy', '2025-01-15'],
 ]);
 
 async function fetchJson(url) {
@@ -424,6 +447,7 @@ async function main() {
   const en = JSON.parse(await readFile(EN, 'utf8'));
 
   const openGroups = new Set();
+  const openByGroup = new Map();
   const existingCountryLabel = new Map();
   const coordsByCountry = new Map();
   const continentByCountry = new Map();
@@ -431,8 +455,11 @@ async function main() {
   for (const feature of geo.features) {
     const key = norm(feature.properties.country);
     existingCountryLabel.set(key, feature.properties.country);
-    if (feature.properties.temporal?.range && !feature.properties.temporal.range.to)
-      openGroups.add(`${key}|${feature.properties.roleGroup}`);
+    if (feature.properties.temporal?.range && !feature.properties.temporal.range.to) {
+      const groupKey = `${key}|${feature.properties.roleGroup}`;
+      openGroups.add(groupKey);
+      openByGroup.set(groupKey, feature);
+    }
     if (!coordsByCountry.has(key) && feature.geometry?.type === 'Point')
       coordsByCountry.set(key, feature.geometry.coordinates);
     if (!continentByCountry.has(key) && feature.properties.continent)
@@ -443,6 +470,17 @@ async function main() {
   const added = [];
   const pending = [];
   const skipped = [];
+  const changes = [];
+  const notes = [];
+  // Several people hold the same role at once: there is no single leader to
+  // compare against the roster.
+  const COLLECTIVE_KEYS = new Set(['bosnia y herzegovina', 'san marino', 'andorra']);
+  // Known source conflicts, reported but not counted as failures: the roster
+  // page still lists Serbia's interim Brnabić (the presidency list has Čupić
+  // since 2026-11-19) and models Iran's head of state as the Supreme Leader
+  // while the data's presidency group holds the president.
+  const KNOWN_CONFLICTS = new Set(['iran|presidencia', 'serbia|presidencia']);
+  const seenGroups = new Set();
   for (const row of rows) {
     const rawKey = norm(row.country);
     const countryKey = COUNTRY_ALIASES.get(rawKey) ?? rawKey;
@@ -457,10 +495,8 @@ async function main() {
       [row.gov, 'Jefatura de Gobierno', 'P6'],
     ]) {
       if (!officeRow) continue;
-      if (openGroups.has(`${countryKey}|${group}`)) {
-        skipped.push(`${country} / ${group}`);
-        continue;
-      }
+      const groupKey = `${countryKey}|${group}`;
+      seenGroups.add(groupKey);
       const personQid = personQidFor(officeRow.article);
       const candidates = personQid ? (positions.get(personQid) ?? []) : [];
       const forCountry = candidates.filter((p) => p.country === countryQid);
@@ -485,6 +521,32 @@ async function main() {
         start,
         prop,
       };
+      if (openGroups.has(groupKey)) {
+        skipped.push(`${country} / ${group}`);
+        if (check) {
+          if (COLLECTIVE_KEYS.has(countryKey)) {
+            // Collective office: no single leader to compare.
+          } else if (KNOWN_CONFLICTS.has(groupKey.toLowerCase())) {
+            notes.push(
+              `${country} / ${group}: ${openByGroup.get(groupKey)?.properties.leader} -> ${officeRow.person} (known source conflict)`,
+            );
+          } else {
+            const existing = openByGroup.get(groupKey);
+            if (!samePersonName(existing.properties.leader, officeRow.person)) {
+              changes.push(`${country} / ${group}: ${existing.properties.leader} -> ${officeRow.person}`);
+            } else if (
+              start &&
+              existing.properties.source === ROSTER_URL &&
+              start !== existing.properties.inOfficeSince
+            ) {
+              changes.push(
+                `${country} / ${group}: ${officeRow.person} start ${existing.properties.inOfficeSince} -> ${start}`,
+              );
+            }
+          }
+        }
+        continue;
+      }
       if (!coords) {
         pending.push({ ...base, reason: 'no coordinates' });
         continue;
@@ -501,6 +563,166 @@ async function main() {
       }
       addRow(base);
     }
+  }
+
+  // Collective offices the roster cannot express (one person per cell) and, for
+  // Bosnia, does not list: their own articles are the source.
+  const COLLECTIVE = [
+    {
+      country: 'Bosnia y Herzegovina',
+      countryEn: 'Bosnia and Herzegovina',
+      iso: 'ba',
+      flag: '🇧🇦',
+      coords: [18.4131, 43.8563],
+      group: 'Presidencia',
+      groupEn: 'Presidency',
+      role: 'Presidencia tripartita',
+      roleEn: 'Tripartite Presidency',
+      person: 'Željka Cvijanović',
+      from: '2022-11-16',
+      source: 'https://es.wikipedia.org/wiki/Presidencia_de_Bosnia_y_Herzegovina',
+      bio: 'Es miembro de la Presidencia tripartita de Bosnia y Herzegovina desde noviembre de 2022.',
+      bioEn: 'Member of the tripartite Presidency of Bosnia and Herzegovina since November 2022.',
+    },
+    {
+      country: 'Bosnia y Herzegovina',
+      countryEn: 'Bosnia and Herzegovina',
+      iso: 'ba',
+      flag: '🇧🇦',
+      coords: [18.4131, 43.8563],
+      group: 'Presidencia',
+      groupEn: 'Presidency',
+      role: 'Presidencia tripartita',
+      roleEn: 'Tripartite Presidency',
+      person: 'Denis Bećirović',
+      from: '2022-11-16',
+      source: 'https://es.wikipedia.org/wiki/Presidencia_de_Bosnia_y_Herzegovina',
+      bio: 'Es miembro de la Presidencia tripartita de Bosnia y Herzegovina desde noviembre de 2022.',
+      bioEn: 'Member of the tripartite Presidency of Bosnia and Herzegovina since November 2022.',
+    },
+    {
+      country: 'Bosnia y Herzegovina',
+      countryEn: 'Bosnia and Herzegovina',
+      iso: 'ba',
+      flag: '🇧🇦',
+      coords: [18.4131, 43.8563],
+      group: 'Presidencia',
+      groupEn: 'Presidency',
+      role: 'Presidencia tripartita',
+      roleEn: 'Tripartite Presidency',
+      person: 'Željko Komšić',
+      from: '2022-11-16',
+      source: 'https://es.wikipedia.org/wiki/Presidencia_de_Bosnia_y_Herzegovina',
+      bio: 'Es miembro de la Presidencia tripartita de Bosnia y Herzegovina desde noviembre de 2022.',
+      bioEn: 'Member of the tripartite Presidency of Bosnia and Herzegovina since November 2022.',
+    },
+    {
+      country: 'San Marino',
+      countryEn: 'San Marino',
+      iso: 'sm',
+      flag: '🇸🇲',
+      coords: [12.4578, 43.9424],
+      group: 'Presidencia',
+      groupEn: 'Presidency',
+      role: 'Capitán regente',
+      roleEn: 'Captain Regent',
+      person: 'Alice Mina',
+      from: '2026-10-01',
+      source: 'https://es.wikipedia.org/wiki/Capitanes_Regentes_de_San_Marino',
+      bio: 'Es capitana regente de San Marino desde octubre de 2026.',
+      bioEn: 'Captain Regent of San Marino since October 2026.',
+    },
+    {
+      country: 'San Marino',
+      countryEn: 'San Marino',
+      iso: 'sm',
+      flag: '🇸🇲',
+      coords: [12.4578, 43.9424],
+      group: 'Presidencia',
+      groupEn: 'Presidency',
+      role: 'Capitán regente',
+      roleEn: 'Captain Regent',
+      person: 'Vladimiro Selva',
+      from: '2026-10-01',
+      source: 'https://es.wikipedia.org/wiki/Capitanes_Regentes_de_San_Marino',
+      bio: 'Es capitán regente de San Marino desde octubre de 2026.',
+      bioEn: 'Captain Regent of San Marino since October 2026.',
+    },
+    {
+      country: 'Andorra',
+      countryEn: 'Andorra',
+      iso: 'ad',
+      flag: '🇦🇩',
+      coords: [1.5218, 42.5063],
+      group: 'Monarquía',
+      groupEn: 'Monarchy',
+      role: 'Copríncipe',
+      roleEn: 'Co-Prince',
+      person: 'Emmanuel Macron',
+      from: '2017-05-14',
+      source: 'https://es.wikipedia.org/wiki/Copríncipes_de_Andorra',
+      bio: 'Es copríncipe de Andorra desde mayo de 2017, como presidente de Francia.',
+      bioEn: 'Co-Prince of Andorra since May 2017, as President of France.',
+    },
+  ];
+  for (const office of COLLECTIVE) {
+    const groupKey = `${norm(office.country)}|${office.group}`;
+    seenGroups.add(groupKey);
+    const exists = geo.features.some(
+      (feature) =>
+        norm(feature.properties.country) === norm(office.country) &&
+        norm(feature.properties.leader) === norm(office.person),
+    );
+    if (exists) continue;
+    if (check) {
+      changes.push(`missing collective office ${office.country} / ${office.person}`);
+      continue;
+    }
+    const id = `leader-${office.iso}-${norm(office.person).replace(/\s+/g, '-')}`;
+    geo.features.push({
+      type: 'Feature',
+      id,
+      properties: {
+        name: office.person,
+        leader: office.person,
+        country: office.country,
+        role: office.role,
+        roleGroup: office.group,
+        continent: 'Europa',
+        flag: office.flag,
+        inOfficeSince: office.from,
+        temporal: { range: { from: office.from } },
+        bio: office.bio,
+        wikiUrl: `https://es.wikipedia.org/wiki/${encodeURI(office.person.replace(/ /g, '_'))}`,
+        wikiTitle: office.person,
+        source: office.source,
+      },
+      geometry: { type: 'Point', coordinates: office.coords },
+    });
+    en[id] = {
+      role: office.roleEn,
+      roleGroup: office.groupEn,
+      country: office.countryEn,
+      continent: 'Europe',
+      bio: office.bioEn,
+    };
+    added.push(`${office.country} / ${office.group} / ${office.person} (${office.from})`);
+    openGroups.add(groupKey);
+  }
+
+  if (check) {
+    for (const [groupKey, feature] of openByGroup) {
+      if (!seenGroups.has(groupKey)) {
+        changes.push(
+          `no roster office for ${feature.properties.country} / ${feature.properties.roleGroup} (${feature.properties.leader})`,
+        );
+      }
+    }
+    console.log(changes.length ? `check: ${changes.length} difference(s)` : 'check: up to date');
+    for (const change of changes) console.log('  !', change);
+    for (const note of notes) console.log('  ~', note);
+    process.exitCode = changes.length ? 1 : 0;
+    return;
   }
 
   function addRow(base) {

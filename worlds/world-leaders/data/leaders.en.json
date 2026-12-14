@@ -1448,20 +1448,6 @@
     "continent": "Americas",
     "bio": "Prime Minister of Antigua and Barbuda since June 2014."
   },
-  "leader-sa-salman-bin-abdulaziz": {
-    "role": "Monarch",
-    "roleGroup": "Monarchy",
-    "country": "Saudi Arabia",
-    "continent": "Asia",
-    "bio": "Monarch of Saudi Arabia since January 2015."
-  },
-  "leader-sa-mohamed-bin-salman": {
-    "role": "Prime Minister",
-    "roleGroup": "Head of Government",
-    "country": "Saudi Arabia",
-    "continent": "Asia",
-    "bio": "Prime Minister of Saudi Arabia since September 2022."
-  },
   "leader-dz-sifi-ghrieb": {
     "role": "Prime Minister",
     "roleGroup": "Head of Government",
@@ -3190,5 +3176,47 @@
     "country": "Senegal",
     "continent": "Africa",
     "bio": "Prime Minister of Senegal since January 2024."
+  },
+  "leader-ba-zeljka-cvijanovic": {
+    "role": "Tripartite Presidency",
+    "roleGroup": "Presidency",
+    "country": "Bosnia and Herzegovina",
+    "continent": "Europe",
+    "bio": "Member of the tripartite Presidency of Bosnia and Herzegovina since November 2022."
+  },
+  "leader-ba-denis-becirovic": {
+    "role": "Tripartite Presidency",
+    "roleGroup": "Presidency",
+    "country": "Bosnia and Herzegovina",
+    "continent": "Europe",
+    "bio": "Member of the tripartite Presidency of Bosnia and Herzegovina since November 2022."
+  },
+  "leader-ba-zeljko-komsic": {
+    "role": "Tripartite Presidency",
+    "roleGroup": "Presidency",
+    "country": "Bosnia and Herzegovina",
+    "continent": "Europe",
+    "bio": "Member of the tripartite Presidency of Bosnia and Herzegovina since November 2022."
+  },
+  "leader-sm-alice-mina": {
+    "role": "Captain Regent",
+    "roleGroup": "Presidency",
+    "country": "San Marino",
+    "continent": "Europe",
+    "bio": "Captain Regent of San Marino since October 2026."
+  },
+  "leader-sm-vladimiro-selva": {
+    "role": "Captain Regent",
+    "roleGroup": "Presidency",
+    "country": "San Marino",
+    "continent": "Europe",
+    "bio": "Captain Regent of San Marino since October 2026."
+  },
+  "leader-ad-emmanuel-macron": {
+    "role": "Co-Prince",
+    "roleGroup": "Monarchy",
+    "country": "Andorra",
+    "continent": "Europe",
+    "bio": "Co-Prince of Andorra since May 2017, as President of France."
   }
 }

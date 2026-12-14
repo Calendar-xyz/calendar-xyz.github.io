@@ -36,6 +36,9 @@ export async function createMap(container: HTMLElement, appManifest: AppManifest
   // the two built-in geographic CRSs — a custom CRS's units aren't known
   // here) stops panning past the edges of that single world.
   const isGeographicCrs = crs === undefined || crs === L.CRS.EPSG4326;
+  // Web Mercator clips near ±85.05°; using ±90 in maxBounds lets the map pan
+  // into unprojectable space.
+  const worldBounds = L.latLngBounds([-85, -180], [85, 180]);
   const map = L.map(container, {
     zoomControl: false,
     // The footer legend (app-chrome.ts's mountAttribution) already shows
@@ -45,9 +48,23 @@ export async function createMap(container: HTMLElement, appManifest: AppManifest
     // with the layers button.
     attributionControl: false,
     worldCopyJump: false,
-    ...(isGeographicCrs ? { maxBounds: L.latLngBounds([-90, -180], [90, 180]), maxBoundsViscosity: 1.0 } : {}),
+    ...(isGeographicCrs ? { maxBounds: worldBounds, maxBoundsViscosity: 1.0 } : {}),
     ...(crs ? { crs } : {}),
   }).setView(appManifest.map.center, appManifest.map.zoom);
+
+  // Stop at the zoom where the map view still fits inside the single world:
+  // zooming out further would show the page background past the tiles (the
+  // "empty borders" around the map). Recomputed on resize, because a wider
+  // viewport needs a higher minimum zoom for the world to cover it.
+  if (isGeographicCrs) {
+    const applyWorldMinZoom = (): void => {
+      const minZoom = map.getBoundsZoom(worldBounds, true);
+      map.setMinZoom(minZoom);
+      if (map.getZoom() < minZoom) map.setZoom(minZoom);
+    };
+    applyWorldMinZoom();
+    map.on('resize', applyWorldMinZoom);
+  }
 
   const baseLayers: Record<string, L.Layer> = {};
   appManifest.baseLayers.forEach((config, index) => {
