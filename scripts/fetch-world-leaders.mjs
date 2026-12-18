@@ -90,6 +90,30 @@ const START_OVERRIDES = new Map([
   ['mozambique|maria benvinda levy', '2025-01-15'],
   ['brunei|hassanal bolkiah', '1967-10-05'],
 ]);
+// The roster page lags behind for some offices; these article infoboxes
+// (`titular` and `inicio`) replace the roster's holder for that office.
+const OFFICE_ARTICLE_OVERRIDES = new Map([['serbia|presidencia', 'Presidente de Serbia']]);
+
+async function articleOfficeHolder(page) {
+  const wikitext = (
+    await fetchJson(
+      `https://es.wikipedia.org/w/api.php?action=parse&format=json&formatversion=2&prop=wikitext&page=${encodeURIComponent(page)}`,
+    )
+  ).parse.wikitext;
+  const titular = /^\|\s*titular\s*=\s*(.+)$/m.exec(wikitext)?.[1] ?? '';
+  const link = /\[\[([^\]|]+)(?:\|([^\]]+))?\]\]/.exec(titular);
+  if (!link) return null;
+  const inicio = /^\|\s*inicio\s*=\s*(.+)$/m.exec(wikitext)?.[1] ?? '';
+  const fecha = /\{\{Fecha\|(\d{1,2})\|(\d{1,2})\|(\d{4})\}\}/i.exec(inicio);
+  const start = fecha ? `${fecha[3]}-${fecha[2].padStart(2, '0')}-${fecha[1].padStart(2, '0')}` : null;
+  return {
+    role: /interin/i.test(titular) ? 'Presidente interino' : 'Presidente',
+    person: (link[2] ?? link[1]).trim(),
+    article: link[1].trim().replace(/ /g, '_'),
+    redlink: false,
+    start,
+  };
+}
 
 async function fetchJson(url) {
   for (let attempt = 0; attempt < 6; attempt++) {
@@ -428,6 +452,16 @@ async function main() {
     rows.push({ country: countryLinks[0].text, countryArticle: countryLinks[0].article, state, gov });
   }
 
+  for (const row of rows) {
+    const countryKey = COUNTRY_ALIASES.get(norm(row.country)) ?? norm(row.country);
+    const page = OFFICE_ARTICLE_OVERRIDES.get(`${countryKey}|presidencia`);
+    if (!page) continue;
+    const holder = await articleOfficeHolder(page);
+    if (!holder) continue;
+    row.state = { role: holder.role, person: holder.person, article: holder.article, redlink: false };
+    if (holder.start) START_OVERRIDES.set(`${countryKey}|${norm(holder.person)}`, holder.start);
+  }
+
   const countryQids = await resolveQids(rows.map((r) => r.countryArticle));
   const personQids = await resolveQids(rows.flatMap((r) => [r.state?.article, r.gov?.article]));
   const personQidFor = (article) => (article ? personQids.get(norm(article.replace(/_/g, ' '))) : undefined);
@@ -476,11 +510,11 @@ async function main() {
   // Several people hold the same role at once: there is no single leader to
   // compare against the roster.
   const COLLECTIVE_KEYS = new Set(['bosnia y herzegovina', 'san marino', 'andorra']);
-  // Known source conflicts, reported but not counted as failures: the roster
-  // page still lists Serbia's interim Brnabić (the presidency list has Čupić
-  // since 2026-11-19) and models Iran's head of state as the Supreme Leader
-  // while the data's presidency group holds the president.
-  const KNOWN_CONFLICTS = new Set(['serbia|presidencia']);
+  // Known source conflicts, reported but not counted as failures. None today:
+  // Serbia's roster row is replaced from its presidency article (see
+  // OFFICE_ARTICLE_OVERRIDES) and Iran's head of state is the Supreme Leader in
+  // both the roster and the data.
+  const KNOWN_CONFLICTS = new Set();
   const seenGroups = new Set();
   for (const row of rows) {
     const rawKey = norm(row.country);
@@ -627,10 +661,10 @@ async function main() {
       groupEn: 'Presidency',
       role: 'Capitán regente',
       roleEn: 'Captain Regent',
-      person: 'Alice Mina',
+      person: 'Gerardo Giovagnoli',
       from: '2026-10-01',
       source: 'https://es.wikipedia.org/wiki/Capitanes_Regentes_de_San_Marino',
-      bio: 'Es capitana regente de San Marino desde octubre de 2026.',
+      bio: 'Es capitán regente de San Marino desde octubre de 2026.',
       bioEn: 'Captain Regent of San Marino since October 2026.',
     },
     {
@@ -643,7 +677,7 @@ async function main() {
       groupEn: 'Presidency',
       role: 'Capitán regente',
       roleEn: 'Captain Regent',
-      person: 'Vladimiro Selva',
+      person: 'William Casali',
       from: '2026-10-01',
       source: 'https://es.wikipedia.org/wiki/Capitanes_Regentes_de_San_Marino',
       bio: 'Es capitán regente de San Marino desde octubre de 2026.',

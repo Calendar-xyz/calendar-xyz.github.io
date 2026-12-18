@@ -1,4 +1,4 @@
-import { readFileSync } from 'node:fs';
+import { existsSync, readFileSync } from 'node:fs';
 import { describe, expect, it } from 'vitest';
 
 // Invariants for the world-leaders mandates. The dates are hand-maintained data;
@@ -14,6 +14,10 @@ interface LeadershipFeature {
     leader: string;
     inOfficeSince?: string;
     temporal?: { range?: { from?: string; to?: string } };
+    portrait?: string;
+    portraitCredit?: string;
+    portraitLicense?: string;
+    portraitSource?: string;
   };
 }
 
@@ -110,5 +114,16 @@ describe('world-leaders temporal data', () => {
 
   it('keeps historical mandates to the current constitutional order (from 1948)', () => {
     expect(world.calendar.min).toBe('1948-01-01');
+  });
+
+  it('only links portraits that exist and carry their credit and source', () => {
+    for (const feature of geojson.features) {
+      const { portrait, portraitCredit, portraitLicense, portraitSource } = feature.properties;
+      if (!portrait) continue;
+      expect(existsSync(portrait), `missing portrait file for ${feature.id}: ${portrait}`).toBe(true);
+      expect(portraitCredit, `missing portraitCredit on ${feature.id}`).toBeTruthy();
+      expect(portraitLicense, `missing portraitLicense on ${feature.id}`).toBeTruthy();
+      expect(portraitSource, `missing portraitSource on ${feature.id}`).toBeTruthy();
+    }
   });
 });

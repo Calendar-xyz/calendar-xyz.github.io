@@ -2,6 +2,12 @@
 
 Record of shipped changes. Open work lives in `ROADMAP.md`.
 
+## San Marino, Serbia check and portraits audit
+
+- **San Marino captains regent fixed:** Alice Mina and Vladimiro Selva held the office from 2026-04-01 to 2026-09-30 (they were wrongly stored as open since October); Gerardo Giovagnoli and William Casali are the captains regent since 2026-10-01 (`Anexo`/article `Capitán regente`). `COLLECTIVE` in the fetch script now lists the current pair.
+- **Serbia check fixed:** `fetch-world-leaders.mjs` replaces the stale roster row with the holder from the `Presidente de Serbia` article (`titular` + `inicio`: Aleksandar Čupić since 2026-11-19), so `--check` prints `check: up to date` with no notes and `KNOWN_CONFLICTS` is empty.
+- **Portraits audited and cleaned:** 441 of 450 features have a portrait. Guillermo Alejandro now uses `King Willem-Alexander 2025.jpg` (the old file was a baseball pitcher with the same name); removed wrong or non-free images: Alice Mina (a 1900 family photo), Carlos da Mota Pinto (a street plaque), Maria Benvinda Levy (a Crystal Clear icon), Shaya al-Zindani (a UK minister), Haibatulá Ajundzadá (a calligraphic wordmark). Alfredo Nobre da Costa and Carlos da Mota Pinto only have non-free photos on pt.wikipedia, and Selva, Levy, Zindani and the two current San Marino regents have no free image, so they keep the role icon. `fetch-leader-portraits.mjs` no longer guesses with a Commons text search; a test checks that every linked portrait exists and carries credit, licence and source.
+
 ## Map bounds, refresh check and collective offices
 
 - **The map no longer zooms out past the world.** The minimum zoom is computed from the viewport (`getBoundsZoom(world, inside)`), so the tiles always cover the screen and no empty margins appear around the map; it is recomputed on resize. `maxBounds` now uses ±85°, Web Mercator's real limit.

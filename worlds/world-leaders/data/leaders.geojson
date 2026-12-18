@@ -1331,10 +1331,10 @@
             "from": "2013-04-30"
           }
         },
-        "portraitCredit": "ぽこ太郎 · CC BY-SA 3.0",
-        "portraitLicense": "CC BY-SA 3.0",
-        "portraitLicenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-        "portraitSource": "https://commons.wikimedia.org/wiki/File:20140309_Guillermo_Alejandro_Moscoso_pitcher_of_the_Yokohama_DeNA_BayStars,_at_Yokohama_Stadium.JPG"
+        "portraitCredit": "European Union · Attribution",
+        "portraitLicense": "Attribution",
+        "portraitLicenseUrl": "https://commons.wikimedia.org/wiki/File:King_Willem-Alexander_2025.jpg",
+        "portraitSource": "https://commons.wikimedia.org/wiki/File:King_Willem-Alexander_2025.jpg"
       },
       "geometry": {
         "type": "Point",
@@ -5316,12 +5316,7 @@
         },
         "bio": "Político independiente, primer ministro entre 1978 y 1979.",
         "wikiUrl": "https://es.wikipedia.org/wiki/Carlos_da_Mota_Pinto",
-        "source": "https://es.wikipedia.org/wiki/Primer_ministro_de_Portugal",
-        "portrait": "worlds/world-leaders/assets/portraits/pt-carlos-da-mota-pinto.jpg",
-        "portraitCredit": "JnpoJuwan · CC0",
-        "portraitLicense": "CC0",
-        "portraitLicenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-        "portraitSource": "https://commons.wikimedia.org/wiki/File:Placa_-_Rua_Carlos_Alberto_da_Mota_Pinto,_Lisboa_03.jpg"
+        "source": "https://es.wikipedia.org/wiki/Primer_ministro_de_Portugal"
       },
       "geometry": {
         "type": "Point",
@@ -6465,12 +6460,7 @@
         "wikiTitle": "Haibatulá Ajundzadá",
         "wikidata": "Q24237654",
         "party": "talibán",
-        "source": "https://es.wikipedia.org/wiki/Anexo:Jefes_de_Estado_y_de_Gobierno_actuales",
-        "portrait": "worlds/world-leaders/assets/portraits/af-haibatula-ajundzada.png",
-        "portraitCredit": "Office of the Chief of Staff to the Prime Minister of Afghanistan · Public domain",
-        "portraitLicense": "Public domain",
-        "portraitLicenseUrl": "https://commons.wikimedia.org/wiki/File:Hibatullah_Akhundzada_OCS_wordmark.png",
-        "portraitSource": "https://commons.wikimedia.org/wiki/File:Hibatullah_Akhundzada_OCS_wordmark.png"
+        "source": "https://es.wikipedia.org/wiki/Anexo:Jefes_de_Estado_y_de_Gobierno_actuales"
       },
       "geometry": {
         "type": "Point",
@@ -15083,12 +15073,7 @@
         "wikiUrl": "https://es.wikipedia.org/wiki/Shaya_Al_Zindani",
         "wikiTitle": "Shaya Al Zindani",
         "wikidata": "Q7460973",
-        "source": "https://es.wikipedia.org/wiki/Anexo:Jefes_de_Estado_y_de_Gobierno_actuales",
-        "portrait": "worlds/world-leaders/assets/portraits/ye-shaya-al-zindani.jpg",
-        "portraitCredit": "Foreign, Commonwealth Development Office · CC BY 4.0",
-        "portraitLicense": "CC BY 4.0",
-        "portraitLicenseUrl": "https://creativecommons.org/licenses/by/4.0",
-        "portraitSource": "https://commons.wikimedia.org/wiki/File:Hamish_Falconer_at_the_United_Nations_Two-State_Solution_Conference_-_54684657787_(cropped).jpg"
+        "source": "https://es.wikipedia.org/wiki/Anexo:Jefes_de_Estado_y_de_Gobierno_actuales"
       },
       "geometry": {
         "type": "Point",
@@ -15779,12 +15764,7 @@
         "wikiUrl": "https://es.wikipedia.org/wiki/Maria_Benvinda_Levy",
         "wikiTitle": "Maria Benvinda Levy",
         "wikidata": "Q6761049",
-        "source": "https://es.wikipedia.org/wiki/Anexo:Jefes_de_Estado_y_de_Gobierno_actuales",
-        "portrait": "worlds/world-leaders/assets/portraits/mz-maria-benvinda-levy.png",
-        "portraitCredit": "Everaldo Coelho and YellowIcon ; · LGPL",
-        "portraitLicense": "LGPL",
-        "portraitLicenseUrl": "http://www.gnu.org/licenses/lgpl.html",
-        "portraitSource": "https://commons.wikimedia.org/wiki/File:Crystal_Clear_app_demo.png"
+        "source": "https://es.wikipedia.org/wiki/Anexo:Jefes_de_Estado_y_de_Gobierno_actuales"
       },
       "geometry": {
         "type": "Point",
@@ -15984,21 +15964,17 @@
         "roleGroup": "Presidencia",
         "continent": "Europa",
         "flag": "🇸🇲",
-        "inOfficeSince": "2026-10-01",
+        "inOfficeSince": "2026-04-01",
         "temporal": {
           "range": {
-            "from": "2026-10-01"
+            "from": "2026-04-01",
+            "to": "2026-09-30"
           }
         },
-        "bio": "Es capitana regente de San Marino desde octubre de 2026.",
+        "bio": "Capitana regente de San Marino entre abril y septiembre de 2026.",
         "wikiUrl": "https://es.wikipedia.org/wiki/Alice_Mina",
         "wikiTitle": "Alice Mina",
-        "source": "https://es.wikipedia.org/wiki/Capitanes_Regentes_de_San_Marino",
-        "portrait": "worlds/world-leaders/assets/portraits/sm-alice-mina.jpg",
-        "portraitCredit": "Fotograf unbekannt. Familienarchiv Schulthess, Horgen · Public domain",
-        "portraitLicense": "Public domain",
-        "portraitLicenseUrl": "https://commons.wikimedia.org/wiki/File:Mina_u_Emil_Streuli_mit_Adele_u_Alice_um_1900.jpg",
-        "portraitSource": "https://commons.wikimedia.org/wiki/File:Mina_u_Emil_Streuli_mit_Adele_u_Alice_um_1900.jpg"
+        "source": "https://es.wikipedia.org/wiki/Capitanes_Regentes_de_San_Marino"
       },
       "geometry": {
         "type": "Point",
@@ -16019,6 +15995,37 @@
         "roleGroup": "Presidencia",
         "continent": "Europa",
         "flag": "🇸🇲",
+        "inOfficeSince": "2026-04-01",
+        "temporal": {
+          "range": {
+            "from": "2026-04-01",
+            "to": "2026-09-30"
+          }
+        },
+        "bio": "Capitán regente de San Marino entre abril y septiembre de 2026.",
+        "wikiUrl": "https://es.wikipedia.org/wiki/Vladimiro_Selva",
+        "wikiTitle": "Vladimiro Selva",
+        "source": "https://es.wikipedia.org/wiki/Capitanes_Regentes_de_San_Marino"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.4578,
+          43.9424
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "leader-sm-william-casali",
+      "properties": {
+        "name": "William Casali",
+        "leader": "William Casali",
+        "country": "San Marino",
+        "role": "Capitán regente",
+        "roleGroup": "Presidencia",
+        "continent": "Europa",
+        "flag": "🇸🇲",
         "inOfficeSince": "2026-10-01",
         "temporal": {
           "range": {
@@ -16026,8 +16033,38 @@
           }
         },
         "bio": "Es capitán regente de San Marino desde octubre de 2026.",
-        "wikiUrl": "https://es.wikipedia.org/wiki/Vladimiro_Selva",
-        "wikiTitle": "Vladimiro Selva",
+        "wikiUrl": "https://es.wikipedia.org/wiki/William_Casali",
+        "wikiTitle": "William Casali",
+        "source": "https://es.wikipedia.org/wiki/Capitanes_Regentes_de_San_Marino"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.4578,
+          43.9424
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "leader-sm-gerardo-giovagnoli",
+      "properties": {
+        "name": "Gerardo Giovagnoli",
+        "leader": "Gerardo Giovagnoli",
+        "country": "San Marino",
+        "role": "Capitán regente",
+        "roleGroup": "Presidencia",
+        "continent": "Europa",
+        "flag": "🇸🇲",
+        "inOfficeSince": "2026-10-01",
+        "temporal": {
+          "range": {
+            "from": "2026-10-01"
+          }
+        },
+        "bio": "Es capitán regente de San Marino desde octubre de 2026.",
+        "wikiUrl": "https://es.wikipedia.org/wiki/Gerardo_Giovagnoli",
+        "wikiTitle": "Gerardo Giovagnoli",
         "source": "https://es.wikipedia.org/wiki/Capitanes_Regentes_de_San_Marino"
       },
       "geometry": {

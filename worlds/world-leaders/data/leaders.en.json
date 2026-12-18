@@ -3203,9 +3203,23 @@
     "roleGroup": "Presidency",
     "country": "San Marino",
     "continent": "Europe",
-    "bio": "Captain Regent of San Marino since October 2026."
+    "bio": "Captain Regent of San Marino between April and September 2026."
   },
   "leader-sm-vladimiro-selva": {
+    "role": "Captain Regent",
+    "roleGroup": "Presidency",
+    "country": "San Marino",
+    "continent": "Europe",
+    "bio": "Captain Regent of San Marino between April and September 2026."
+  },
+  "leader-sm-gerardo-giovagnoli": {
+    "role": "Captain Regent",
+    "roleGroup": "Presidency",
+    "country": "San Marino",
+    "continent": "Europe",
+    "bio": "Captain Regent of San Marino since October 2026."
+  },
+  "leader-sm-william-casali": {
     "role": "Captain Regent",
     "roleGroup": "Presidency",
     "country": "San Marino",
